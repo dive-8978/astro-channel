@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:00:52.232Z",
+  "generatedAt": "2026-11-28T20:16:48.517Z",
   "policy": {
     "mode": "headline-index",
     "fullTextStored": false,
@@ -22,7 +22,7 @@
     {
       "name": "Decrypt",
       "status": "ok",
-      "itemCount": 35,
+      "itemCount": 36,
       "error": null
     },
     {
@@ -58,20 +58,188 @@
   ],
   "items": [
     {
+      "id": "806b8b08386658b9c295",
+      "source": "CryptoSlate",
+      "title": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
+      "summary": "Bitcoin faces its steepest USDT liquidity contraction in four years as Ethereum's supply of the stablecoin continues to shrink. Data from CryptoQuant shows that the combined supply of Tether's USDT on Ethereum and Tron fell by $8.1 billion, or 4.4%, in the…",
+      "url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
+      "publishedAt": "2026-11-28T20:00:13.000Z"
+    },
+    {
+      "id": "d3f770ac0b1a6fc2df5f",
+      "source": "CoinDesk",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "summary": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "publishedAt": "2026-11-28T19:06:11.000Z"
+    },
+    {
+      "id": "b69a0423187001802d18",
+      "source": "CryptoSlate",
+      "title": "Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?",
+      "summary": "Coinbase traded about 28% more Bitcoin in Friday’s shortened stock session than in the same Wednesday hours, giving Monday’s spot activity a benchmark. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get…",
+      "url": "https://cryptoslate.com/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday/",
+      "publishedAt": "2026-11-28T18:30:20.000Z"
+    },
+    {
+      "id": "a9685536b96b902237e7",
+      "source": "Decrypt",
+      "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+      "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
+      "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+      "publishedAt": "2026-11-28T18:01:02.000Z"
+    },
+    {
+      "id": "823c83fa63222323bf66",
+      "source": "CryptoSlate",
+      "title": "AI could prove P = NP and still fail to crack a single Bitcoin key",
+      "summary": "A qualifying lab announcement could settle the market, and Bitcoin holders would still need to see how quickly someone can sign for a full-size key. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+      "url": "https://cryptoslate.com/ai-could-prove-p-np-and-still-fail-to-crack-a-single-bitcoin-key/",
+      "publishedAt": "2026-11-28T17:30:23.000Z"
+    },
+    {
+      "id": "7598b16fb0a7cf3c44c4",
+      "source": "Decrypt",
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+      "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "publishedAt": "2026-11-28T17:01:02.000Z"
+    },
+    {
+      "id": "579392f4a644339cd8c7",
+      "source": "CryptoSlate",
+      "title": "The Fed’s Sunday payments plan reveals why 24/7 finance needs more than faster technology",
+      "summary": "Suppose a customer asks a bank on a Sunday to wire $100 million and has the money in the account. The bank's treasurer has a second balance to check, because the bank settles the payment by moving money out of its own account at the Fed and into the…",
+      "url": "https://cryptoslate.com/fed-sunday-fedwire-hours-bank-borrowing/",
+      "publishedAt": "2026-11-28T16:30:23.000Z"
+    },
+    {
+      "id": "edad153ee00dd115234b",
+      "source": "CoinDesk",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "summary": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
+      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "publishedAt": "2026-11-28T16:01:54.000Z"
+    },
+    {
+      "id": "06b57a81ac8cb8448c53",
+      "source": "The Block",
+      "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
+      "summary": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
+      "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+      "publishedAt": "2026-11-28T15:16:48.000Z"
+    },
+    {
+      "id": "78758e2e747df89dbfb4",
+      "source": "CryptoSlate",
+      "title": "What a 12-cent Bitcoin ETF option reveals about crash protection",
+      "summary": "The March IBIT put offered a $12 hedge against severe ETF downside, with a payoff that leaves the odds of an AI-driven signature break unknown. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+      "url": "https://cryptoslate.com/what-a-12-cent-bitcoin-etf-option-reveals-about-crash-protection/",
+      "publishedAt": "2026-11-28T14:40:50.000Z"
+    },
+    {
+      "id": "a3c7fd02a357ea114327",
+      "source": "Decrypt",
+      "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
+      "summary": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
+      "url": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
+      "publishedAt": "2026-11-28T14:01:02.000Z"
+    },
+    {
+      "id": "15121f984042584bffb7",
+      "source": "CoinDesk",
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
+      "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "publishedAt": "2026-11-28T14:00:00.000Z"
+    },
+    {
+      "id": "7b1cea512b7cd2703cd1",
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-11-28T13:55:00.000Z"
+    },
+    {
+      "id": "95a557b2033da6a958ee",
+      "source": "CryptoSlate",
+      "title": "Bitcoin futures were just $38 above spot before Monday’s funding test",
+      "summary": "Friday’s December futures premium implied 0.86% annualized before costs, setting a baseline ahead of Treasury settlements and fresh funding data. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+      "url": "https://cryptoslate.com/bitcoin-futures-were-just-38-above-spot-before-mondays-funding-test/",
+      "publishedAt": "2026-11-28T13:40:26.000Z"
+    },
+    {
+      "id": "1cf138397e1fb38a19c9",
+      "source": "Cointelegraph",
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
+      "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-11-28T13:28:00.000Z"
+    },
+    {
+      "id": "ea4d15fbdca866ce9a06",
+      "source": "CoinDesk",
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
+      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "publishedAt": "2026-11-28T13:02:18.000Z"
+    },
+    {
+      "id": "547463987c325082fc39",
+      "source": "CryptoSlate",
+      "title": "Americans are spending 2.1% more than in June but getting less than 1% more for their money",
+      "summary": "Americans had more income left over in October as their purchasing power improved and their spending barely changed. The national saving rate recovered to 4.1%, close to its June level, giving households more room to absorb their expenses. Part of the income…",
+      "url": "https://cryptoslate.com/us-saving-rate-october-income-medicare-rebate/",
+      "publishedAt": "2026-11-28T12:40:09.000Z"
+    },
+    {
+      "id": "5bec6e05a2db3a9a5b53",
+      "source": "CryptoSlate",
+      "title": "Donald Trump-backed WLFI loses nearly half a billion dollars in market value as USD1 breaks peg",
+      "summary": "World Liberty Financial, the crypto project backed by President Donald Trump's family, suffered a sharp market selloff on Nov. 28 as its WLFI governance token plunged nearly 60% and its USD1 stablecoin lost its dollar peg. CryptoSlate data shows that WLFI…",
+      "url": "https://cryptoslate.com/donald-trump-backed-wlfi-loses-nearly-half-a-billion-dollars-in-market-value-as-usd1-breaks-peg/",
+      "publishedAt": "2026-11-28T12:12:42.000Z"
+    },
+    {
+      "id": "e8f9271c255f58674b21",
+      "source": "CryptoSlate",
+      "title": "Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts",
+      "summary": "Ethereum co-founder Vitalik Buterin has warned against rushing the Glamsterdam upgrade because its new gas rules could break some existing smart contracts. Developers are targeting Dec. 15 for a testnet activation. In a Nov. 28 post on X, Buterin…",
+      "url": "https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/",
+      "publishedAt": "2026-11-28T11:00:35.000Z"
+    },
+    {
+      "id": "4fc2f416b28b5de61797",
+      "source": "Cointelegraph",
+      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+      "summary": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment.",
+      "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-11-28T10:31:00.000Z"
+    },
+    {
+      "id": "f4c7142074a2517ed7c4",
+      "source": "CoinDesk",
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
+      "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "publishedAt": "2026-11-28T09:32:51.000Z"
+    },
+    {
+      "id": "3a5825d6479e8f22500c",
+      "source": "CryptoSlate",
+      "title": "Saudi oil shows why the next OPEC+ production increase could deliver less than markets expect",
+      "summary": "Saudi Arabia can send oil from its eastern fields to an overseas customer without putting a tanker through the Strait of Hormuz, the narrow passage connecting the Persian Gulf to the open sea. The crude travels by pipeline across the country to Yanbu, a port…",
+      "url": "https://cryptoslate.com/saudi-oil-hormuz-bypass-kuwait-opec-quotas/",
+      "publishedAt": "2026-11-28T08:30:05.000Z"
+    },
+    {
       "id": "8054fd993d4582c6da2a",
       "source": "Cointelegraph",
-      "title": "Binance receives in-principle approval, plans Asia hub in Bhutan",
+      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
       "summary": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025.",
       "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-11-28T07:43:00.000Z"
-    },
-    {
-      "id": "0b795085797a7deebdc0",
-      "source": "CryptoSlate",
-      "title": "BNB Chain’s new blockchain could make the same PancakeSwap trade 27% more expensive",
-      "summary": "One PancakeSwap trade would have paid about 27% more in network fees under the devnet rule at the same gas price. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/bnb-chains-new-blockchain-could-make-the-same-pancakeswap-trade-27-more-expensive/",
-      "publishedAt": "2026-11-28T04:50:27.000Z"
     },
     {
       "id": "2a39eda24491e8d41b87",
@@ -80,46 +248,6 @@
       "summary": "In today's newsletter, CryptoQuant says bitcoin price recovery needs USDT supply growth; K33 assesses AI's growing threat to Bitcoin security; and more.",
       "url": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
       "publishedAt": "2026-11-28T04:11:00.000Z"
-    },
-    {
-      "id": "93f9a7f43d54005be8aa",
-      "source": "CryptoSlate",
-      "title": "Binance withdrawals are back after October’s hack and here’s why yours might still be blocked",
-      "summary": "Binance said it lifted the October suspension on Nov. 26, and customers can still encounter network maintenance or account restrictions. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-      "url": "https://cryptoslate.com/binance-withdrawals-are-back-after-octobers-hack-and-heres-why-yours-might-still-be-blocked/",
-      "publishedAt": "2026-11-28T02:10:31.000Z"
-    },
-    {
-      "id": "682d05fe066ea4596d31",
-      "source": "CryptoSlate",
-      "title": "Israeli bank lets customers buy Bitcoin but charges them 2% to get in and 2% to get out",
-      "summary": "The app blocks transfers to outside wallets and institutions and charges 2% on each buy or sell. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/israeli-bank-lets-customers-buy-bitcoin-but-charges-them-2-to-get-in-and-2-to-get-out/",
-      "publishedAt": "2026-11-28T00:50:45.000Z"
-    },
-    {
-      "id": "83f0384540a575adb727",
-      "source": "CryptoSlate",
-      "title": "Chainflip identifies who lost money in $12.6 million hack as recovery plan takes shape",
-      "summary": "The affected-user list gives Chainflip a basis for a recovery fund proposal, but the report gave no payout date. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/chainflip-identifies-who-lost-money-in-12-6-million-hack-as-recovery-plan-takes-shape/",
-      "publishedAt": "2026-11-27T23:10:30.000Z"
-    },
-    {
-      "id": "7b1cea512b7cd2703cd1",
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-27T22:12:51.000Z"
-    },
-    {
-      "id": "7d9c51ca225a1b936f34",
-      "source": "CryptoSlate",
-      "title": "Bitcoin privacy weakness links wallet addresses to network nodes in 30 out of 30 tests",
-      "summary": "Abubakar Sadiq Ismail reported 30 correct matches in a controlled test and says watch-only wallets can expose the same link. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/bitcoin-privacy-weakness-links-wallet-addresses-to-network-nodes-in-30-out-of-30-tests/",
-      "publishedAt": "2026-11-27T21:50:59.000Z"
     },
     {
       "id": "93e7b78d2182901f654a",
@@ -146,14 +274,6 @@
       "publishedAt": "2026-11-27T20:46:02.000Z"
     },
     {
-      "id": "6456e182ec59d8f48f66",
-      "source": "CryptoSlate",
-      "title": "XRP holders face a choice between earning more yield and getting their tokens back",
-      "summary": "Spectra’s February market keeps XRP-linked exposure on Flare, while getting native XRP back takes a separate redemption. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-back/",
-      "publishedAt": "2026-11-27T20:30:25.000Z"
-    },
-    {
       "id": "f5f54315e23f21c8038c",
       "source": "Decrypt",
       "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
@@ -168,14 +288,6 @@
       "summary": "CryptoQuant data shows Bitcoin whales are breaking with historical fourth-quarter selling patterns despite a market downturn.",
       "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-11-27T19:23:00.000Z"
-    },
-    {
-      "id": "ab4eb04b41c00a26fd47",
-      "source": "CryptoSlate",
-      "title": "How Coldcard’s $112 million Bitcoin exploit slipped past 15 security reviews",
-      "summary": "Coinkite’s November postmortem details the Mk5 and Q checks and why owners still need to know how their recovery phrases were created. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-      "url": "https://cryptoslate.com/how-coldcards-112-million-bitcoin-exploit-slipped-past-15-security-reviews/",
-      "publishedAt": "2026-11-27T19:00:40.000Z"
     },
     {
       "id": "da349d7a00b47290e478",
@@ -210,14 +322,6 @@
       "publishedAt": "2026-11-27T17:43:29.000Z"
     },
     {
-      "id": "a44a72a5a424a90faf06",
-      "source": "CryptoSlate",
-      "title": "Google’s lightweight Gemini matched two top models on a chemistry test",
-      "summary": "All three models reached about 97% exact-match accuracy in DeepMind’s test of compounds with public reference spectra when given internet access and the same chemistry tools. Read the full story on CryptoSlate Understand the crypto stories that matter and…",
-      "url": "https://cryptoslate.com/googles-lightweight-gemini-matched-two-top-models-on-a-chemistry-test/",
-      "publishedAt": "2026-11-27T17:40:28.000Z"
-    },
-    {
       "id": "dcdf92dd4b137b98fe67",
       "source": "Cointelegraph",
       "title": "China sets March 2027 rollout for blockchain identity regulations",
@@ -250,14 +354,6 @@
       "publishedAt": "2026-11-27T16:48:51.000Z"
     },
     {
-      "id": "66c99b87cca7e4d875d1",
-      "source": "CryptoSlate",
-      "title": "Bitcoin dodged one risk from Japan and now faces a Monday reckoning",
-      "summary": "Japan’s two-year bond auction on Monday gives traders a fresh checkpoint for the yen and short-term yields. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/a-weaker-yen-eased-one-cost-for-bitcoin-traders-who-borrowed-in-yen/",
-      "publishedAt": "2026-11-27T16:40:25.000Z"
-    },
-    {
       "id": "b2d33e8644174dbcf40c",
       "source": "Decrypt",
       "title": "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS",
@@ -272,14 +368,6 @@
       "summary": "Bitcoin Magazine New York Wins $1.37 Billion Judgment Against NovaTech Crypto Ponzi Founders A New York judge ordered NovaTech founders Cynthia and Eddy Petion to pay more than $1.37 billion over a crypto Ponzi scheme that targeted Haitian communities. This…",
       "url": "https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion",
       "publishedAt": "2026-11-27T16:15:00.000Z"
-    },
-    {
-      "id": "f365fb0d6c43c80dab31",
-      "source": "CryptoSlate",
-      "title": "Australia passes bill that would let people sue AI chatbot providers",
-      "summary": "The remedy is due to start 12 months after Royal Assent and covers loss or damage caused by a covered provider’s breach. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/australia-passes-bill-that-would-let-people-sue-ai-chatbot-providers/",
-      "publishedAt": "2026-11-27T15:40:45.000Z"
     },
     {
       "id": "efe0fef153365d4c9336",
@@ -608,94 +696,6 @@
       "summary": "Some unofficial ports now hit around 20 frames per second, as developers move their work into private communities to dodge takedowns.",
       "url": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
       "publishedAt": "2026-11-26T22:01:02.000Z"
-    },
-    {
-      "id": "1c2931b3fa05263c3ef6",
-      "source": "Cointelegraph",
-      "title": "BNB Chain details new layer-1 for trading, private finance and AI",
-      "summary": "The proposed network will operate alongside BNB Smart Chain and retain BNB as its native token, with a public testnet targeted for the first quarter of 2027.",
-      "url": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-26T21:42:43.000Z"
-    },
-    {
-      "id": "678bcc43d44b94960b20",
-      "source": "Cointelegraph",
-      "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
-      "summary": "The announcement concludes a phased withdrawal recovery that began on Nov. 1, when Binance restored Bitcoin withdrawals following the record crypto theft.",
-      "url": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-26T21:33:47.000Z"
-    },
-    {
-      "id": "f8ee686a9b86edba6ff6",
-      "source": "Cointelegraph",
-      "title": "UK is ‘getting it wrong’ on DeFi regulation, says Coinbase",
-      "summary": "Coinbase and Stand With Crypto argue that the FCA’s proposed DeFi rules could leave UK users without regulated access to decentralized finance.",
-      "url": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-26T21:13:53.000Z"
-    },
-    {
-      "id": "3b226aa6287b22962981",
-      "source": "Decrypt",
-      "title": "What Is Self-Custody? How to Hold Your Own Crypto Keys",
-      "summary": "Self-custody means holding your own crypto instead of trusting an exchange. Here's how it works, the wallets involved and the risks.",
-      "url": "https://decrypt.co/resources/what-is-self-custody-how-to-hold-your-own-crypto-keys",
-      "publishedAt": "2026-11-26T21:01:03.000Z"
-    },
-    {
-      "id": "be483beddbc64078040b",
-      "source": "Cointelegraph",
-      "title": "Japan weighs tighter oversight of DeFi, self-custodial wallets",
-      "summary": "Japan’s financial regulator is exploring measures to curb illicit finance risks, including potential restrictions on access to DeFi services.",
-      "url": "https://cointelegraph.com/news/japan-tighter-oversight-defi-self-custodial-wallets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-26T20:05:18.000Z"
-    },
-    {
-      "id": "d18fc471ecfd8b49056c",
-      "source": "Decrypt",
-      "title": "Before the Sell-Off, AI Stocks Showed Dot-Com-Level Bubble Signals: Study",
-      "summary": "A study of 170 years of financial journalism suggests AI stocks rivaled dot-com bubble levels, but estimates vary.",
-      "url": "https://decrypt.co/384066/before-the-sell-off-ai-stocks-showed-dot-com-level-bubble-signals-study",
-      "publishedAt": "2026-11-26T19:01:02.000Z"
-    },
-    {
-      "id": "61443595850d11806eaf",
-      "source": "Cointelegraph",
-      "title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
-      "summary": "A new decree would allow Spain’s financial intelligence unit to suspend crypto accounts, with firms facing fines for noncompliance.",
-      "url": "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-26T18:26:31.000Z"
-    },
-    {
-      "id": "33222b88d68eb06f23cf",
-      "source": "Decrypt",
-      "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-      "summary": "Bitcoin and major altcoins rose slightly on Thanksgiving, but a bearish death cross suggests crypto remains weaker than stocks.",
-      "url": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery",
-      "publishedAt": "2026-11-26T18:15:29.000Z"
-    },
-    {
-      "id": "1545ea1490349a04ac18",
-      "source": "Cointelegraph",
-      "title": "Crypto on notice as hawkish Fed risks December ‘meltdown’",
-      "summary": "Economist Robin Brooks warned of dire consequences for stocks if the Federal Reserve fails to deliver dovish cues before the FOMC blackout period.",
-      "url": "https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-26T17:39:53.000Z"
-    },
-    {
-      "id": "7d67cc7f4f06bf08d0d2",
-      "source": "The Block",
-      "title": "Tokenized Anthropic Holders Doubled in 3 Days",
-      "summary": "The Cash Leg Moves Onchain An onchain trade requires both the tokenized asset itself and an onchain payment that clears it. Most of this year’s progress has been focused on the asset. Last week bank money started to move onchain too. Last Tuesday, Fed…",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-11-26-tokenized-anthropic-holders-doubled-in-3-days-446013",
-      "publishedAt": "2026-11-26T17:32:00.000Z"
-    },
-    {
-      "id": "b8cc9348c2e3bf938755",
-      "source": "CoinDesk",
-      "title": "A tiny payment can expose the IP address behind a bitcoin wallet, developer finds",
-      "summary": "A Bitcoin Core contributor found that the wallet's habit of resending stuck payments lets anyone link an address to the computer watching it, for under 35 cents.",
-      "url": "https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds",
-      "publishedAt": "2026-11-26T17:30:00.000Z"
     }
   ]
 }
