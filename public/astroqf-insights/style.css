@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; font: 1rem/1.65 system-ui, sans-serif; }
+body { margin: 0; background: light-dark(#f7f8fa, #151821); color: light-dark(#1d2533, #e8edf5); }
+main { width: min(44rem, calc(100% - 2.5rem)); margin: 3rem auto 4rem; }
+nav { margin-bottom: 2rem; }
+a { color: light-dark(#1c50a6, #9bc4ff); }
+h1, h2 { line-height: 1.25; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); }
+h2 { margin-top: 2rem; }
