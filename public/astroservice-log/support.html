@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#112444"><meta name="referrer" content="no-referrer">
+<title>AstroService Log · Product support / 产品支持</title>
+<meta name="description" content="Record a service visit, check the history of one asset and prepare the next shift’s handover on your phone.">
+<style>:root{color-scheme:light;--ink:#112444;--text:#354964;--muted:#51647e;--blue:#1b4cbf;--amber:#ffb52d;--line:#dce3ef;--paper:#f3f6fa;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.63 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere;text-rendering:optimizeLegibility}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#0e306c}
+a:focus-visible{outline:3px solid #ca6600;outline-offset:3px}
+article,section{scroll-margin-top:92px}
+.wrap{width:min(1040px,calc(100% - 80px));margin-inline:auto}
+header{position:sticky;top:0;background:white;border-bottom:1px solid var(--line);z-index:2}
+.bar,.logo,nav,.cross,.caption,.email,.foot,.label,.mast .wrap{display:flex;align-items:center}
+.bar,.email,.foot,.mast .wrap{justify-content:space-between;gap:20px}
+.bar{min-height:76px}
+.logo{gap:12px;letter-spacing:-.035em;font-weight:745;font-size:21px}
+.logo span{white-space:nowrap}
+.logo svg{width:41px;height:41px;border-radius:11px;display:block;flex-shrink:0}
+nav{border-radius:11px;background:var(--paper);gap:2px;padding:3px}
+nav a{padding:7px 13px;border-radius:8px;font-size:14px;font-weight:590;text-decoration:none;color:var(--text)}
+nav a:hover{background:#e4ebfb}
+.mast{background:linear-gradient(106deg,#102344,#133777);color:white}
+.mast .wrap{position:relative;padding-block:46px;isolation:isolate;overflow:hidden}
+.mast .words{width:70%;max-width:640px}
+.mast .draft{width:26.5%;max-width:262px;flex-shrink:0}
+.draft svg{width:100%;height:auto;vertical-align:middle}
+.label,.eyebrow,.serial{font:650 12px/1.5 var(--mono);letter-spacing:.095em;text-transform:uppercase}
+.label{gap:10px;color:#ffcb68}
+.label:before{content:"";width:23px;height:3px;background:var(--amber)}
+h1,.hero-title{font-size:clamp(35px,4.9vw,58px);line-height:1.12;letter-spacing:-.038em;margin:12px 0 16px;font-weight:750}
+.intro{max-width:595px;font-size:clamp(16px,1.8vw,20px);line-height:1.53;color:#e7efff;text-wrap:pretty}
+.caption{color:var(--muted);font-size:14px;flex-wrap:wrap;gap:16px;justify-content:space-between;min-height:64px;border-bottom:1px solid var(--line);padding:12px 0}
+.cross{gap:7px;font-weight:620;text-decoration:none}
+.cross svg{width:17px;height:17px}
+.columns{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(30px,6.5vw,88px);align-items:start;padding:38px 0}
+aside{position:sticky;top:111px}
+.eyebrow{color:var(--muted)}
+aside ul{list-style:none;margin-top:14px;padding:0}
+aside li+li{border-top:1px solid var(--line)}
+aside a{display:flex;gap:14px;align-items:baseline;line-height:1.4;text-decoration:none;font-size:14px;color:var(--text);padding:11px 0;font-weight:590}
+aside a:hover{color:var(--blue);text-decoration:underline}
+aside span{font:545 12px var(--mono);color:var(--blue)}
+section{padding:30px 0;border-top:1px solid var(--line)}
+section:first-child{padding-top:0;border:0}
+section:last-child{padding-bottom:0}
+section h2,section h3,.email h2,.email h3{font-size:clamp(21px,2.25vw,27px);font-weight:705;letter-spacing:-.024em;line-height:1.25;text-wrap:balance}
+section h2,section h3{margin-bottom:14px}
+section p,section ul,.email p{color:var(--text)}
+section ul{padding-left:21px}
+section li+li{margin-top:8px}
+section p+p,section p+ul,section ul+p{margin-top:12px}
+li::marker{color:var(--blue)}
+b,strong{font-weight:665;color:var(--ink)}
+code{font:560 .92em var(--mono);color:#1742a3}
+figure{border:1px solid #cfdaed;background:#f6f9fe;border-radius:15px;padding:18px 21px;margin:18px 0}
+figcaption{font-weight:655;font-size:15px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.serial{color:var(--blue);font-size:11px}
+.stats{display:grid;grid-template-columns:25fr 5fr;gap:5px;margin:15px 0 9px}
+.stats span{height:9px;border-radius:3px;background:#265add}
+.stats span+span{background:#ffb52d}
+dl{display:flex;gap:18px;justify-content:space-between;font-size:14px;line-height:1.4}
+dl>div{flex:1;min-width:0}
+dl>div+div{text-align:right}
+dt{color:var(--muted)}
+dd{font-weight:690;margin-top:5px;font-size:17px;font-variant-numeric:tabular-nums}
+.email{background:var(--paper);border:1px solid #dee6f2;border-radius:17px;padding:29px 30px;gap:26px}
+.email h2,.email h3{font-size:22px}
+.email p{margin-top:6px;max-width:615px;font-size:15px}
+.email a{display:flex;align-items:center;gap:9px;padding:12px 17px;border-radius:10px;text-decoration:none;color:white;background:#2155cf;flex-shrink:0;font-weight:630;font-size:15px;max-width:100%}
+.email a:hover{background:#1542a6}
+.email a svg{width:19px;flex-shrink:0}
+article{padding-bottom:40px}
+footer{border-top:1px solid var(--line)}
+.foot{padding-block:22px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.foot small{font-size:inherit}
+.foot a{margin-left:18px}
+:lang(zh-Hans) .intro,:lang(zh-Hans) section p,:lang(zh-Hans) .email p{line-height:1.77}
+@supports selector(body:has(:target)){
+ body:not(:has(#zh:target,#zh :target)) #zh,body:has(#zh:target,#zh :target) #en{display:none}
+ body:not(:has(#zh:target,#zh :target)) nav a[href="#en"],body:has(#zh:target,#zh :target) nav a[href="#zh"]{color:white;background:#173c86}
+}
+@media(max-width:890px){
+ .wrap{width:calc(100% - 56px)}
+ .columns{grid-template-columns:minmax(0,1fr);gap:0;padding:31px 0}
+ aside{display:none}
+ .mast .wrap{padding-block:38px}
+ .email{padding:24px;flex-wrap:wrap;gap:16px}
+ .email p{max-width:none}
+}
+@media(max-width:600px){
+ .wrap{width:calc(100% - 38px)}
+ .bar{min-height:65px;gap:5px}
+ article,section{scroll-margin-top:72px}
+ .logo{gap:8px;font-size:17px}
+ .logo svg{width:33px;height:33px;border-radius:9px}
+ nav{padding:2px}
+ nav a{font-size:13px;padding:7px 9px}
+ .mast .words{width:100%}
+ .mast .wrap{padding-block:32px}
+ .mast .draft{position:absolute;top:9px;right:-9px;z-index:-1;width:156px;opacity:.1}
+ .label,.eyebrow{font-size:11.5px}
+ .hero-title{margin:10px 0 13px}
+ .caption{font-size:13px;gap:8px;min-height:56px}
+ .columns{padding:26px 0 29px}
+ section{padding:24px 0}
+ section h2,section h3{margin-bottom:11px}
+ section p,section ul{font-size:15.5px}
+ figure{padding:15px}
+ figcaption{gap:5px}
+ dl{font-size:13px;gap:10px}
+ dd{font-size:16px}
+ .email{padding:20px}
+ .email a{font-size:14px;padding:12px}
+ article{padding-bottom:30px}
+ .foot{gap:8px}
+ .foot a{margin:0 14px 0 0}
+}
+@media(max-width:364px){
+ .wrap{width:calc(100% - 28px)}
+ .logo{font-size:15.5px;gap:6px}
+ .logo svg{width:28px;height:28px;border-radius:8px}
+ nav a{padding:7px;font-size:12px}
+ .caption{font-size:12px}
+ .email a{font-size:13px}
+ .hero-title{font-size:32px}
+}
+@media(max-width:300px){.bar{flex-wrap:wrap;padding:8px 0}}
+@media(max-height:550px){aside,header{position:static}}
+@media print{
+ .wrap{width:100%}
+ body{font-size:10.5pt}
+ header{position:static}
+ nav,aside,.draft,.cross,.foot div{display:none}
+ .mast,.mast .intro,.label,.email a{color:var(--ink);background:none}
+ .mast .wrap{padding-block:16px}
+ .mast .words{width:100%}
+ .hero-title{font-size:30pt}
+ .intro{font-size:12pt}
+ .columns{display:block;padding-top:13px;padding-bottom:15px}
+ section{padding:13px 0}
+ .email,section,figure{break-inside:avoid}
+ .email{flex-wrap:wrap;padding:14px;gap:8px}
+ .email a{padding:0}
+ article{padding-bottom:5px}
+}
+</style></head>
+<body>
+<header><div class="wrap bar"><div class="logo"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><defs><linearGradient id="bg" x2=".45" y2="1"><stop stop-color="#427dff"/><stop offset=".56" stop-color="#2454e7"/><stop offset="1" stop-color="#1539af"/></linearGradient><linearGradient id="book" x2=".2" y2="1"><stop stop-color="#1d3662"/><stop offset="1" stop-color="#0a1b3b"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffdc67"/><stop offset="1" stop-color="#ffad1c"/></linearGradient></defs><rect width="1024" height="1024" fill="url(#bg)"/><g transform="translate(512,512) scale(0.995) translate(-512,-503)"><g><rect x="218" y="166" width="595" height="704" rx="117" fill="#051c81" opacity=".38"/><rect x="218" y="147" width="595" height="689" rx="108" fill="#cff0ff"/><rect x="218" y="142" width="595" height="649" rx="101" fill="url(#book)"/><path fill="none" stroke="#8eccff" stroke-width="8" opacity=".34" d="M284 164q19-14 69-14h353q61 0 84 45"/><path d="M176 310h111M176 609h111" stroke="#f9fdff" stroke-width="65" stroke-linecap="round"/><path fill="none" stroke="#fff" stroke-width="48" stroke-linecap="round" stroke-linejoin="round" d="M375 389h59l51-113 68 233 57-120h76"/><circle cx="707" cy="698" r="165" fill="url(#gold)"/><path fill="none" stroke="#102347" d="M631 699l52 53 104-111" stroke-linejoin="round" stroke-linecap="round" stroke-width="53"/></g></g></svg><span>AstroService Log</span></div><nav aria-label="Language / 语言"><a href="#en" lang="en">English</a><a href="#zh" lang="zh-Hans">简体中文</a></nav></div></header>
+<main>
+<article id="en" lang="en" aria-labelledby="title-en">
+<div class="mast"><div class="wrap"><div class="words"><div class="label">AstroService Log</div><h1 id="title-en" class="hero-title">Product support</h1><p class="intro">Record a service visit, check the history of one asset and prepare the next shift’s handover on your phone.</p></div><div class="draft" aria-hidden="true"><svg viewBox="0 0 264 198" fill="none" stroke="#c6ddff" stroke-linecap="round" stroke-linejoin="round"><defs><pattern id="grid-en" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" stroke="#b3d3ff" stroke-opacity=".27" stroke-width=".9"/></pattern></defs><rect x="0" y="0" width="264" height="198" fill="url(#grid-en)" stroke="none"/><path d="M15 38H37M26 27V49M224 75H248M236 63V87M14 178H32M23 169V187" stroke="#9fc2ff" stroke-width="1.6"/><g transform="rotate(8 132 99)" stroke-width="2"><rect x="77" y="16" width="130" height="164" rx="15" fill="#143572"/><rect x="68" y="10" width="131" height="164" rx="15" fill="#153575"/><path stroke-width="6" d="M60 42h18M60 92h18m-18 50h18"/><path d="M96 33h38m-38 9h21" stroke-width="3"/><path stroke="#b1cdff" opacity=".74" d="M96 113h69m-69 14h53m-53 14h42m-42 14h24"/><path stroke="#fff" stroke-width="4" d="M91 77h17l14-23 16 45 17-33 7 11h16"/></g><g transform="translate(184 143)"><circle r="31" fill="#ffba39" stroke="#143574" stroke-width="5"/><path d="m-12 1 8 8 16-18" stroke="#092047" stroke-width="5"/></g></svg></div></div></div>
+<div class="wrap"><div class="caption"><time datetime="2026-12-14">Updated December 14, 2026</time><a class="cross" href="privacy.html#en">Privacy policy<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a></div>
+<div class="columns"><aside><div class="eyebrow">On this page</div><ul><li><a href="#en-1"><span aria-hidden="true">01</span>First steps</a></li>
+<li><a href="#en-2"><span aria-hidden="true">02</span>New tickets</a></li>
+<li><a href="#en-3"><span aria-hidden="true">03</span>Downtime</a></li>
+<li><a href="#en-4"><span aria-hidden="true">04</span>Asset history</a></li>
+<li><a href="#en-5"><span aria-hidden="true">05</span>Follow-ups</a></li>
+<li><a href="#en-6"><span aria-hidden="true">06</span>Sharing</a></li>
+<li><a href="#en-7"><span aria-hidden="true">07</span>Local data</a></li>
+<li><a href="#en-8"><span aria-hidden="true">08</span>Scope</a></li></ul></aside><div><section id="en-1"><h2>Start with the sample log</h2><p>Open the sample from the shift log to explore four fictional tickets. Sample records are separate from your work. Switch back to your own log before recording a real visit.</p><p>Use the language control to switch between English and Simplified Chinese. Your entries stay in the language you used to write them.</p></section>
+<section id="en-2"><h2>Create a service ticket</h2><p>Choose <b>New ticket</b>. Enter the asset ID, an issue summary and your first service note. Add the location and a part reference if useful. Use the same asset ID on every ticket for that machine.</p><p>For an open ticket or one waiting for parts, enter the <b>next action</b>. A follow-up date is optional. Save the ticket, then open it to check the first entry.</p></section>
+<section id="en-3"><h2>Count only the extra minutes</h2><p>Record the additional downtime for each entry in whole minutes, from 0 to 99,999. A blank field counts as zero. The app adds the minutes you enter, so avoid counting the same interval twice.</p><figure><figcaption><span>MX-204 · 30 min</span><span class="serial">Fictional sample</span></figcaption><div class="stats" aria-hidden="true"><span></span><span></span></div><dl><div><dt>Intermittent vibration</dt><dd>18 + 7 = 25 min</dd></div><div><dt>Worn label</dt><dd>5 min</dd></div></dl></figure><p>In the original sample, the active ticket totals 25 minutes. The asset history also includes a closed ticket with 5 minutes. That brings the equipment total to 30 minutes.</p></section>
+<section id="en-4"><h2>Find earlier work on an asset</h2><p>Search for the asset ID, location, issue or part reference. Clear filters if a ticket seems missing. Open the asset history to see tickets grouped by ID, including closed work.</p><p>Capitalization and spaces at the beginning or end do not change the match. Keep punctuation and leading zeros consistent. For example, <code>MX-204</code> and <code>MX-0204</code> are different IDs. If the ID is wrong, edit the ticket details. Changing the ID moves the ticket to the history for the corrected ID.</p></section>
+<section id="en-5"><h2>Update, close or reopen a ticket</h2><p>Open a ticket and add an update. Write a new note and check the status, next action and follow-up date before saving. Use a new entry to document a correction. Earlier notes remain in the timeline.</p><p>Closing a ticket removes its pending action and due date from the active list. To reopen it, add an update with an active status and a next action. Follow-ups use the phone’s local calendar. The app sends no reminders.</p></section>
+<section id="en-6"><h2>Choose what the next shift sees</h2><ul><li><b>Handover</b> includes every active ticket on the current board, even those hidden by search or filters. Overdue items come first, then those due today, future dates and unscheduled work. Closed tickets are excluded.</li><li><b>Ticket report</b> includes one ticket’s full timeline, including earlier notes and part references.</li></ul><p>Check the entire plain-text preview before copying or sharing. If you want to share only one ticket, use its report. Choose an approved destination and confirm that the recipient received the complete text.</p><p>On Android, long reports split into numbered pages. Use <b>Copy page</b> or <b>Share page</b> for each page in order.</p></section>
+<section id="en-7"><h2>Keep or remove records</h2><p>Save any reports you need outside the app before deleting records, uninstalling or changing phones. To delete one ticket, open it, choose <b>Delete ticket</b> and confirm. Removing the app and its data clears its local records.</p><p>There is no cloud recovery or report import. A text report preserves a copy for reading. It cannot restore the editable log.</p></section>
+<section id="en-8"><h2>Use the log at work</h2><p>AstroService Log records what you enter. It does not diagnose faults, control equipment, update parts inventory or certify a return to service. Follow your organization’s approved procedures for those decisions.</p></section></div></div>
+<div class="email"><div><h2>Need a hand?</h2><p>Tell us your phone model, system version, app version and the step that caused trouble. Use a fictional ticket. Please leave out customer and equipment details.</p></div><a href="mailto:baow59671@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg><span>baow59671@gmail.com</span></a></div></div>
+</article>
+<article id="zh" lang="zh-Hans" aria-labelledby="title-zh">
+<div class="mast"><div class="wrap"><div class="words"><div class="label">AstroService Log</div><h2 id="title-zh" class="hero-title">产品支持</h2><p class="intro">在手机上记录维修进展、查阅同一台设备的历次工单，并整理下一班要跟进的事项。</p></div><div class="draft" aria-hidden="true"><svg viewBox="0 0 264 198" fill="none" stroke="#c6ddff" stroke-linecap="round" stroke-linejoin="round"><defs><pattern id="grid-zh" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" stroke="#b3d3ff" stroke-opacity=".27" stroke-width=".9"/></pattern></defs><rect x="0" y="0" width="264" height="198" fill="url(#grid-zh)" stroke="none"/><path d="M15 38H37M26 27V49M224 75H248M236 63V87M14 178H32M23 169V187" stroke="#9fc2ff" stroke-width="1.6"/><g transform="rotate(8 132 99)" stroke-width="2"><rect x="77" y="16" width="130" height="164" rx="15" fill="#143572"/><rect x="68" y="10" width="131" height="164" rx="15" fill="#153575"/><path stroke-width="6" d="M60 42h18M60 92h18m-18 50h18"/><path d="M96 33h38m-38 9h21" stroke-width="3"/><path stroke="#b1cdff" opacity=".74" d="M96 113h69m-69 14h53m-53 14h42m-42 14h24"/><path stroke="#fff" stroke-width="4" d="M91 77h17l14-23 16 45 17-33 7 11h16"/></g><g transform="translate(184 143)"><circle r="31" fill="#ffba39" stroke="#143574" stroke-width="5"/><path d="m-12 1 8 8 16-18" stroke="#092047" stroke-width="5"/></g></svg></div></div></div>
+<div class="wrap"><div class="caption"><time datetime="2026-12-14">更新于 2026 年 12 月 14 日</time><a class="cross" href="privacy.html#zh">隐私政策<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a></div>
+<div class="columns"><aside><div class="eyebrow">本页目录</div><ul><li><a href="#zh-1"><span aria-hidden="true">01</span>开始试用</a></li>
+<li><a href="#zh-2"><span aria-hidden="true">02</span>新建工单</a></li>
+<li><a href="#zh-3"><span aria-hidden="true">03</span>停机时间</a></li>
+<li><a href="#zh-4"><span aria-hidden="true">04</span>设备历史</a></li>
+<li><a href="#zh-5"><span aria-hidden="true">05</span>跟进事项</a></li>
+<li><a href="#zh-6"><span aria-hidden="true">06</span>交班与分享</a></li>
+<li><a href="#zh-7"><span aria-hidden="true">07</span>本机数据</a></li>
+<li><a href="#zh-8"><span aria-hidden="true">08</span>适用范围</a></li></ul></aside><div><section id="zh-1"><h3>先看示例日志</h3><p>从维修日志进入示例，查看四张虚构工单。示例数据单独保存。记录实际工作前，请先切回自己的日志。</p><p>界面可切换英文和简体中文。你填写的内容会保留原文。</p></section>
+<section id="zh-2"><h3>记录一次维修</h3><p>选择「新建工单」，填写设备编号、问题摘要和第一条维修记录。位置和配件参考号可按需填写。同一台设备的各张工单请使用同一个设备编号。</p><p>工单处于待处理或待配件状态时，须填写下一步要做的事。复查日期可以留空。保存后，打开工单核对首条记录。</p></section>
+<section id="zh-3"><h3>每次只填新增的停机分钟数</h3><p>每条记录可填写 0 至 99,999 之间的整数分钟，留空计为 0。应用会将你填写的时间相加，请避免重复计算同一时段。</p><figure><figcaption><span>设备 MX-204 · 30 分钟</span><span class="serial">虚构示例</span></figcaption><div class="stats" aria-hidden="true"><span></span><span></span></div><dl><div><dt>间歇性振动</dt><dd>18 + 7 = 25 分钟</dd></div><div><dt>标签磨损</dt><dd>5 分钟</dd></div></dl></figure><p>在初始示例中，进行中的工单共计 25 分钟。设备历史还包含一张已关闭的工单，记录了 5 分钟。两张工单合计 30 分钟。</p></section>
+<section id="zh-4"><h3>查找同一台设备的历史工单</h3><p>可按设备编号、位置、问题或配件参考号搜索。找不到工单时，先清除筛选条件。打开设备历史，查看按编号归并的工单，其中也包括已关闭的工单。</p><p>匹配时忽略英文字母的大小写和首尾空格。请保留一致的标点和前导零。例如，<code>MX-204</code> 和 <code>MX-0204</code> 是两个不同的编号。若录入有误，可修改工单资料。更正编号后，工单将归入更正后编号对应的设备历史。</p></section>
+<section id="zh-5"><h3>更新、关闭或重新打开工单</h3><p>打开工单，添加进展并写下新记录。保存前核对状态、下一步和复查日期。如需更正，可新增一条记录进行说明。历史记录仍会保留。</p><p>关闭工单后，当前待办列表会移除其下一步和复查日期。要重新打开工单，请添加进展，选择进行中的状态并填写下一步。复查日期按手机本地日历判断，应用不会发送提醒。</p></section>
+<section id="zh-6"><h3>选择下一班需要看到的内容</h3><ul><li><b>交接单</b>包括当前日志中所有进行中的工单，即使搜索或筛选隐藏了部分工单。逾期事项排在最前，其次是今日到期、未来到期和未安排日期的事项。已关闭工单不列入交接单。</li><li><b>工单报告</b>包含一张工单的完整历史，也包括此前的记录和配件参考号。</li></ul><p>复制或分享前，请通读纯文本预览。如果只想分享一张工单，选择对应的工单报告。请使用所在单位允许的分享渠道，并确认对方收到完整内容。</p><p>Android 会将较长的报告分成带页码的多页文本。请按顺序逐页选择「复制此页」或「分享此页」。</p></section>
+<section id="zh-7"><h3>保留或删除记录</h3><p>删除记录、卸载应用或换机前，请将所需报告另存到应用外。删除单张工单时，打开工单，选择「删除工单」并确认。删除应用及其数据可清除其本机记录。</p><p>应用不提供云端恢复或报告导入功能。另存的文本报告可以查阅，无法用来恢复可编辑的日志。</p></section>
+<section id="zh-8"><h3>在工作中使用日志</h3><p>AstroService Log 用于记录你填写的内容，不诊断故障、不操作设备、不调整配件库存，也不出具设备复用许可。相关事项请依据所在单位批准的流程处理。</p></section></div></div>
+<div class="email"><div><h3>需要协助？</h3><p>请说明手机型号、系统版本、应用版本和遇到问题的操作步骤。请使用虚构工单，无需发送真实设备或客户资料。</p></div><a href="mailto:baow59671@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg><span>baow59671@gmail.com</span></a></div></div>
+</article>
+</main>
+<footer><div class="wrap foot"><small>© 2026 AstroBridge Technology Limited</small><div><a href="privacy.html#en">Privacy policy</a><a lang="zh-Hans" href="privacy.html#zh">隐私政策</a></div></div></footer>
+</body></html>
