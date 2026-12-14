@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#064f45">
+<meta name="description" content="Set up a count, compare the physical and expected quantities, and export a report from your device.">
+<title>AstroShelf Count · Product support / 产品支持</title>
+<style>
+:root{color-scheme:light;--ink:#123a33;--pine:#064f45;--green:#006659;--muted:#4b625c;--paper:#faf9f3;--edge:#d8e2d9;--orange:#ffb460;--mint:#b8f5d9;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere;text-rendering:optimizeLegibility}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#a54813}
+a:focus-visible,pre:focus-visible{outline:3px solid #ce621c;outline-offset:4px;border-radius:6px}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(calc(100% - 36px),930px);margin-inline:auto}
+header{background:white;border-bottom:1px solid var(--edge);position:sticky;top:0;z-index:2}
+.top,nav,.brand,.meta,.tail,.linkbar,.item,.key,.figure{display:flex;align-items:center}
+.top,.tail,.linkbar{justify-content:space-between;gap:12px}
+.top{min-height:76px}
+.brand{gap:10px;font-weight:740;letter-spacing:-.034em;font-size:20px;white-space:nowrap}
+.brand b{color:var(--green)}
+.brand svg{width:39px;height:39px;border-radius:10px;flex-shrink:0}
+nav{gap:6px;font-size:14px}
+nav a{font-weight:630;padding:8px 12px;border-radius:12px;text-decoration:none}
+nav a:hover{background:#dcefe5;color:var(--pine)}
+body:not(:has(#zh:target)) nav a[href="#en"],body:has(#zh:target) nav a[href="#zh"]{background:var(--pine);color:white}
+article{padding-block:30px 14px;scroll-margin-top:76px}
+.mast{background:linear-gradient(115deg,#04352f,#0a6253);color:white;border-radius:25px;position:relative;isolation:isolate;overflow:hidden;padding:clamp(25px,4.5vw,46px)}
+.mast:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(#b7ffe645 1px,transparent 1.2px) 0 0/17px 17px;mask-image:linear-gradient(90deg,transparent 20%,black)}
+.rack{position:absolute;width:242px;right:-28px;top:6%;transform:rotate(-10deg);opacity:.6;z-index:-1}
+.key{gap:10px;font:650 12px/1.4 var(--mono);letter-spacing:.12em;color:#ffcb89}
+.key:before{content:"";width:29px;height:3px;background:#ffb460;border-radius:4px}
+h1,.zh{font-size:clamp(2rem,6vw,3.5rem);line-height:1.08;font-weight:735;letter-spacing:-.04em;margin:18px 0 14px}
+.intro{max-width:min(79%,610px);font-size:clamp(16px,1.85vw,19px);line-height:1.48;color:#e0f6eb}
+.meta{gap:8px;margin-top:21px;font-size:13px;font-weight:550;color:var(--mint);flex-wrap:wrap}
+.meta:before{content:"";height:6px;width:6px;background:var(--mint);border-radius:50%}
+.linkbar{padding:19px 2px;flex-wrap:wrap;font-size:14px;font-weight:580}
+.item{align-items:start;border-top:1px solid var(--edge);padding:29px 0;gap:16px}
+.num{color:#006759;background:#deefe4;display:inline-grid;place-items:center;width:34px;height:28px;border-radius:7px;font:600 13px/1.4 var(--mono);flex-shrink:0}
+.text{min-width:0;flex:1;display:grid;grid-template-columns:minmax(0, .43fr) minmax(0,1fr);gap:22px}
+.item h2,.item h3{font-size:20px;line-height:1.32;letter-spacing:-.021em;text-wrap:balance}
+.copy{min-width:0;color:var(--muted)}
+.copy b{color:var(--ink);font-weight:655}
+.copy p+p,.copy p+ul,.copy ul+p{margin-top:12px}
+.copy ul{padding-inline-start:20px;margin-bottom:0}
+li::marker{color:#107767}
+li+li{margin-top:5px}
+code,pre{font:500 .9em/1.55 var(--mono)}
+code{background:#e3eee6;color:var(--pine);border-radius:5px;padding:2px 4px}
+pre{padding:16px 17px;background:#0e4037;color:#effdf5;overflow:auto;width:100%;border-radius:13px;tab-size:2;white-space:pre;outline-offset:3px}
+pre code{padding:0;font-size:.99em;background:transparent;color:inherit}
+pre code::first-line{color:#ffce8b}
+.figure{margin:15px 0;gap:7px;align-items:stretch;flex-wrap:wrap}
+.figure span{background:#fff;border:1px solid var(--edge);border-radius:12px;display:flex;flex-direction:column;flex:1;padding:11px;min-width:74px;font:600 13px/1.3 var(--mono);color:#516760}
+.figure strong{font:710 20px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#143b34;margin-top:6px}
+.figure span.short{background:#fff0db;border-color:#f3d3ad;color:#7e4610}
+.figure span.over{background:#dbf8e9;border-color:#bfe8d3;color:#06594b}
+.figure .short strong,.figure .over strong{color:inherit}
+.contact{background:#e6f0e7;border-radius:19px;padding:25px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.contact strong{font-size:20px;letter-spacing:-.025em}
+.contact p{font-size:15px;color:var(--muted);margin-top:5px;max-width:545px}
+.contact a{padding:13px 17px;color:white;background:var(--pine);border-radius:11px;font-size:15px;font-weight:640;text-decoration:none;flex-shrink:0}
+.contact a:hover{background:var(--green)}
+footer{margin-top:30px;border-top:1px solid var(--edge)}
+.tail{padding:24px 0;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+@media(max-width:780px){.text{display:block}.copy{margin-top:11px}.item{padding:24px 0}.item h2,.item h3{padding-top:1px}.contact{flex-direction:column;align-items:flex-start;gap:17px}.rack{width:200px;right:-78px;opacity:.37}.intro{max-width:86%}.contact a{flex-shrink:1}}
+@media(max-width:520px){.brand{font-size:17px;gap:7px}.brand svg{width:32px;height:32px;border-radius:8px}.top{min-height:64px;gap:5px}nav{gap:2px}nav a{padding:8px;font-size:13px}article{padding-top:19px;scroll-margin-top:64px}.mast{border-radius:19px;padding:24px 20px}.rack{opacity:.19;top:-59px;right:-70px}.intro{max-width:none}.item{display:block;position:relative}.item h2,.item h3{padding-left:44px;min-height:28px;font-size:19px}.num{position:absolute}.contact{padding:21px}.copy{font-size:15.5px}.linkbar{font-size:13px}.figure strong{font-size:17px}.figure span{padding:9px}pre{padding:13px;font-size:13px}.meta{margin-top:17px}.tail{gap:6px}}
+@media(max-width:350px){.wrap{width:calc(100% - 28px)}.brand{font-size:15px}.brand svg{width:29px;height:29px}.top nav a{padding:7px 6px;font-size:12px}.mast{padding:22px 17px}pre{font-size:12px}.contact a{font-size:14px}}
+@media print{header{position:static}nav,.linkbar{display:none}.item,.mast,.contact{break-inside:avoid}.mast,.contact,.contact a,pre{background:white;color:#15362f}.intro,.key,.meta{color:#15362f}.rack{display:none}article#zh{break-before:page}.item{padding:16px 0}}
+</style></head>
+<body><header><div class="wrap top"><div class="brand"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><defs><linearGradient id="base" x1="0" y1="0" x2=".92" y2="1"><stop stop-color="#0B5B50"/><stop offset="1" stop-color="#042F2C"/></linearGradient>
+<linearGradient id="amber" x2=".45" y2="1"><stop stop-color="#FFD48F"/><stop offset="1" stop-color="#FF923D"/></linearGradient>
+<linearGradient id="mint" x2="0" y2="1"><stop stop-color="#BCFFE4"/><stop offset="1" stop-color="#4FDDB1"/></linearGradient>
+<linearGradient id="paper" x2=".4" y2="1"><stop stop-color="#FFFFF7"/><stop offset="1" stop-color="#F4EFDB"/></linearGradient></defs><path fill="url(#base)" d="M0 0h1024v1024H0z"/><g transform="translate(512 512) scale(1.04) translate(-512 -512)"><g>
+<path d="M204 244Q204 206 242 206H442Q480 206 480 244V436Q480 474 442 474H242Q204 474 204 436Z" fill="url(#paper)"/>
+<path d="M290 206h104v49c0 13-10 24-24 24h-56c-14 0-24-11-24-24z" fill="#137263"/>
+<path d="M544 244Q544 206 582 206H782Q820 206 820 244V436Q820 474 782 474H582Q544 474 544 436Z" fill="url(#amber)"/>
+<path d="M630 206h104v49c0 13-10 24-24 24h-56c-14 0-24-11-24-24z" fill="#A74A19"/>
+<path d="M204 578Q204 540 242 540H442Q480 540 480 578V770Q480 808 442 808H242Q204 808 204 770Z" fill="url(#mint)"/>
+<path d="M290 540h104v49c0 13-10 24-24 24h-56c-14 0-24-11-24-24z" fill="#117565"/>
+<path d="M577 672l84 88 163-177" fill="none" stroke="#A8FFDB" stroke-width="80" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g></svg><span>AstroShelf <b>Count</b></span></div><nav aria-label="Language / 语言"><a href="#en" lang="en">English</a><a href="#zh" lang="zh-Hans">中文</a></nav></div></header>
+<main class="wrap">
+<article id="en" lang="en" aria-labelledby="title-en">
+<div class="mast"><svg class="rack" viewBox="0 0 240 240" fill="none" stroke="#aaebcc" stroke-width="1.3" aria-hidden="true"><defs><g id="box"><rect x="5" y="5" width="61" height="60" rx="9"/><path d="M24 5v13h23V5M18 49h18m-18 6h11"/></g><g id="row"><use href="#box"/><use href="#box" x="78"/><use href="#box" x="156"/></g></defs><use href="#row"/><use href="#row" y="78"/><use href="#row" y="156"/><path d="M17 112l14 13 22-26" stroke="#ffbe6e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 72h229M0 150h229M0 228h229" stroke-width="3"/></svg><div class="key">ASTROSHELF COUNT</div><h1 id="title-en" class="en">Product support</h1><p class="intro">Set up a count, compare the physical and expected quantities, and export a report from your device.</p><div class="meta"><time datetime="2026-12-14">Updated December 14, 2026</time></div></div>
+<div class="linkbar"><a href="privacy.html#en">Privacy policy ↗</a><a href="#zh">简体中文 ↓</a></div>
+<section class="item"><span aria-hidden="true" class="num">01</span><div class="text"><h2>Start a count</h2><div class="copy"><p>Tap <b>New count</b> to create a blank list. Enter a bin, SKU, item name and expected quantity for each row. You can switch between English and Simplified Chinese on the home screen.</p><p>To practice, tap <b>Try a sample count</b> on iPhone or <b>Load sample</b> on Android. These records are fictional. Copies keep the sample label, so start a new count for real work.</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">02</span><div class="text"><h2>Import a CSV</h2><div class="copy"><p>Choose a file with the system picker or paste the text. The first line must contain these four column names in this order. Try this fictional list in an empty round.</p><pre tabindex="0"><code>bin,sku,name,expected
+A-01,00018,Seal,16
+B-01,00018,Seal,8
+C-01,00018,Seal,10</code></pre><p><b>iPhone</b> · In a round, open <b>List → Import CSV</b>. Select <b>Check import</b>, then confirm to append the rows.</p><p><b>Android</b> · Use <b>Import CSV</b> on the home screen, then <b>Import as new count</b>. This creates a separate round.</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">03</span><div class="text"><h2>If import fails</h2><div class="copy"><ul><li>Use UTF-8 and comma separators. Limit each import to 1,048,576 bytes and each round to 500 data rows.</li><li>Fill in all four fields. Use one to nine digits for expected quantities, including 0. Keep bin, SKU and item name within 60, 100 and 160 characters respectively.</li><li>Use each bin and SKU pair only once. Leading and trailing spaces and case differences do not distinguish a pair.</li><li>Quote fields that contain commas. Keep each item on one line to work across both platforms. Use text format for bin and SKU columns in spreadsheets to preserve leading zeros.</li></ul><p>A failed import adds no rows. Check the file and try the entire batch again.</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">04</span><div class="text"><h2>Record a blind count</h2><div class="copy"><p>Open <b>Count</b> and search by bin, SKU or name. Tap a row, enter the quantity you find and save it. Save <b>0</b> for a confirmed empty bin. Clear a count to mark it uncounted again.</p><p>This view hides expected quantities to support a blind count. The list and review views still show them to anyone with access to the app.</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">05</span><div class="text"><h2>Check matching SKUs across bins</h2><div class="copy"><p>In <b>Review</b>, variance equals counted quantity minus expected quantity. Uncounted rows have no variance. For the example above, enter 13 in A-01, 11 in B-01 and leave C-01 uncounted.</p><div class="figure"><span class="short">A-01<strong>−3</strong></span><span class="over">B-01<strong>+3</strong></span><span>C-01<strong>Uncounted</strong></span></div><p>Up to three units of SKU <b>00018</b> warrant a cross-bin check. One bin still needs counting. A matching shortage and surplus do not prove a misplaced item. Recount both bins before acting. The app never moves stock or adjusts your inventory records automatically.</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">06</span><div class="text"><h2>Export or repeat</h2><div class="copy"><p>Export the entire round from <b>Review</b>, even if a filter is active. Copy CSV text, save a file or share it. The report adds <code>counted</code>, <code>variance</code> and <code>status</code> to the four input columns. For <code>uncounted</code> rows, counted and variance are blank.</p><p>Keep the seven-column report for reconciliation. It cannot restore a round directly. To reuse a list with counts cleared, choose <b>Start a fresh round</b> on iPhone or <b>Manage → Copy for a new round</b> on Android.</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">07</span><div class="text"><h2>Delete a round</h2><div class="copy"><p>Save any reports you need before deleting a round or changing devices. We cannot recover the records from a server.</p><p><b>iPhone</b> · Open the round’s ••• menu, choose <b>Delete round</b> and confirm.</p><p><b>Android</b> · Open the count and choose <b>Manage → Delete this count</b>, then confirm.</p><p>Other rounds and copies outside the app remain separate. To remove all local records, delete the app and its data. Offloading or archiving may keep data on your device.</p></div></div></section>
+<aside class="contact"><div><strong>Need help?</strong><p>Tell us your device model, operating system, app version and the step where you got stuck. Use fictional rows and leave out inventory records or customer details.</p></div><a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a></aside>
+</article>
+<article id="zh" lang="zh-Hans" aria-labelledby="title-zh">
+<div class="mast"><svg class="rack" viewBox="0 0 240 240" fill="none" stroke="#aaebcc" stroke-width="1.3" aria-hidden="true"><use href="#row"/><use href="#row" y="78"/><use href="#row" y="156"/><path d="M17 112l14 13 22-26" stroke="#ffbe6e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 72h229M0 150h229M0 228h229" stroke-width="3"/></svg><div class="key">ASTROSHELF COUNT</div><h2 id="title-zh" class="zh">产品支持</h2><p class="intro">从一张库位清单开始，录入实盘数量，核对差异，再从本机导出盘点报告。</p><div class="meta"><time datetime="2026-12-14">更新于 2026 年 12 月 14 日</time></div></div>
+<div class="linkbar"><a href="privacy.html#zh">隐私政策 ↗</a><a href="#en">English ↑</a></div>
+<section class="item"><span aria-hidden="true" class="num">01</span><div class="text"><h3>新建盘点</h3><div class="copy"><p>在首页选择「新建盘点」，逐行填写库位、料号、名称和账面数量。首页右上角可以切换英文与简体中文。</p><p>初次使用，可在 iPhone 选择「试用示例盘点」，在 Android 选择「载入示例」。示例数据均为虚构，复制后仍有示例标记。正式使用请新建盘点。</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">02</span><div class="text"><h3>导入 CSV</h3><div class="copy"><p>从系统文件选择器选取 CSV，或直接粘贴文本。首行列名及顺序必须与下方一致。可在空白盘点中试用这份虚构清单。</p><pre tabindex="0"><code>bin,sku,name,expected
+A-01,00018,Seal,16
+B-01,00018,Seal,8
+C-01,00018,Seal,10</code></pre><p><b>iPhone</b> · 打开盘点单，选择「清单 → 导入 CSV」，点「检查导入」，确认后追加到当前清单。</p><p><b>Android</b> · 在首页选择「导入 CSV」，再点「导入为新盘点」。导入成功后会新建独立的一轮盘点。</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">03</span><div class="text"><h3>导入失败时如何检查</h3><div class="copy"><ul><li>使用 UTF-8 编码和英文逗号。每次导入最多 1,048,576 字节，每张盘点单最多 500 行数据。</li><li>四列均需填写。账面数量填写 1 至 9 位整数，可填 0。库位、料号和名称长度分别不超过 60、100 和 160 个字符。</li><li>同一库位和料号的组合不可重复。检查重复时会忽略首尾空白和大小写差异。</li><li>字段内有英文逗号时，用英文双引号括起。为兼容两个平台，每件物料单独占一行，字段内不要换行。表格软件中将库位和料号列设为文本，可保留前导零。</li></ul><p>校验不通过时整批不会导入。请修正后重新导入。</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">04</span><div class="text"><h3>记录实盘数</h3><div class="copy"><p>iPhone 打开「实盘」，Android 打开「盲盘」。按库位、料号或名称搜索，点一行输入实物数量并保存。确认没有库存时，明确记录 <b>0</b>。清空实盘数可将该行恢复为未盘。</p><p>盲盘页隐藏账面数，方便独立清点。能访问应用的人仍可在清单或复核页面查看账面数。</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">05</span><div class="text"><h3>跨库位复点</h3><div class="copy"><p>在 iPhone 的「复核」或 Android 的「差异」页，差额等于实盘数减账面数，未盘行不计差额。以上方示例为例，A-01 录入 13，B-01 录入 11，C-01 保持未盘。</p><div class="figure"><span class="short">A-01<strong>−3</strong></span><span class="over">B-01<strong>+3</strong></span><span>C-01<strong>未盘</strong></span></div><p>料号 <b>00018</b> 有两个库位分别盘亏和盘盈 3 件，最多可核对 3 件，另有 1 个库位未盘。数量相抵无法证明物料放错，请到对应库位复点。应用不会自动移库或改账。</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">06</span><div class="text"><h3>导出报告或再盘一次</h3><div class="copy"><p>从复核或差异页导出，即使当前有筛选，报告也包含整张盘点单。可复制 CSV 文本、保存文件或分享。报告在原有四列后新增 <code>counted</code>（实盘数）、<code>variance</code>（差额）及 <code>status</code>（状态）。未盘行的状态为 <code>uncounted</code>，实盘数与差额均留空。</p><p>七列报告用于对账，无法直接恢复盘点单。要沿用清单并清空实盘数，请在 iPhone 选择「复制并重新盘点」，在 Android 选择「管理 → 复制为新一轮」。</p></div></div></section>
+<section class="item"><span aria-hidden="true" class="num">07</span><div class="text"><h3>删除盘点记录</h3><div class="copy"><p>删除或换机前，请先另存需要的报告。我们无法从服务器恢复本机记录。</p><p><b>iPhone</b> · 打开盘点单的「•••」菜单，选择「删除盘点单」并确认。</p><p><b>Android</b> · 打开盘点单，选择「管理 → 删除本次盘点」并确认。</p><p>其他盘点单和应用外的副本仍会保留。如需清除全部本机记录，请删除应用及其数据。仅卸载程序并保留文稿或归档应用，可能留下数据。</p></div></div></section>
+<aside class="contact"><div><strong>需要协助？</strong><p>请说明设备型号、系统版本、应用版本和遇到问题的步骤。请使用虚构示例，无需发送真实库存或客户资料。</p></div><a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a></aside>
+</article>
+</main>
+<footer><div class="wrap tail"><span>© 2026 AstroBridge Technology Limited</span><a href="privacy.html#en">Privacy policy</a><a href="privacy.html#zh" lang="zh-Hans">隐私政策</a></div></footer>
+</body></html>
