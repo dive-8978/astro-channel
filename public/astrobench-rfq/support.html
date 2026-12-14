@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#102e39">
+<meta name="description" content="Get help with part numbers, quote comparisons and supplier PDFs. For a question about the app, email our team.">
+<title>AstroBench RFQ · Product Support / 产品支持</title>
+<style>
+:root{--ink:#102e39;--quiet:#476068;--teal:#006e63;--paper:#f5f6f2;--edge:#d5e1dc;--gold:#ffcb7d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:100%/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere;text-rendering:optimizeLegibility}
+a{color:var(--teal);text-underline-offset:4px;text-decoration-thickness:1px}
+a:focus-visible{outline:3px solid #e69b38;outline-offset:4px;border-radius:4px}
+.wrap{width:min(100% - 32px,920px);margin-inline:auto}
+header{background:#fff;border-bottom:1px solid var(--edge)}
+.top{display:flex;gap:9px;align-items:center;justify-content:space-between;min-height:74px;flex-wrap:wrap;padding-block:12px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:730;font-size:1.05rem;letter-spacing:-.025em}
+.brand svg{border-radius:11px;width:37px;height:37px;flex:none}
+.brand b{color:var(--teal)}
+nav{display:flex;border:1px solid var(--edge);border-radius:30px;align-items:center;background:var(--paper);padding:0 4px}
+nav a{display:inline-flex;align-items:center;min-height:40px;font-size:.86rem;font-weight:620;text-decoration:none;padding-inline:8px}
+nav a+a:before{content:"";width:1px;height:16px;background:#c5d5d0;margin-right:14px}
+main{padding-bottom:38px}
+article{padding-block:22px 8px;scroll-margin-top:4px}
+.mast{position:relative;overflow:hidden;isolation:isolate;padding:24px 20px;border-radius:22px;background:linear-gradient(110deg,#102e39 20%,#0c5155);color:white}
+.mast:before{position:absolute;content:"";z-index:-1;inset:0;background:radial-gradient(#90c5bd38 1px,transparent 1.15px) 0 0/15px 15px;mask-image:linear-gradient(90deg,transparent 32%,black)}
+.drawing{position:absolute;width:252px;height:252px;right:-92px;top:-91px;z-index:-1;opacity:.28}
+.over,.num{font:650 .8rem/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.1em}
+.over{color:var(--gold);display:flex;align-items:center;gap:12px}
+.over:before{content:"";height:2px;width:22px;background:var(--gold)}
+h1,h2,h3,p{margin:0}
+h1,.zhhead{font-weight:720;letter-spacing:-.035em;font-size:clamp(2rem,6.2vw,3.55rem);line-height:1.09;margin-block:16px 13px}
+.lead{color:#e1f2ef;max-width:570px;font-size:1.04rem;line-height:1.55}
+.when{margin-top:16px;font-size:.88rem;color:#c5e3dc}
+.mast .email{display:inline-flex;margin-top:18px;background:white;border-radius:11px;color:var(--teal);font-size:1rem;padding:11px 16px;max-width:100%;text-decoration:none;font-weight:650}
+.jump{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:15px 3px;margin-bottom:6px;font-size:.92rem;font-weight:600}
+.jump a{display:inline-block;padding-block:6px}
+.topics{background:#fff;border:1px solid var(--edge);border-radius:20px;padding-inline:19px}
+.topic{display:grid;grid-template-columns:28px 1fr;gap:5px;padding:21px 0}
+.topic+.topic{border-top:1px solid var(--edge)}
+.num{color:var(--teal);line-height:1.95}
+.topic h2,.topic h3{font-size:1.11rem;line-height:1.35;letter-spacing:-.015em}
+.body{grid-column:2;color:var(--quiet)}
+.body p+p{margin-top:10px}
+b,strong{font-weight:660;color:var(--ink)}
+.enclosure{margin:18px 0;padding:20px 22px;border-radius:18px;border:1px solid #c5e3da;background:#e4f3ed}
+.enclosure p{font-size:.95rem;color:var(--quiet);margin:6px 0}
+.enclosure .email{font-size:1.07rem;font-weight:660}
+footer{background:#fff;border-top:1px solid var(--edge);color:var(--quiet);padding-block:22px 32px;font-size:.87rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+footer .legal{font-weight:660;letter-spacing:.025em;font-size:.8rem;color:var(--ink)}
+[lang="zh-Hans"] .body{line-height:1.8}
+@media(min-width:680px){
+.wrap{width:min(100% - 72px,920px)}
+.top{min-height:88px}.brand{font-size:1.3rem;gap:12px}.brand svg{height:46px;width:46px;border-radius:13px}
+nav a{font-size:.94rem;padding-inline:14px}nav a+a:before{margin-right:22px}
+article{padding-top:34px}.mast{padding:40px 42px;border-radius:26px}.lead{max-width:71%;font-size:1.1rem}
+.drawing{top:50%;right:-60px;width:320px;height:320px;transform:translateY(-50%);opacity:.76}
+.jump{font-size:1rem;padding:18px 6px;margin-bottom:4px}
+.topics{padding-inline:34px}.topic{grid-template-columns:38px 29% 1fr;gap:18px;padding:28px 0}.body{grid-column:3}.topic h2,.topic h3{font-size:1.17rem}
+.enclosure{padding:24px 32px}.enclosure p{max-width:68ch}
+}
+@media print{
+body{background:#fff}.top{min-height:auto}.drawing,.jump,nav{display:none}.mast{background:#fff;color:var(--ink);padding-inline:0}.over,.lead,.when{color:var(--quiet)}
+.topic,.enclosure{break-inside:avoid}article+article{break-before:page}.topics,.enclosure{border:none;padding-inline:0}.top{border-bottom:1px solid var(--edge)}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><div class="brand"><svg width="44" height="44" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1=".08" y1="0" x2=".88" y2=".99"><stop stop-color="#146570"/><stop offset=".52" stop-color="#0D3D48"/><stop offset="1" stop-color="#08222E"/></linearGradient>
+  <linearGradient id="ivory" x1=".18" y1="0" x2=".7" y2="1"><stop stop-color="#FFFDF4"/><stop offset="1" stop-color="#DCEDE7"/></linearGradient>
+  <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14AE96"/><stop offset="1" stop-color="#006E67"/></linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#FFD879"/><stop offset="1" stop-color="#FFA735"/></linearGradient>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dx="0" dy="24" stdDeviation="23" flood-color="#001B23" flood-opacity=".32"/></filter>
+</defs>
+<rect width="44" height="44" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false" fill="url(#bg)"/>
+<g transform="translate(485 509) rotate(-9)" filter="url(#shadow)">
+<rect x="-251" y="-319" width="502" height="638" rx="70" fill="url(#ivory)"/>
+<rect x="-181" y="-244" width="208" height="36" rx="18" fill="#103F46"/>
+<circle cx="163" cy="-226" r="19" fill="#088778"/>
+<path d="M-181 151h214M-181 226H-50" fill="none" stroke="#739E99" stroke-linecap="round" stroke-width="31"/>
+<path d="M-34 -150Q-19 -159 -4 -150L107 -86Q122 -77 122 -60V61Q122 78 107 87L-4 151Q-19 160 -34 151L-145 87Q-160 78 -160 61V-60Q-160 -77 -145 -86Z" transform="translate(-3 -28) scale(.85)" fill="url(#aqua)"/>
+<circle cx="-19" cy="-28" r="54" fill="#F1F7EE"/>
+</g>
+<g filter="url(#shadow)"><circle cx="714" cy="685" r="153" fill="url(#amber)"/>
+<path d="M640 686l50 50 100-106" stroke="#12383D" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="43"/></g>
+</svg>
+<span>AstroBench <b>RFQ</b></span></div>
+<nav aria-label="Language / 语言"><a href="#en" lang="en">English</a><a href="#zh" lang="zh-Hans">中文</a></nav></div></header>
+<main class="wrap">
+<article id="en" lang="en" aria-labelledby="title-en">
+<div class="mast"><svg class="drawing" aria-hidden="true" viewBox="0 0 320 320" fill="none" stroke="#a6d7ca" stroke-width="1">
+<circle cx="160" cy="160" r="140" stroke-dasharray="6 7"/><circle cx="160" cy="160" r="115"/>
+<circle cx="160" cy="160" r="71"/><circle cx="160" cy="160" r="47" stroke="#ffc676" stroke-width="3"/><circle cx="160" cy="160" r="34"/>
+<path d="M160 0V66M160 254V320M0 160H66M254 160H320"/>
+<g stroke-width="2"><circle cx="160" cy="69" r="10" transform="rotate(0 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(45 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(90 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(135 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(180 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(225 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(270 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(315 160 160)"/></g></svg>
+<div class="over">ASTROBENCH RFQ</div>
+<h1 class="zhhead" id="title-en">Product Support</h1>
+<p class="lead">Get help with part numbers, quote comparisons and supplier PDFs. For a question about the app, email our team.</p>
+<a class="email" href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<p class="when">iPhone and Android · Version 1.0</p>
+</div>
+<div class="jump"><a href="privacy.html#en">Privacy Policy ↗</a><a href="#zh">简体中文 ↓</a></div>
+<div class="topics">
+<section class="topic"><span class="num" aria-hidden="true">01</span><h2>Make a request</h2><div class="body"><p>Choose <b>New request</b>. Enter a request number, machine model, controller and destination. Add each part by name, including its full part number, suffix and revision when known. Enter a whole quantity between 1 and 999,999,999.</p><p>Try the fictional sample to explore the workflow. Start a new request for actual purchasing. A duplicate of a sample keeps its sample label.</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">02</span><h2>If preview is unavailable</h2><div class="body"><p>On iPhone open <b>Checks</b>. On Android review the list under <b>Parts</b>. Fill the required fields and check the quantities. If a part number is unknown, leave it blank and explicitly mark it for supplier confirmation.</p><p>Repeated part numbers, different revisions and missing versions deserve a second look. The app checks the entries only. Confirm compatibility, availability and delivery with the supplier.</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">03</span><h2>Prepare a supplier copy</h2><div class="body"><p>Select the template language in the preview. Labels and instructions change between English and Chinese. Your entries stay in the language you typed. The supplier copy excludes private notes and the offer table.</p><p><b>iPhone</b> · Choose Copy text or Share PDF. Use the share sheet to save a file or select a destination.</p><p><b>Android</b> · Copy or share the text, or tap Save PDF and choose a location. If saving fails, check free space and try an accessible local folder.</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">04</span><h2>Compare offers</h2><div class="body"><p>Finish the part list, then open <b>Offers</b> on iPhone or <b>Compare</b> on Android. Enter a supplier name, three-letter currency code, freight and a unit price for every line. Use a decimal point and up to four decimal places. Enter 0 if freight is free.</p><p>Each total adds freight once to the sum of unit prices multiplied by quantities. There is no currency conversion or automatic tax calculation. Compare only matching currencies. After editing a part, recheck its unit price.</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">05</span><h2>Save, find or remove a draft</h2><div class="body"><p><b>iPhone</b> · Tap Save before leaving the editor. In the home list, use ••• to duplicate or delete a request.</p><p><b>Android</b> · The editor saves locally. Confirm changes in dialogs. Open a request and choose Manage to duplicate it or delete it from the device.</p><p>Search by RFQ number, model or part number. Duplicating copies internal notes and offers too. Keep any records you need before deleting the app or switching phones. An exported PDF omits internal data and cannot restore an editable draft.</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">06</span><h2>Language and device support</h2><div class="body"><p>Version 1.0 targets iPhone with iOS 17 or later and Android 8.0 or later. Use the language control on the home screen to follow your system or choose English or Chinese. The supplier template has its own language selector.</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">07</span><h2>Purchases and receipts</h2><div class="body"><p>For billing, receipt or refund questions, use the purchase history and support options of the store that handled your purchase. For a problem inside the app, email us with the device model, operating system version, app version and steps to reproduce it.</p></div></section>
+</div>
+<aside class="enclosure"><strong>Email support</strong><p>Use a fictional example if a screenshot helps. Remove names, addresses, quotes and other confidential details before sending.</p><a class="email" href="mailto:baow59671@gmail.com">baow59671@gmail.com</a></aside>
+</article>
+<article id="zh" lang="zh-Hans" aria-labelledby="title-zh">
+<div class="mast"><svg class="drawing" aria-hidden="true" viewBox="0 0 320 320" fill="none" stroke="#a6d7ca" stroke-width="1">
+<circle cx="160" cy="160" r="140" stroke-dasharray="6 7"/><circle cx="160" cy="160" r="115"/>
+<circle cx="160" cy="160" r="71"/><circle cx="160" cy="160" r="47" stroke="#ffc676" stroke-width="3"/><circle cx="160" cy="160" r="34"/>
+<path d="M160 0V66M160 254V320M0 160H66M254 160H320"/>
+<g stroke-width="2"><circle cx="160" cy="69" r="10" transform="rotate(0 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(45 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(90 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(135 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(180 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(225 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(270 160 160)"/><circle cx="160" cy="69" r="10" transform="rotate(315 160 160)"/></g></svg>
+<div class="over">ASTROBENCH RFQ</div>
+<h2 class="zhhead" id="title-zh">产品支持</h2>
+<p class="lead">查看料号检查、报价比较和询价单导出的操作说明。遇到应用问题时，请通过邮件联系我们。</p>
+<a class="email" href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<p class="when">iPhone 和 Android · 1.0 版</p>
+</div>
+<div class="jump"><a href="privacy.html#zh">隐私政策 ↗</a><a href="#en">English ↑</a></div>
+<div class="topics">
+<section class="topic"><span class="num" aria-hidden="true">01</span><h3>创建询价单</h3><div class="body"><p>选择「新建询价」或「新建询价单」，填写询价号、机型、控制器和目的地。逐项录入零件名称、完整料号及后缀，已知版本也请一并填写。数量须为 1 至 999,999,999 的整数。</p><p>可先用虚构示例熟悉流程。正式询价请新建单据，复制示例仍会保留示例标记。</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">02</span><h3>无法打开预览时</h3><div class="body"><p>iPhone 请打开「检查」，Android 请查看「零件」下的检查结果。补齐必填项并核对数量。如果料号未知，请留空并勾选由供应商确认。</p><p>重复料号、同一料号的不同版本，以及缺失的版本都需要复核。应用仅检查填写内容。请向供应商核实适配性、库存和交期。</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">03</span><h3>准备供应商副本</h3><div class="body"><p>在预览中选择模板语言。标题和说明可切换中英文，输入内容保留原文。供应商副本不包含内部备注或报价表。</p><p><b>iPhone</b> · 选择「复制文本」或「导出 PDF」。可在系统分享面板中存储文件或选择接收方。</p><p><b>Android</b> · 可复制或分享文本，或点击「存 PDF」后选择位置。保存失败时，请检查可用空间，并尝试可写入的本机文件夹。</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">04</span><h3>比较供应商报价</h3><div class="body"><p>完成零件清单后，打开「比价」。填写供应商名称、三位字母币种代码、运费与每项单价。小数请使用英文句点，最多四位小数。免运费请填 0。</p><p>合计为各项单价乘数量之和再加一次运费。应用不会换汇或自动计算税费，请只比较相同币种。修改零件后，请重新核实对应单价。</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">05</span><h3>保存、查找或删除草稿</h3><div class="body"><p><b>iPhone</b> · 离开编辑页前点击「保存」。在首页询价单旁打开「•••」菜单即可复制或删除。</p><p><b>Android</b> · 编辑时在本机保存，请在弹窗中确认更改。打开询价单后点击「管理」即可复制或从本机删除。</p><p>可按询价号、机型或料号搜索。复制单据也会复制内部备注和报价。删除应用或更换手机前，请另存所需记录。导出的 PDF 不含内部资料，也无法还原为可编辑草稿。</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">06</span><h3>语言与设备</h3><div class="body"><p>1.0 版面向装有 iOS 17 或更高版本的 iPhone，以及 Android 8.0 或更高版本的设备。首页语言菜单可选择跟随系统、英文或中文。供应商模板可单独选择语言。</p></div></section>
+<section class="topic"><span class="num" aria-hidden="true">07</span><h3>购买与收据</h3><div class="body"><p>如需查询账单、收据或申请退款，请查看原购买商店的购买记录和支持选项。应用内问题请通过邮件说明设备型号、系统版本、应用版本和复现步骤。</p></div></section>
+</div>
+<aside class="enclosure"><strong>邮件支持</strong><p>如需提供截图，建议使用虚构示例。发送前请遮去姓名、地址、报价等保密信息。</p><a class="email" href="mailto:baow59671@gmail.com">baow59671@gmail.com</a></aside>
+</article>
+</main>
+<footer><div class="wrap"><span class="legal">ASTROBRIDGE TECHNOLOGY LIMITED</span><a href="privacy.html">Privacy Policy / 隐私政策</a></div></footer>
+</body></html>
