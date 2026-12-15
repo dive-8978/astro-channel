@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1128">
+<meta name="description" content="Tap a mirror to turn it a quarter turn. Light every star on a single path and reach the satellite. Try the first puzzle here. The mirror just left of the satellite makes the connection.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>AstroBeam Relay · Game support / 游戏支持</title>
+<style>:root{color-scheme:dark;--bg:#0c1128;--fg:#f8f9ff;--light:#c4cdea;--mint:#98f5de;--gold:#ffce72;--edge:#ffffff23;--violet:#b7bfff;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--fg);background:radial-gradient(ellipse 850px 560px at 85% 125px,#3e316c95,transparent),radial-gradient(ellipse 680px 500px at 5% 0,#16355870,transparent),var(--bg)}
+#defs,.anchor,.hidden{width:1px;height:1px;position:absolute;top:0;left:0;clip-path:inset(50%);overflow:hidden}
+#defs{clip-path:none;width:0;height:0}
+.wrap{width:min(1060px,89%);margin:auto}
+.zh,#zh:target~.en{display:none}#zh:target~.zh{display:block}
+#zh:target~.zh{line-break:strict}
+a{color:var(--mint);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:#fff}
+a:focus-visible,input:focus-visible+label{outline:3px solid var(--gold);outline-offset:5px}
+h1,h2,h3,p,ol,ul{margin:0}header,footer,.wordmark,nav,.opt,.contact,.hero,.sheet,.copy h2,.banner{display:flex;align-items:center}header,footer,.contact,.hero,.sheet{justify-content:space-between}
+header{min-height:88px;border-bottom:1px solid var(--edge);gap:16px}
+.wordmark{gap:9px;font-size:23px;font-weight:750;line-height:1;letter-spacing:-.8px;white-space:nowrap}.wordmark svg{width:44px;height:44px}.wordmark b{color:var(--gold)}
+nav{gap:24px;font-size:15px;font-weight:580}nav a,footer a{text-decoration:none}.opt{border:1px solid #a5b0db70;border-radius:30px;justify-content:center;min-height:42px;padding:4px 17px;background:#19234390;color:var(--fg)}
+.hero{gap:7%;padding:48px 0;border-bottom:1px solid var(--edge)}
+.intro{max-width:625px;flex:1}
+.banner{font:650 12px/1.5 var(--mono);letter-spacing:1.6px;text-transform:uppercase;gap:10px;color:var(--mint)}
+.banner:before{content:"";display:block;width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px #9efce6a8}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.08;letter-spacing:-.04em;margin:18px 0 20px;font-weight:760;text-wrap:balance}
+h1 em{font-style:normal;color:var(--gold)}
+p{color:var(--light);text-wrap:pretty}
+p+p{margin-top:14px}
+.intro p{font-size:clamp(16px,1.6vw,19px);max-width:49ch}
+.zh h1{line-height:1.2;letter-spacing:-.02em}
+.zh .intro p{max-width:29em}
+.meta{font-size:13px;color:#b5bcdf;margin-top:23px;font-weight:570}
+.demo,.art{position:relative;flex:none;width:min(32%,315px);margin-right:3%}
+.demo:before,.art:before{content:"";position:absolute;inset:3% -10%;background:radial-gradient(ellipse,#34648999,transparent 70%);pointer-events:none}
+.demo label,.art svg{position:relative;display:block}
+.demo label{padding:9px;border:1px solid #b5bbff57;border-radius:24px;background:linear-gradient(145deg,#424877,#20254a);cursor:pointer;text-align:center;box-shadow:0 22px 43px #06091e45;user-select:none}
+.demo svg{display:block;width:100%;height:auto;border-radius:16px}
+.demo span{display:block;color:var(--gold);padding:10px 0 1px;font-size:14px;font-weight:640}
+.demo input:checked+label .off,.demo .on{display:none}
+.demo input:checked+label .on{display:block;color:var(--mint)}
+.art svg{width:100%;height:auto}
+.sheet{align-items:start;gap:8%;padding:34px 0 0}
+aside{flex:1;min-width:170px;max-width:220px;position:sticky;top:27px;padding-top:5px}
+aside p{color:#b8c0e6;font:600 12px/1.5 var(--mono);letter-spacing:1.2px;text-transform:uppercase}
+aside ul{list-style:none;padding:14px 0 0}aside li{margin:0 0 15px;font-size:15px;line-height:1.5;color:#cbd4f3}
+aside li b{display:block;font:500 clamp(20px,2.3vw,28px)/1.3 var(--mono);color:var(--fg)}
+aside li+li{padding-top:14px;border-top:1px solid var(--edge)}
+.copy{flex:1 1 68%;max-width:740px;min-width:0}
+section{padding:29px 0;border-top:1px solid var(--edge)}
+section:first-of-type{border:0;padding-top:0}
+.copy h2{align-items:baseline;gap:13px;font-size:clamp(20px,2.15vw,25px);line-height:1.35;letter-spacing:-.02em;margin-bottom:13px;text-wrap:balance}
+.copy h2 span{color:var(--mint);font:600 13px/1 var(--mono);letter-spacing:.4px}
+.copy b{color:var(--fg);font-weight:600}
+.copy p{max-width:70ch}
+.contact{background:linear-gradient(120deg,#19314d,#252850);border:1px solid #9bc9ef32;gap:24px;margin:16px 0 36px;border-radius:21px;padding:29px 32px}
+.contact h2{font-size:23px;margin-bottom:5px}
+.contact p{max-width:68ch}
+.contact a{background:var(--mint);color:#10182f;padding:14px 22px;border-radius:14px;font-weight:680;font-size:15px;text-decoration:none;flex:none;line-height:1.35}
+.contact a:hover{background:#b9ffef}
+footer{gap:20px;font-size:14px;color:var(--light);padding:23px 0 42px;border-top:1px solid var(--edge)}
+@media(max-width:790px){.wordmark{font-size:20px}.wordmark svg{width:36px;height:36px}nav{gap:16px;font-size:14px}.hero{gap:5%;padding:36px 0}.demo,.art{width:34%;margin-right:0}.demo span{font-size:13px}.sheet{display:block;padding-top:26px}aside{position:static;max-width:none}aside p{display:none}aside ul{display:flex;gap:10px;justify-content:space-between;padding:0 0 6px}aside li+li{border:0;margin-top:0;padding:0}aside li{font-size:14px}aside li b{font-size:20px}.copy{padding:24px 0 0;border-top:1px solid var(--edge)}.contact{align-items:start;flex-direction:column;padding:24px;gap:16px}}
+@media(max-width:600px){body{font-size:16px}.wrap{width:89%}header{min-height:72px;gap:8px;flex-wrap:wrap;padding:13px 0}.wordmark{gap:5px;font-size:17px}.wordmark svg{width:29px;height:29px}nav{gap:10px;font-size:14px}.opt{min-height:38px;padding:3px 12px}.hero{padding:28px 0 24px;gap:20px;flex-direction:column;align-items:start}.demo{width:min(73%,260px);align-self:center}.art{width:175px;align-self:center}.meta{margin-top:13px}h1{font-size:clamp(35px,10vw,47px);margin:12px 0 14px}.sheet{padding-top:17px}aside li{font-size:13px}aside li b{font-size:17px}.copy h2{font-size:21px;gap:9px}.copy h2 span{font-size:12px}section{padding:23px 0}.contact{padding:18px 16px}.contact a{max-width:100%;padding:12px 13px;font-size:14px;overflow-wrap:anywhere}footer{align-items:start;flex-direction:column;gap:12px;padding:0 0 34px;border-top:0}.zh .art{width:158px}}
+@media(max-width:378px){nav{gap:8px;font-size:13px}.opt{padding:4px 10px}.wordmark{font-size:16px}.wordmark svg{width:25px;height:25px}.demo{width:80%}}
+@media print{.anchor,nav,.demo,.art,aside,footer a{display:none}body{font-size:11pt;background:white;color:#151936}.sheet{display:block}.wrap,.copy{max-width:none;width:auto}.hero,section,.contact,footer,header{padding:10px 0;border:none;break-inside:avoid}.contact{display:block;background:none;margin:0}.contact a{padding:0;background:none}h1{font-size:26pt}.copy h2,.contact h2{font-size:15pt}p,.wordmark b,h1 em,.banner,.meta,.copy b,footer,.copy h2 span{color:#151936}}
+.wordmark em{font-style:normal;color:var(--gold)}
+@media(max-width:355px){.wordmark{font-size:15px;gap:3px}.wordmark svg{width:22px}nav{font-size:12px;gap:6px}.opt{padding:3px 8px}.wrap{width:91%}}
+</style></head>
+<body>
+<span id="en" aria-hidden="true" class="anchor"></span><span id="zh" aria-hidden="true" class="anchor"></span>
+<svg id="defs" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true">
+ <defs>
+ <linearGradient id="moon" x2=".3" y2="1"><stop stop-color="#ffd8a2"/><stop offset=".42" stop-color="#ff877c"/><stop offset="1" stop-color="#ba487d"/></linearGradient>
+ <linearGradient id="sky" x2=".85" y2="1"><stop stop-color="#332d61"/><stop offset=".58" stop-color="#202246"/><stop offset="1" stop-color="#142945"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#f7fffe"/><stop offset=".56" stop-color="#98f9e4"/><stop offset=".57" stop-color="#5ad3c8"/><stop offset="1" stop-color="#1d858e"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="0.7" y2="1"><stop stop-color="#8782aa"/><stop offset=".45" stop-color="#686992"/><stop offset="1" stop-color="#3d446e"/></linearGradient>
+ <linearGradient id="prism" x2=".3" y2="1"><stop stop-color="#fffcc4"/><stop offset=".5" stop-color="#ffda6e"/><stop offset="1" stop-color="#ff8e42"/></linearGradient>
+ <linearGradient id="panel"><stop stop-color="#668bef"/><stop offset="1" stop-color="#454ebd"/></linearGradient>
+ <symbol id="sat" viewBox="0 0 100 100">
+  <g transform="rotate(-25 50 50)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <path stroke="#7382c5" stroke-width="7" d="M16 55H84"/>
+   <g fill="url(#panel)" stroke="#aeaefa" stroke-width="2"><rect x="4" y="41" width="23" height="30" rx="3"/><rect x="73" y="41" width="23" height="30" rx="3"/></g>
+   <path stroke="#a5caff" opacity=".75" stroke-width="1.5" d="M15.5 41v30M5 51h21M5 61h21M84.5 41v30M74 51h21M74 61h21"/>
+   <rect x="33" y="33" width="34" height="43" rx="9" fill="#8086bb" stroke="#1b1d40" stroke-width="3"/>
+   <rect x="35" y="33" width="30" height="36" rx="7" fill="#edecff"/>
+   <path fill="#ffb75e" d="M35 60H65V65H35Z"/>
+   <circle cx="50" cy="47" r="8" fill="#23294c"/><circle cx="50" cy="47" r="4.2" fill="currentColor"/>
+   <path d="M50 34V21" stroke="#bcbef9" stroke-width="5"/>
+   <path d="M32 15Q33 32 50 32T68 15Z" fill="#aebee5" stroke="#202349" stroke-width="2.5"/>
+   <path d="M33 15H67" stroke="#ffffff" stroke-width="4"/><path d="M50 15V7" stroke="#ffc55d" stroke-width="3"/><circle cx="50" cy="7" r="3.5" fill="#ffe39b"/>
+   <path d="M44 76V83H56V76" fill="#b0bbe2"/>
+  </g>
+ </symbol>
+ <symbol id="comet" viewBox="0 0 100 100">
+  <path fill="#171936" d="M18 43L40 20L69 21L86 40L81 71L60 88L30 83L13 66Z"/>
+  <path fill="url(#stone)" d="M16 37L39 15L67 17L84 37L78 65L58 81L30 77L12 59Z"/>
+  <path fill="#a1a2c7" opacity=".7" d="M16 37L39 15L67 17L44 22L22 40L12 59Z"/>
+  <path fill="#46496e" d="M66 18L84 37L78 65L58 81L30 77L56 72L72 56L74 36Z"/>
+  <g fill="#393d65" opacity=".78"><ellipse cx="35" cy="43" rx="10" ry="8" transform="rotate(-38 35 43)"/><circle cx="55" cy="57" r="6"/><circle cx="57" cy="31" r="3.5"/><circle cx="36" cy="63" r="3.5"/></g>
+  <path stroke="#abaacd" opacity=".68" stroke-width="2" fill="none" stroke-linecap="round" d="M28 50q7 5 16-5M51 62q5 4 9-1"/>
+ </symbol>
+ <symbol id="beacon" viewBox="0 0 100 100"><path d="M50 12Q57 44 87 50Q57 57 50 88Q43 57 13 50Q43 44 50 12Z" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M50 25L55 45L75 50L55 55L50 75L45 55L25 50L45 45Z" fill="#fff9d7"/></symbol>
+ <symbol id="emitter" viewBox="0 0 100 100">
+  <circle cx="45" cy="50" r="35" fill="#111831" stroke="#69699c" stroke-width="2"/><circle cx="45" cy="50" r="29" fill="#263158"/>
+  <path d="M23 31L15 15H35L47 32M23 69L15 85H35L47 68" fill="#f28975" stroke="#321e45" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="12" y="31" width="55" height="38" rx="11" fill="#f3f1f9" stroke="#1e1f40" stroke-width="3"/>
+  <path d="M14 55Q14 67 25 67H60V57Z" fill="#a0abd6"/>
+  <rect x="52" y="33" width="19" height="34" rx="5" fill="#ff826c" stroke="#24244a" stroke-width="3"/>
+  <path fill="#ffc566" d="M66 38H75Q81 43 81 50Q81 57 75 62H66Z"/><ellipse fill="#fffcbe" cx="78" cy="50" rx="4" ry="10"/>
+  <path fill="#232b52" d="M29 40L44 50L29 60Z"/><path stroke="#ffbd60" stroke-width="3" d="M21 43V57"/>
+ </symbol>
+ <symbol id="u-turn" viewBox="0 0 24 24"><path d="M4 9h10a6 6 0 0 1 0 12h-3M9 4 4 9l5 5"/></symbol>
+ <symbol id="reset" viewBox="0 0 24 24"><path d="M4.4 9a8 8 0 1 1 0 6M4 4v5h5"/></symbol>
+ <symbol id="bulb" viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9ZM10 21h4"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+ <symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 9l6 6m0-6-6 6"/></symbol>
+ <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Zm13-1q4 4 0 8m3-11q7 7 0 14"/></symbol>
+ <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+ </defs>
+</svg>
+<div class="wrap en" lang="en">
+<header><div class="wordmark">
+   <svg viewBox="0 0 64 64" aria-hidden="true">
+    <g transform="rotate(-33 32 32)"><ellipse cx="32" cy="32" rx="31" ry="9" fill="none" stroke="#ffce72" stroke-width="4"/><circle cx="32" cy="32" r="21" fill="url(#moon)"/><path d="M1 32C1 45 63 45 63 32" fill="none" stroke="#ffe092" stroke-width="4"/><circle cx="62" cy="34" r="2.5" fill="#fff1c3"/></g>
+    <path fill="#9ff2e0" d="M50 2q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8"/>
+   </svg><span>AstroBeam <em>Relay</em></span>
+  </div><nav><a href="privacy.html#en">Privacy</a><a class="opt" href="#zh" lang="zh-Hans">中文</a></nav></header>
+<main><div class="hero"><div class="intro"><div class="banner">Player guide</div><h1>One beam.<br><em>Every star.</em></h1><p>Tap a mirror to turn it a quarter turn. Light every star on a single path and reach the satellite. Try the first puzzle here. The mirror just left of the satellite makes the connection.</p><div class="meta">Level 01  ·  First Light  ·  One turn</div></div><div class="demo"><input id="hint-en" class="hidden" type="checkbox" aria-label="First level illustration. Turn the mirror left of the satellite."><label for="hint-en">
+<svg aria-hidden="true" viewBox="0 0 500 500">
+<rect width="500" height="500" fill="url(#sky)"/>
+<path d="M100 0V500M200 0V500M300 0V500M400 0V500M0 100H500M0 200H500M0 300H500M0 400H500" stroke="#bacafa" stroke-opacity=".22" stroke-width="2"/>
+<g class="off" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M50 350H350V150H150V0" stroke="#ffb342" stroke-width="24" opacity=".15"/><path d="M50 350H350V150H150V0" stroke="#ffb342" stroke-width="10"/><path d="M50 350H350V150H150V0" stroke="#fffccd" stroke-width="4"/></g><g class="on" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M50 350H350V150H450" stroke="#78ffdc" stroke-width="24" opacity=".15"/><path d="M50 350H350V150H450" stroke="#78ffdc" stroke-width="10"/><path d="M50 350H350V150H450" stroke="#fffccd" stroke-width="4"/></g>
+<use href="#emitter" x="4" y="304" width="92" height="92"/>
+<use href="#beacon" x="220" y="320" width="60" height="60" color="#ffcf72"/>
+<circle cx="450" cy="150" r="41" stroke="#acbdff" fill="#aaaace18" stroke-dasharray="5 4" stroke-width="2"/>
+<use href="#sat" x="404" y="104" width="92" height="92" color="#a3f5d6"/>
+<use href="#comet" x="311" y="11" width="78" height="78"/><use href="#comet" x="111" y="211" width="78" height="78"/><use href="#comet" x="411" y="411" width="78" height="78"/>
+<g class="" transform="translate(150 150)"><circle r="34" fill="#183454" stroke="#85c1d9" stroke-width="2"/><g transform="rotate(45)"><rect x="-37" y="-8" width="74" height="16" rx="5" fill="url(#glass)" stroke="#eeffff" stroke-width="1.7"/><path d="M-15 6L-8 -6M-6 6L1 -6" stroke="white" stroke-width="3"/></g></g><g class="" transform="translate(350 350)"><circle r="34" fill="#183454" stroke="#85c1d9" stroke-width="2"/><g transform="rotate(-45)"><rect x="-37" y="-8" width="74" height="16" rx="5" fill="url(#glass)" stroke="#eeffff" stroke-width="1.7"/><path d="M-15 6L-8 -6M-6 6L1 -6" stroke="white" stroke-width="3"/></g></g><g class="off" transform="translate(350 150)"><circle r="34" fill="#183454" stroke="#85c1d9" stroke-width="2"/><g transform="rotate(45)"><rect x="-37" y="-8" width="74" height="16" rx="5" fill="url(#glass)" stroke="#eeffff" stroke-width="1.7"/><path d="M-15 6L-8 -6M-6 6L1 -6" stroke="white" stroke-width="3"/></g></g><g class="on" transform="translate(350 150)"><circle r="34" fill="#183454" stroke="#85c1d9" stroke-width="2"/><g transform="rotate(-45)"><rect x="-37" y="-8" width="74" height="16" rx="5" fill="url(#glass)" stroke="#eeffff" stroke-width="1.7"/><path d="M-15 6L-8 -6M-6 6L1 -6" stroke="white" stroke-width="3"/></g></g>
+<path class="off" d="M308 157A43 43 0 0 1 342 108M392 143A43 43 0 0 1 358 192" stroke="#ffce72" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg><span class="off">Tap to turn the gold-ringed mirror</span><span class="on">Linked! Tap to reset</span></label></div></div>
+<div class="sheet"><aside><p>Game guide</p><ul><li><b>36</b>main puzzles</li><li><b>366</b>daily puzzles in rotation</li><li><b>2</b>languages</li></ul></aside><div class="copy"><section><h2><span aria-hidden="true">01</span>How do I get past a tricky turn?</h2><p>Follow the beam from the emitter. A rock or the edge of the board stops the light. Reaching the satellite while missing even one star leaves the puzzle open.</p><p>Choose <b>Hint</b> to mark one mirror with a gold ring. Tap it yourself to change the path. A hint adds no move. <b>Undo</b> takes back a turn and <b>Reset</b> restarts this puzzle. On iPhone, swipe left on the board to undo or right for a hint.</p></section><section><h2><span aria-hidden="true">02</span>What do the gold scores mean?</h2><p>Open <b>Levels</b> using the four squares at the top right. Choose any of the 36 puzzles across three chapters. Selecting a puzzle starts it over. The game keeps your fewest moves for each completed level. A gold score means you reached the target, even if you used hints.</p></section><section><h2><span aria-hidden="true">03</span>How does the daily challenge work?</h2><p>In <b>Levels</b>, select <b>Daily challenge</b>. The device’s local date picks one of 366 puzzles in a repeating cycle. The date shown is month/day. You can play offline.</p><p>Finish on consecutive puzzle dates to build a streak. Replaying the same date can improve your score, but adds no extra day. After a missed date, the next win starts a new streak. An open puzzle keeps its date past midnight. Reopen Daily challenge for today’s puzzle. Changing your clock or time zone may affect the puzzle and streak.</p></section><section><h2><span aria-hidden="true">04</span>Do I have to pay for hints or daily puzzles?</h2><p>AstroBeam Relay is free. Every puzzle and hint is included. You can play offline, with no ads, sign-in or in-app purchases.</p></section><section><h2><span aria-hidden="true">05</span>Where are my scores?</h2><p>The game saves your scores and language locally. Reopening starts your most recently selected main level from the beginning. A half-finished path and your undo history do not carry over. Daily scores are separate from main levels. There is no account or cloud save. Deleting the app or clearing app data can erase your progress.</p></section><section><h2><span aria-hidden="true">06</span>How do I change language or sound?</h2><p>The game opens in English the first time. Tap <b>中文</b> to switch to Simplified Chinese and <b>EN</b> to return to English. The speaker button toggles sound effects. Sound starts off each time the game loads.</p></section><section><h2><span aria-hidden="true">07</span>The game will not open. What can I try?</h2><p>On iPhone, use iOS 17 or later and tap <b>Retry</b> if offered. On Android 8 or later, check that Android System WebView is enabled and up to date, then tap <b>Try again</b>. If the problem continues, reopen the app. Avoid clearing storage if you want to keep your scores.</p></section></div></div>
+<div class="contact"><div><h2>Still stuck?</h2><p>Email the level number or daily puzzle date and describe what happened. You may include the phone model and system version. Please leave out personal details, passwords and payment information.</p></div><a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a></div></main>
+<footer><span>© 2026 AstroBridge Technology Limited</span><a href="privacy.html#en">Privacy</a></footer>
+</div>
+<div class="wrap zh" lang="zh-Hans">
+<header><div class="wordmark">
+   <svg viewBox="0 0 64 64" aria-hidden="true">
+    <g transform="rotate(-33 32 32)"><ellipse cx="32" cy="32" rx="31" ry="9" fill="none" stroke="#ffce72" stroke-width="4"/><circle cx="32" cy="32" r="21" fill="url(#moon)"/><path d="M1 32C1 45 63 45 63 32" fill="none" stroke="#ffe092" stroke-width="4"/><circle cx="62" cy="34" r="2.5" fill="#fff1c3"/></g>
+    <path fill="#9ff2e0" d="M50 2q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8"/>
+   </svg><span>AstroBeam <em>Relay</em></span>
+  </div><nav><a href="privacy.html#zh">隐私政策</a><a class="opt" href="#en" lang="en">English</a></nav></header>
+<main><div class="hero"><div class="intro"><div class="banner">玩法指南</div><h1>一道光，<br><em>点亮所有星星。</em></h1><p>轻点镜子即可转动 90°。让同一条光线依次穿过全部星星，最后到达卫星。试试图中的第一关，转动卫星左边的镜子就能接通光路。</p><div class="meta">第 01 关　·　第一束光　·　目标 1 步</div></div><div class="demo"><input id="hint-cn" class="hidden" type="checkbox" aria-label="第一关示意图，试着转动卫星左侧的镜子"><label for="hint-cn">
+<svg aria-hidden="true" viewBox="0 0 500 500">
+<rect width="500" height="500" fill="url(#sky)"/>
+<path d="M100 0V500M200 0V500M300 0V500M400 0V500M0 100H500M0 200H500M0 300H500M0 400H500" stroke="#bacafa" stroke-opacity=".22" stroke-width="2"/>
+<g class="off" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M50 350H350V150H150V0" stroke="#ffb342" stroke-width="24" opacity=".15"/><path d="M50 350H350V150H150V0" stroke="#ffb342" stroke-width="10"/><path d="M50 350H350V150H150V0" stroke="#fffccd" stroke-width="4"/></g><g class="on" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M50 350H350V150H450" stroke="#78ffdc" stroke-width="24" opacity=".15"/><path d="M50 350H350V150H450" stroke="#78ffdc" stroke-width="10"/><path d="M50 350H350V150H450" stroke="#fffccd" stroke-width="4"/></g>
+<use href="#emitter" x="4" y="304" width="92" height="92"/>
+<use href="#beacon" x="220" y="320" width="60" height="60" color="#ffcf72"/>
+<circle cx="450" cy="150" r="41" stroke="#acbdff" fill="#aaaace18" stroke-dasharray="5 4" stroke-width="2"/>
+<use href="#sat" x="404" y="104" width="92" height="92" color="#a3f5d6"/>
+<use href="#comet" x="311" y="11" width="78" height="78"/><use href="#comet" x="111" y="211" width="78" height="78"/><use href="#comet" x="411" y="411" width="78" height="78"/>
+<g class="" transform="translate(150 150)"><circle r="34" fill="#183454" stroke="#85c1d9" stroke-width="2"/><g transform="rotate(45)"><rect x="-37" y="-8" width="74" height="16" rx="5" fill="url(#glass)" stroke="#eeffff" stroke-width="1.7"/><path d="M-15 6L-8 -6M-6 6L1 -6" stroke="white" stroke-width="3"/></g></g><g class="" transform="translate(350 350)"><circle r="34" fill="#183454" stroke="#85c1d9" stroke-width="2"/><g transform="rotate(-45)"><rect x="-37" y="-8" width="74" height="16" rx="5" fill="url(#glass)" stroke="#eeffff" stroke-width="1.7"/><path d="M-15 6L-8 -6M-6 6L1 -6" stroke="white" stroke-width="3"/></g></g><g class="off" transform="translate(350 150)"><circle r="34" fill="#183454" stroke="#85c1d9" stroke-width="2"/><g transform="rotate(45)"><rect x="-37" y="-8" width="74" height="16" rx="5" fill="url(#glass)" stroke="#eeffff" stroke-width="1.7"/><path d="M-15 6L-8 -6M-6 6L1 -6" stroke="white" stroke-width="3"/></g></g><g class="on" transform="translate(350 150)"><circle r="34" fill="#183454" stroke="#85c1d9" stroke-width="2"/><g transform="rotate(-45)"><rect x="-37" y="-8" width="74" height="16" rx="5" fill="url(#glass)" stroke="#eeffff" stroke-width="1.7"/><path d="M-15 6L-8 -6M-6 6L1 -6" stroke="white" stroke-width="3"/></g></g>
+<path class="off" d="M308 157A43 43 0 0 1 342 108M392 143A43 43 0 0 1 358 192" stroke="#ffce72" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg><span class="off">点图转动金圈镜子</span><span class="on">连接成功！点图还原</span></label></div></div>
+<div class="sheet"><aside><p>游戏概览</p><ul><li><b>36</b>主线关卡</li><li><b>366</b>每日挑战轮换题</li><li><b>2</b>界面语言</li></ul></aside><div class="copy"><section><h2><span aria-hidden="true">01</span>光线明明到了卫星，为什么没过关？</h2><p>从发射器顺着光线看，碰到陨石或棋盘边缘，光路就会中断。即使已经到达卫星，只要漏掉一颗星星，也需要调整光路。</p><p>点<b>提示</b>，再轻点出现金圈的镜子。提示本身不计步。<b>撤销</b>会退回一步，<b>重置</b>会重新开始本关。在 iPhone 上，也可以在棋盘上向左轻扫撤销，向右轻扫获取提示。</p></section><section><h2><span aria-hidden="true">02</span>金色成绩表示什么？</h2><p>点右上角四个方格的<b>选关</b>按钮，就能从三章共 36 关中任选一关。选中后会从起点开始。游戏会记住每关通关时的最少步数。达到目标步数，成绩就会变成金色，使用过提示也能获得金色成绩。</p></section><section><h2><span aria-hidden="true">03</span>怎样参加每日挑战？</h2><p>在<b>选关</b>里打开<b>每日挑战</b>。游戏按设备本地日期从 366 道题中每天选一道，循环轮换，离线也能玩。日期按月/日显示。</p><p>连续完成相邻日期的挑战即可累积连胜。同一天重复过关可以刷新最少步数，连胜天数只记一次。中间漏掉一天，下次通关从 1 天重新计算。跨过午夜后，已打开的题目仍按原日期计算。重新打开每日挑战即可进入当天的题目。调整设备日期或时区可能影响题目和连胜。</p></section><section><h2><span aria-hidden="true">04</span>提示和每日挑战要收费吗？</h2><p>AstroBeam Relay 可免费下载。所有关卡、每日挑战和提示都可免费使用。游戏无需登录，全程离线，无广告、无应用内购买。</p></section><section><h2><span aria-hidden="true">05</span>重开游戏后能继续吗？</h2><p>成绩和语言保存在本机。重开时会从最近选择的主线关卡起点开始，未完成的光路和撤销记录不保留。每日挑战单独计分。游戏没有账号或云存档。删除应用或清除应用数据可能丢失成绩。</p></section><section><h2><span aria-hidden="true">06</span>怎么切换语言和音效？</h2><p>首次启动默认显示英文。点右上角的<b>中文</b>切换到简体中文，点 <b>EN</b> 切回英文。扬声器按钮可开关音效。每次重新加载游戏时，音效默认关闭。</p></section><section><h2><span aria-hidden="true">07</span>游戏打不开怎么办？</h2><p>iPhone 需要 iOS 17 或更高版本，出现<b>重试</b>按钮时可以点按重试。Android 需要 8.0 或更高版本，请确认已启用并更新 Android System WebView，然后点<b>重试</b>（英文系统显示 <b>Try again</b>）。如果仍无法打开，可重新启动游戏。为保留成绩，请先不要清除应用数据。</p></section></div></div>
+<div class="contact"><div><h2>还需要帮助？</h2><p>可以通过邮件告诉我们关卡编号或每日挑战日期，以及遇到的问题。也可以附上手机型号和系统版本。请勿发送个人资料、密码或付款信息。</p></div><a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a></div></main>
+<footer><span>© 2026 AstroBridge Technology Limited</span><a href="privacy.html#zh">隐私政策</a></footer>
+</div>
+</body></html>

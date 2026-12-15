@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';img-src data:;connect-src 'none';base-uri 'none';form-action 'none'">
+<meta name="theme-color" content="#0b0d20">
+<meta name="description" content="Two free space puzzle games in your browser. Send light to a satellite in AstroBeam Relay or balance a cargo ship in AstroBay. No ads or purchases.">
+<title>AstroBridge Games · AstroBeam Relay &amp; AstroBay</title>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#080b1a}
+body{margin:0;color:#f2f4ff;background:radial-gradient(ellipse 60% 66% at 17% 34%,#24294d70,transparent),radial-gradient(ellipse 54% 65% at 95% 69%,#12354a68,transparent);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+:root{--soft:#b9c2db;--light:#fdfeff;--muted:#96a4c4;--mint:#8ef5dd}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+svg{display:block;flex:none}h1,h2,p{margin:0}
+#zh{position:absolute;inset:0 auto auto 0}
+.cn,#zh:target~* .en{display:none!important}#zh:target~* .cn{display:inline!important}
+#zh:target~* .cn.flex{display:inline-flex!important}
+.space{position:fixed;inset:0;pointer-events:none;opacity:.6;overflow:hidden;z-index:0}
+.space svg{width:100%;height:100%}
+.shell{max-width:1156px;padding:0 42px 20px;margin:auto;position:relative}
+header,.brand,.switch,.actions,.launch,.links,footer,.lead,.mission,.stars{display:flex;align-items:center}
+header,.actions,footer,.lead{justify-content:space-between}
+header{height:84px;border-bottom:1px solid #8692bc36}
+.brand{font-size:21px;line-height:1.2;font-weight:750;letter-spacing:-.65px;gap:10px}
+.brand b{color:var(--mint);font-weight:650}
+.switch{min-height:44px;gap:7px;font-size:14px;color:#d5dcf5;font-weight:600;border:1px solid #44506e;background:#14192c;padding:0 16px;border-radius:24px}
+.switch:hover{background:#273149}
+.lead{position:relative;padding:42px 0 35px;gap:18px;isolation:isolate}
+.lead h1{font-size:clamp(34px,4.5vw,56px);letter-spacing:-.045em;line-height:1.14;font-weight:750;text-wrap:balance}
+.lead p{color:var(--soft);font-size:17px;margin-top:12px}
+.lead svg{position:absolute;right:0;top:10%;width:36%;height:82%;z-index:-1}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+article{--accent:#ffce7a;--wash:#382f59;position:relative;isolation:isolate;display:flex;flex-direction:column;min-width:0;border-radius:28px;border:1px solid #524a78;box-shadow:0 16px 42px #0002,inset 0 1px 0 #ffffff1c;background:linear-gradient(153deg,#232346,#191931 76%);overflow:hidden}
+article.bay{--accent:var(--mint);--wash:#1b4855;background:linear-gradient(153deg,#182f42,#102237 76%);border-color:#326171}
+.art{position:relative;display:block;overflow:hidden;aspect-ratio:560/244;background:linear-gradient(150deg,#302456,#171833)}
+.art>svg{width:100%;height:100%;transition:transform .32s}
+.body{padding:25px 27px 24px;flex:1;display:flex;flex-direction:column}
+.mission{font-size:13px;font-weight:650;color:var(--accent);letter-spacing:.1px;gap:8px}
+.mission i{width:3px;height:3px;border-radius:50%;background:currentColor}
+h2{font-size:clamp(25px,3.3vw,37px);font-weight:750;letter-spacing:-.035em;line-height:1.2;margin:7px 0}
+h2 em{font-style:normal;color:var(--accent)}
+.body p{font-size:16px;color:#ced4ea;text-wrap:pretty;max-width:42ch;line-height:1.5;margin-bottom:24px}
+.actions{margin-top:auto;gap:8px}
+.launch{color:#111429;background:var(--accent);font-weight:730;font-size:16px;min-height:50px;justify-content:center;gap:12px;border-radius:16px;padding:0 21px;transition:filter .16s}
+.launch::after{content:"";position:absolute;inset:0;z-index:1}
+.launch:focus-visible{outline-offset:3px}
+article:has(.launch:hover) .art>svg{transform:scale(1.032)}
+.launch:hover{box-shadow:0 0 18px #ffffff24}
+.links{gap:20px;position:relative;z-index:2}
+.links a{min-height:44px;display:inline-flex;align-items:center;color:#ced8ed;font-size:14px;font-weight:530}
+.links a:hover{text-decoration:underline;text-underline-offset:4px}
+footer{color:#97a3c2;font-size:13px;padding:26px 2px 7px;gap:8px;flex-wrap:wrap}
+footer .stars{gap:7px}
+@media(max-width:950px){
+ .shell{padding:0 26px 18px}.cards{gap:18px}.body{padding:22px}
+ .lead svg{width:31%}.lead p{font-size:16px}
+ .links{gap:12px}.launch{font-size:15px;padding:0 16px;gap:8px}
+}
+@media(max-width:780px){
+ .shell{padding:0 15px 12px}.cards{gap:12px}
+ .lead svg{width:24%}.lead p{font-size:15px}.lead{padding:27px 0}
+ .body{padding:18px 16px}.launch{padding:0 12px}.links a{font-size:13px}
+ .body p{font-size:15px}.links{gap:10px}article{border-radius:21px}
+}
+@media(max-width:660px){
+ .shell{max-width:490px}.cards{grid-template-columns:1fr;gap:15px}
+ header{height:66px}.brand{font-size:18px;gap:7px}.brand svg{width:32px;height:32px}.switch{padding:0 12px;font-size:13px}
+ .lead{padding:18px 0 15px}.lead h1{font-size:clamp(26px,7.5vw,34px);max-width:100%}
+ .lead p{font-size:14px;margin-top:7px;max-width:100%}.lead svg{display:none}
+ .art{aspect-ratio:560/214}.art>svg{width:100%;height:100%;object-fit:cover}
+ .body{padding:14px 17px 13px}.mission{font-size:12px;gap:7px}
+ h2{font-size:26px;margin:4px 0}.body p{font-size:14px;line-height:1.45;margin-bottom:13px}
+ .launch{font-size:15px;min-height:44px;padding:0 18px;gap:10px;border-radius:14px}
+ .links{gap:17px}.links a{font-size:14px}
+ footer{font-size:12px;padding:19px 0 8px;gap:4px}
+}
+@media(max-width:360px){
+ .shell{padding:0 11px 10px}.brand{font-size:16px;gap:5px}.switch{padding:0 9px}
+ .links{gap:10px}.links a{font-size:13px}.launch{padding:0 12px}.body{padding:12px 13px}
+}
+@media(prefers-reduced-motion:reduce){.art>svg,.launch{transition:none}article:has(.launch:hover) .art>svg{transform:none}}
+.a11y{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+</style></head><body>
+<span id="zh"></span>
+<div class="space" aria-hidden="true"><svg width="100%" height="100%">
+<defs>
+ <pattern id="field" width="354" height="288" patternUnits="userSpaceOnUse">
+  <g fill="#b8b8fa"><circle cx="32" cy="90" r="1"/><circle cx="78" cy="20" r=".8"/><circle cx="152" cy="252" r="1"/><circle cx="290" cy="190" r=".7"/><circle cx="237" cy="36" r=".8"/><circle cx="120" cy="112" r="1"/><circle cx="194" cy="126" r=".7"/><circle cx="318" cy="50" r="1.1"/><circle cx="80" cy="212" r=".7"/><circle cx="334" cy="263" r="1"/><circle cx="178" cy="150" r=".6"/><circle cx="180" cy="48" r=".7"/></g>
+ </pattern>
+ <symbol id="world" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12H21"/></g></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+ <path id="spark" d="M0-14C2-3 3-2 14 0 3 2 2 3 0 14-2 3-3 2-14 0-3-2-2-3 0-14Z"/>
+ <linearGradient id="peach" x1=".15" y1=".15" x2=".82" y2=".85"><stop stop-color="#fff3a7"/><stop offset=".32" stop-color="#ffa35f"/><stop offset=".65" stop-color="#ff7ca7"/><stop offset="1" stop-color="#9a61b5"/></linearGradient>
+</defs>
+<rect width="100%" height="100%" fill="url(#field)" opacity=".4"/></svg></div>
+<div class="shell">
+<header>
+ <div class="brand">
+  <svg width="39" height="39" viewBox="0 0 42 42" aria-hidden="true"><path d="M6 24a15 15 0 1 1 6 10" fill="none" stroke="#87ebdb" stroke-width="3.3" stroke-linecap="round"/><path d="M3 33Q10 20 31 15Q18 22 15 32Z" fill="#8ef5dd"/><use href="#spark" transform="translate(34 9) scale(.57)" fill="#ffd283" stroke="#0e1125" stroke-width="2"/></svg>
+  <span>AstroBridge <b>Games</b></span>
+ </div>
+ <a class="switch en" href="#zh" lang="zh-Hans"><svg width="17" height="17" aria-hidden="true"><use href="#world"/></svg>中文</a>
+ <a class="switch cn flex" href="#en" lang="en"><svg width="17" height="17" aria-hidden="true"><use href="#world"/></svg>English</a>
+</header>
+<main>
+ <div class="lead">
+  <div>
+   <h1><span class="en">Choose your mission</span><span class="cn" lang="zh-Hans">选一个太空任务</span></h1>
+   <p><span class="en">Play free in your browser. No sign-up, ads or purchases.</span><span class="cn" lang="zh-Hans">打开就能免费玩，无需注册，没有广告和内购。</span></p>
+  </div>
+  <svg viewBox="0 0 380 140" aria-hidden="true">
+   <defs><linearGradient id="trail"><stop stop-color="#7186bd" stop-opacity="0"/><stop offset="1" stop-color="#8bc0f4" stop-opacity=".85"/></linearGradient></defs>
+   <path d="M-12 129Q88 65 181 72C275 79 264 119 223 105C170 86 261 18 363 24" stroke="url(#trail)" stroke-dasharray="4 6" stroke-width="1.6" fill="none"/>
+   <g transform="translate(174 57) rotate(-22)"><ellipse rx="69" ry="16" fill="none" stroke="#9da7fe" stroke-width="3.5" opacity=".45"/><circle r="37" fill="url(#peach)"/><path d="M-34-12Q-12-3 36-8M-32 18Q-9 25 28 21" stroke="#ffdfac" stroke-opacity=".36" stroke-width="5" fill="none"/><path d="M-69 0A69 16 0 0 0 69 0" stroke="#c1c5ff" stroke-width="4" fill="none"/></g>
+   <g fill="#ffe897"><use href="#spark" transform="translate(308 60) scale(.65)"/><use href="#spark" transform="translate(63 39) scale(.45)"/></g>
+   <g transform="translate(346 24) rotate(13)"><path d="M-14-11 16 0-14 11-8 0Z" fill="#a9ffea"/><path d="M-8 0 16 0-14 11Z" fill="#4fc7c9"/></g>
+  </svg>
+ </div>
+ <div class="cards">
+ <article>
+ <div class="art" aria-hidden="true">
+ <svg viewBox="0 0 560 244" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  
+ <linearGradient id="ray-moon" x2=".3" y2="1"><stop stop-color="#ffd8a2"/><stop offset=".42" stop-color="#ff877c"/><stop offset="1" stop-color="#ba487d"/></linearGradient>
+ <linearGradient id="ray-sky" x2=".85" y2="1"><stop stop-color="#2c205a"/><stop offset=".58" stop-color="#211a4e"/><stop offset="1" stop-color="#10133d"/></linearGradient>
+ <linearGradient id="ray-glass" x2="0" y2="1"><stop stop-color="#f7fffe"/><stop offset=".56" stop-color="#98f9e4"/><stop offset=".57" stop-color="#5ad3c8"/><stop offset="1" stop-color="#1d858e"/></linearGradient>
+ <linearGradient id="ray-stone" x1="0" y1="0" x2="0.7" y2="1"><stop stop-color="#8782aa"/><stop offset=".45" stop-color="#686992"/><stop offset="1" stop-color="#3d446e"/></linearGradient>
+ <linearGradient id="ray-prism" x2=".3" y2="1"><stop stop-color="#fffcc4"/><stop offset=".5" stop-color="#ffda6e"/><stop offset="1" stop-color="#ff8e42"/></linearGradient>
+ <linearGradient id="ray-panel"><stop stop-color="#668bef"/><stop offset="1" stop-color="#454ebd"/></linearGradient>
+ <linearGradient id="ray-hull" x2=".25" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#eaecff"/><stop offset=".48" stop-color="#b5c6f9"/><stop offset="1" stop-color="#6974bd"/></linearGradient>
+ <linearGradient id="ray-red" x2=".25" y2="1"><stop stop-color="#fff786"/><stop offset=".2" stop-color="#ff9755"/><stop offset=".6" stop-color="#ff4967"/><stop offset="1" stop-color="#9a236e"/></linearGradient>
+ <linearGradient id="ray-cyan" x2=".2" y2="1"><stop stop-color="#dcffff"/><stop offset=".32" stop-color="#65ffff"/><stop offset=".54" stop-color="#15ebfa"/><stop offset="1" stop-color="#3041cf"/></linearGradient>
+ <linearGradient id="ray-metal" x2=".45" y2="1"><stop stop-color="#d3d6ff"/><stop offset=".21" stop-color="#5361cc"/><stop offset=".6" stop-color="#2e2676"/><stop offset="1" stop-color="#7061db"/></linearGradient>
+ <radialGradient id="ray-glow"><stop stop-color="#fffa96" stop-opacity=".88"/><stop offset=".52" stop-color="#ff871a" stop-opacity=".42"/><stop offset="1" stop-color="#ff8721" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ray-ice"><stop stop-color="#8bffff" stop-opacity=".85"/><stop offset="1" stop-color="#23d5ff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ray-tile" cx=".3" cy="0" r="1"><stop stop-color="#514488" stop-opacity=".42"/><stop offset="1" stop-color="#252258" stop-opacity=".72"/></radialGradient>
+ <linearGradient id="ray-tileRim" x2="0" y2="1"><stop stop-color="#9385ee" stop-opacity=".46"/><stop offset=".47" stop-color="#6968dd" stop-opacity=".19"/><stop offset="1" stop-color="#4a49a2" stop-opacity=".36"/></linearGradient>
+ <symbol id="ray-sat" viewBox="0 0 100 100">
+ <g transform="rotate(-23 50 50)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M8 60H92" stroke="#161639" stroke-width="15"/><path d="M8 57H92" stroke="url(#ray-hull)" stroke-width="9"/>
+ <path fill="#1e1761" stroke="#090827" stroke-width="3" d="M3 36H28V74H3ZM72 36H97V74H72Z"/>
+ <path fill="url(#ray-cyan)" stroke="#c6faff" stroke-width="2" d="M4 36H27V71H4ZM73 36H96V71H73Z"/>
+ <path stroke="#354cc3" stroke-width="2.5" d="M15 37V70M85 37V70M5 48H26M5 59H26M74 48H95M74 59H95"/>
+ <path d="M45 22H55V90H45Z" fill="#ffbb34" stroke="#6d327c" stroke-width="2"/>
+ <rect x="28" y="30" width="44" height="53" rx="14" fill="url(#ray-metal)" stroke="#151043" stroke-width="3"/>
+ <rect x="30" y="30" width="40" height="47" rx="13" fill="url(#ray-hull)" stroke="#e9efff" stroke-width="2"/>
+ <rect x="31" y="39" width="38" height="24" rx="12" fill="#100e39" stroke="#8484d8" stroke-width="2"/>
+ <path d="M42 48V54M58 48V54" stroke="currentColor" stroke-width="6"/>
+ <path d="M43 69H57" stroke="#ff8046" stroke-width="5"/>
+ <path d="M30 11Q29 29 50 29T70 11Z" fill="url(#ray-hull)" stroke="#48458d" stroke-width="2"/>
+ <ellipse cx="50" cy="11" rx="20" ry="4" fill="#929cdb" stroke="#fff" stroke-width="2"/>
+ <path d="M50 12V4" stroke="#fff" stroke-width="3"/><circle cx="50" cy="4" r="4" fill="#ffcb30"/>
+ </g></symbol>
+ <symbol id="ray-comet" viewBox="0 0 100 100">
+ <path d="M9 55L21 25 44 12 73 18 91 44 84 76 56 93 22 84Z" fill="#100d35" stroke="#100c2a" stroke-width="4"/>
+ <path d="M8 46L20 20 45 7 72 15 90 40 83 69 55 86 21 77Z" fill="url(#ray-stone)" stroke="#aba0ef" stroke-width="2"/>
+ <path d="M8 46L20 20 45 7 72 15 49 15 25 26Z" fill="#d1ceff"/><path d="M8 46 25 26 23 54 52 71 55 86 21 77Z" fill="#565397"/>
+ <path d="M55 86 52 71 73 47 72 15 90 40 83 69Z" fill="#37366e"/><path d="M45 7 72 15 73 47 59 30Z" fill="#afa8ec" opacity=".42"/>
+ <g fill="#292b5e" stroke="#a49de4" stroke-width="2"><ellipse cx="40" cy="35" rx="12" ry="10" transform="rotate(-30 40 35)"/><circle cx="57" cy="55" r="7"/><circle cx="30" cy="54" r="4"/><circle cx="62" cy="30" r="4"/></g>
+ </symbol>
+ <symbol id="ray-beacon" viewBox="0 0 100 100">
+ <path d="M50 4 64 33 96 38 73 60 78 93 50 77 22 93 27 60 4 38 36 33Z" stroke="#8a331e" stroke-width="6" stroke-linejoin="round" fill="#ff8211"/>
+ <path d="M50 3 64 32 96 37 73 59 78 89 50 74 22 89 27 59 4 37 36 32Z" stroke="#fff49c" stroke-width="5" stroke-linejoin="round" fill="#ffbb1d"/>
+ <path fill="#fffda1" d="M50 3 36 32 50 51 64 32ZM4 37 50 51 36 32ZM96 37 50 51 73 59Z"/>
+ <path d="M50 3V51L64 32ZM22 89 50 51 27 59ZM78 89 50 51 50 74Z" fill="#ff8711"/>
+ <path d="M22 89 50 51 50 74ZM64 32 50 51 96 37Z" fill="#ffe83a"/>
+ <path d="M45 22 48 33 58 36 48 39 45 49 42 39 31 36 42 33Z" fill="#fff"/>
+ </symbol>
+ <symbol id="ray-emitter" viewBox="0 0 100 100">
+ <g stroke-linejoin="round">
+ <path fill="url(#ray-red)" stroke="#211343" stroke-width="4" d="M26 41 17 12Q38 6 57 34V66Q38 94 17 88L26 59Z"/>
+ <path d="M27 17 41 25M27 83 41 75" stroke="#ffce9c" stroke-width="4" stroke-linecap="round"/>
+ <path d="M10 50 26 38V62Z" fill="#ffba3b"/><path d="M4 50 24 45V55Z" fill="#fff8b5"/>
+ <rect x="17" y="31" width="15" height="38" rx="5" fill="url(#ray-metal)" stroke="#080f39" stroke-width="3"/>
+ <path d="M27 31Q54 18 79 32V68Q54 82 27 69Z" fill="url(#ray-hull)" stroke="#201042" stroke-width="3"/>
+ <path d="M30 32Q48 25 65 30L53 37H30Z" fill="#fff"/>
+ <path d="M64 28Q81 27 92 45V55Q81 73 64 72Q73 50 64 28Z" fill="url(#ray-red)" stroke="#713368" stroke-width="2"/>
+ <circle cx="46" cy="50" r="16" fill="#1e2354" stroke="#979edb" stroke-width="3"/><circle cx="46" cy="50" r="10" fill="url(#ray-cyan)"/><ellipse cx="43" cy="46" rx="5" ry="3" fill="#fff" transform="rotate(-25 43 46)"/>
+ <ellipse cx="88" cy="50" rx="8" ry="14" fill="#ffaf2e"/><ellipse cx="90" cy="50" rx="5" ry="10" fill="#fffbc7"/>
+ </g></symbol>
+ <symbol id="ray-lens" viewBox="0 0 100 100">
+ <path d="M8 46 16 38H84L92 46V58L84 66H16L8 58Z" fill="#0c154d" stroke="#061133" stroke-width="2"/>
+ <path d="M8 44 16 36H84L92 44V55L84 63H16L8 55Z" fill="url(#ray-cyan)" stroke="#baffff" stroke-width="2"/>
+ <path d="M16 39H84L78 46H22Z" fill="#ecffff"/>
+ <path d="M11 44 20 48H80L89 44V53L81 59H19L11 53Z" fill="#0cc2eb"/>
+ <path d="M17 39 23 47 17 58 10 52V45ZM83 39 77 47 83 58 90 52V45Z" fill="#82fffe"/>
+ <path d="M18 58 27 52H74L82 58Z" fill="#3671d9"/>
+ <path d="M40 39 28 57H36L48 39ZM53 39 41 57H45L57 39Z" fill="#e1ffff" opacity=".81"/>
+ <path d="M21 47H80" stroke="white" stroke-width="2" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="ray-u-turn" viewBox="0 0 24 24"><path d="M4 9h10a6 6 0 0 1 0 12h-3M9 4 4 9l5 5"/></symbol>
+ <symbol id="ray-reset" viewBox="0 0 24 24"><path d="M4.4 9a8 8 0 1 1 0 6M4 4v5h5"/></symbol>
+ <symbol id="ray-bulb" viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9ZM10 21h4"/></symbol>
+ <symbol id="ray-next" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+ <symbol id="ray-list" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+ <symbol id="ray-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 9l6 6m0-6-6 6"/></symbol>
+ <symbol id="ray-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Zm13-1q4 4 0 8m3-11q7 7 0 14"/></symbol>
+ <symbol id="ray-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="ray-check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+ <linearGradient id="nebula" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#40336b"/><stop offset=".7" stop-color="#212246"/><stop offset="1" stop-color="#222f55"/></linearGradient>
+  <linearGradient id="mirror" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#80ffe6"/><stop offset=".55" stop-color="#4ccacb"/><stop offset="1" stop-color="#20989e"/></linearGradient>
+  <pattern id="grid" width="62" height="62" x="0" y="29" patternUnits="userSpaceOnUse"><path d="M0 62V0H62" stroke="#a394f5" opacity=".25" fill="none" stroke-width="1.2"/><circle r="2" fill="#c1c7ff" opacity=".38"/></pattern>
+  <g id="disc"><circle r="25" cy="3" fill="#070e28"/><circle r="24" fill="#132553" stroke="#6fabff" stroke-width="1.7"/><circle r="17" fill="#174672" stroke="#32efff" stroke-width="2.5"/><use href="#ray-lens" x="-30.5" y="-30.5" width="61" height="61"/></g>
+  <filter id="light" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="6"/></filter>
+  <g id="lit"><circle r="17" fill="#fc8044" opacity=".95" filter="url(#light)"/><use href="#ray-beacon" x="-22.5" y="-22.5" width="45" height="45"/></g>
+  <path id="beam" d="M93 182V60H279V184H461" fill="none" stroke-linejoin="round"/>
+  <g id="rock"><use href="#ray-comet" x="-26" y="-26" width="52" height="52"/></g>
+ </defs>
+ <rect width="560" height="244" fill="url(#nebula)"/>
+ <circle cx="5" cy="-60" r="138" fill="#987ada" opacity=".07"/><circle cx="5" cy="-60" r="149" fill="none" stroke="#b0a0ff" opacity=".16" stroke-width="4"/>
+ <rect width="560" height="244" fill="url(#grid)"/><rect width="560" height="244" fill="url(#field)" opacity=".6"/>
+ <use href="#beam" stroke="#ff7945" filter="url(#light)" stroke-width="11"/><use href="#beam" stroke="#ff9e45" stroke-width="5"/><use href="#beam" stroke="#fff6be" stroke-width="2.5"/>
+ <use href="#lit" x="186" y="60"/><use href="#lit" x="279" y="122"/><use href="#lit" x="374" y="184"/>
+ <use href="#disc" transform="translate(93 60) rotate(-45)"/><use href="#disc" transform="translate(279 60) rotate(45)"/><use href="#disc" transform="translate(279 184) rotate(45)"/>
+ <use href="#disc" transform="translate(403 60) rotate(-45)" opacity=".72"/><use href="#disc" transform="translate(155 184) rotate(45)" opacity=".72"/>
+ <use href="#rock" transform="translate(466 119) rotate(-26) scale(.94)"/><use href="#rock" transform="translate(217 121) rotate(32) scale(.8)"/><use href="#rock" transform="translate(340 60) scale(.58)"/>
+ <g transform="translate(93 181) rotate(-90)"><use href="#ray-emitter" x="-34.5" y="-34.5" width="69" height="69"/></g><g transform="translate(467 184) rotate(-16)"><use href="#ray-sat" x="-41.5" y="-41.5" width="83" height="83"/></g></svg></div>
+ <div class="body">
+  <div class="mission"><span class="en">36 levels</span><span class="cn" lang="zh-Hans">36 关</span><i></i><span class="en">Daily challenge</span><span class="cn" lang="zh-Hans">每日挑战</span></div>
+  <h2>AstroBeam <em>Relay</em></h2>
+  <p><span class="en">Turn the mirrors to light every star and send the beam to the satellite.</span><span class="cn" lang="zh-Hans">转动反射镜，让光束点亮所有星星，最后抵达卫星。</span></p>
+  <div class="actions">
+   <a class="launch" href="../astrobeam-relay/play.html"><span class="a11y">AstroBeam Relay · </span><span class="en">Play now</span><span class="cn" lang="zh-Hans">立即玩</span><svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+   <div class="links">
+    <a class="en" href="../astrobeam-relay/support.html">Support<span class="a11y"> · AstroBeam Relay</span></a><a class="en" href="../astrobeam-relay/privacy.html">Privacy<span class="a11y"> · AstroBeam Relay</span></a>
+    <a class="cn flex" lang="zh-Hans" href="../astrobeam-relay/support.html#zh">帮助<span class="a11y"> · AstroBeam Relay</span></a><a class="cn flex" lang="zh-Hans" href="../astrobeam-relay/privacy.html#zh">隐私<span class="a11y"> · AstroBeam Relay</span></a>
+   </div>
+  </div>
+ </div>
+ </article>
+ <article class="bay">
+ <div class="art" aria-hidden="true">
+ <svg viewBox="0 0 560 244" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="dock" x1="0" x2=".9" y1="0" y2=".6"><stop stop-color="#153956"/><stop offset=".66" stop-color="#103146"/><stop offset="1" stop-color="#0f233b"/></linearGradient>
+  <radialGradient id="earth" cx=".33" cy=".86" r=".78"><stop stop-color="#2c7b95"/><stop offset="1" stop-color="#212f5a"/></radialGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5d8aa6"/><stop offset=".14" stop-color="#3b5876"/><stop offset=".9" stop-color="#17334e"/><stop offset="1" stop-color="#122439"/></linearGradient>
+  
+<linearGradient id="dock-sunny" x1=".14" y1="0" x2=".83" y2="1"><stop stop-color="#fff9b9"/><stop offset=".23" stop-color="#ffec51"/><stop offset=".55" stop-color="#ffb509"/><stop offset="1" stop-color="#ff6d00"/></linearGradient>
+<linearGradient id="dock-steel" x1="0" x2="1" y1=".2" y2=".7"><stop stop-color="#6d7db4"/><stop offset=".17" stop-color="#f3ffff"/><stop offset=".44" stop-color="#c4dcff"/><stop offset=".87" stop-color="#728cc8"/><stop offset="1" stop-color="#374893"/></linearGradient>
+<linearGradient id="dock-glass" x1=".2" x2=".7" y1="0" y2="1"><stop stop-color="#e9ffff"/><stop offset=".18" stop-color="#64f8ff"/><stop offset=".55" stop-color="#30b8fa"/><stop offset="1" stop-color="#1263d4"/></linearGradient>
+<linearGradient id="dock-gem" x1=".1" x2=".9" y1=".1" y2="1"><stop stop-color="#fffaff"/><stop offset=".25" stop-color="#ffd7ff"/><stop offset=".7" stop-color="#fb6fae"/><stop offset="1" stop-color="#c23b8c"/></linearGradient>
+<linearGradient id="dock-aqua" x1="0" x2=".85" y1="0" y2=".8"><stop stop-color="#ffffca"/><stop offset=".26" stop-color="#aaffe9"/><stop offset="1" stop-color="#20c8c3"/></linearGradient>
+<linearGradient id="dock-paint" x1=".2" y1="0" x2=".6" y2=".95"><stop stop-color="#ffffff"/><stop offset=".35" stop-color="#cdf4ff"/><stop offset=".66" stop-color="#78a2df"/><stop offset="1" stop-color="#40629e"/></linearGradient>
+<path id="dock-twinkle" d="M0-14Q1-1 12 0 1 1 0 14-1 1-12 0-1-1 0-14" fill="#fffcea"/>
+<symbol id="dock-toyP" viewBox="0 0 88 84">
+ <g transform="translate(44 42) rotate(13)">
+  <path d="M-10-26V-34Q-10-38 0-38T10-34V-26Z" stroke="#69300a" stroke-width="3" fill="url(#dock-steel)"/>
+  <path d="M-24-24C-24-36 24-36 24-24V25C24 38-24 38-24 25Z" fill="#a94814" stroke="#703012" stroke-width="3"/>
+  <path d="M-24-24V21C-24 33 24 33 24 21V-24Z" fill="url(#dock-sunny)"/>
+  <path d="M-24-17C-19-9 19-9 24-17V-24Q23-32 0-32T-24-24Z" fill="#f3790b" stroke="#bc4e0a" stroke-width="1.5"/>
+  <ellipse cy="-24" rx="24" ry="8.5" fill="url(#dock-sunny)" stroke="#ffdf82" stroke-width="1.6"/>
+  <path d="M-10-25V-34C-10-39 10-39 10-34V-25C9-20-9-20-10-25Z" fill="url(#dock-steel)" stroke="#914925" stroke-width="1.4"/>
+  <ellipse cy="-34" rx="9" ry="3" fill="#fffbfb"/>
+  <path d="M-23 17C-19 25 19 25 23 17V25C23 36-23 36-23 25Z" fill="url(#dock-steel)" stroke="#793d1b" stroke-width="2"/>
+  <path d="M-17-11V16" stroke="#fff897" stroke-width="5" stroke-linecap="round"/>
+  <path d="M17-10V18" stroke="#ec6900" stroke-opacity=".65" stroke-width="5" stroke-linecap="round"/>
+  <path d="M5-12-9 6H0L-2 19 12 0H4Z" stroke="#974116" stroke-width="5" fill="#fffdf0" stroke-linejoin="round"/>
+  <path d="M5-12-9 6H0L-2 19 12 0H4Z" stroke="#fff5c4" stroke-width="1.3" fill="#fffdf0" stroke-linejoin="round"/>
+ </g>
+ <use href="#dock-twinkle" transform="translate(71 25) scale(.65)"/>
+</symbol>
+<symbol id="dock-toyC" viewBox="0 0 88 84">
+ <path d="M30 72 9 57 5 28 29 32 43 5 59 34 81 24 77 58 53 74Z" fill="#097ecc" stroke="#0b4c96" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M12 56 6 28 24 34 35 61 35 71Z" fill="url(#dock-glass)" stroke="#a9fdff" stroke-width="1.6"/>
+ <path d="M6 28 19 43 12 56Z" fill="#fbfffd"/><path d="M19 43 24 34 35 61 35 71Z" fill="#1486fb"/>
+ <path d="M49 71 61 33 80 25 77 56Z" fill="url(#dock-glass)" stroke="#d6ffff" stroke-width="2"/>
+ <path d="M80 25 68 45 61 33Z" fill="#e7fffb"/><path d="M68 45 77 56 49 71Z" fill="#46faff"/>
+ <path d="M44 6 62 29 57 65 43 75 25 63 24 30Z" fill="url(#dock-glass)" stroke="#cfffff" stroke-width="2" stroke-linejoin="round"/>
+ <path d="M44 6 24 30 39 37Z" fill="#f0ffff"/><path d="M44 6 39 37 62 29Z" fill="#79fcff"/>
+ <path d="M39 37 57 65 62 29Z" fill="#019bf6"/><path d="M39 37 25 63 43 75Z" fill="#a3ffff"/>
+ <path d="M39 37 43 75 57 65Z" fill="#31d6ff"/>
+ <path d="M44 9 39 37 43 72M25 30 39 37 61 29" fill="none" stroke="#e1ffff" stroke-width="2.4"/>
+ <use href="#dock-twinkle" x="54" y="30"/><use href="#dock-twinkle" transform="translate(23 49) scale(.6)"/>
+</symbol>
+<symbol id="dock-toyN" viewBox="0 0 88 84">
+ <g transform="translate(44 42) rotate(26)">
+  <circle cy="-30" r="9" stroke="#693c94" stroke-width="7" fill="none"/><circle cy="-30" r="9" stroke="url(#dock-sunny)" stroke-width="4" fill="none"/>
+  <circle cy="4" r="32" fill="#c07522" stroke="#58235d" stroke-width="3"/>
+  <circle r="32" fill="url(#dock-sunny)" stroke="#ffefa4" stroke-width="2"/>
+  <circle r="25" fill="#3f368c" stroke="#98551f" stroke-width="3"/>
+  <circle r="23" fill="#463e9e" stroke="#7c74d4" stroke-width="2"/>
+  <path d="M-20 0H20M-14-14 14 14M-14 14 14-14" fill="none" stroke="#a8a1fc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M0-24 10 0 0 24-10 0Z" fill="#b4fff7" stroke="#3c287b" stroke-width="3"/>
+  <path d="M0-24 10 0-10 0Z" fill="url(#dock-gem)"/><path d="M0-24V0H10Z" fill="#ff387d"/><path d="M0 24V0H10Z" fill="#5ad2f2"/>
+  <circle r="5" fill="url(#dock-sunny)" stroke="#fffdd2" stroke-width="1.6"/>
+ </g>
+ <use href="#dock-twinkle" transform="translate(20 26) scale(.75)"/>
+</symbol>
+<symbol id="dock-ship" viewBox="0 0 120 128">
+ <path d="M46 92Q48 116 60 128Q72 116 74 92Z" fill="#ff8050"/><path d="M51 94Q54 115 60 118Q66 115 69 94Z" fill="#fff493"/>
+ <path d="M45 52Q10 61 9 102L43 89 60 81 77 89 111 102Q110 61 75 52Z" stroke="#202d66" stroke-width="5" fill="url(#dock-aqua)" stroke-linejoin="round"/>
+ <path d="M10 99 24 74 42 66 43 87Z M110 99 96 74 78 66 77 87Z" fill="#13aabb"/>
+ <path d="M41 81V98H79V81" stroke="#263d78" stroke-width="4" fill="url(#dock-steel)"/>
+ <path d="M60 5Q16 45 39 89H81Q104 45 60 5Z" fill="url(#dock-paint)" stroke="#20376c" stroke-width="4"/>
+ <path d="M60 7Q51 15 43 29Q60 35 77 29Q69 15 60 7Z" fill="url(#dock-aqua)"/>
+ <path d="M39 80H81L79 88H41Z" fill="#295393"/>
+ <circle cx="60" cy="52" r="17" fill="url(#dock-glass)" stroke="#243f79" stroke-width="5"/>
+ <path d="M50 51Q51 44 59 42" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/>
+</symbol>
+<symbol id="dock-award" viewBox="0 0 64 64"><path d="M32 3 42 21 62 25 48 40 50 60 32 51 14 60 16 40 2 25 22 21Z" fill="#cf6605" stroke="#cc6541" stroke-width="3" stroke-linejoin="round"/><path d="M32 2 41 19 60 23 46 37 49 56 32 47 15 56 18 37 4 23 23 19Z" fill="url(#dock-sunny)" stroke="#fff1a5" stroke-width="3" stroke-linejoin="round"/><path d="M32 7V31L9 24 25 21Z" fill="#fff3ad"/><use href="#dock-twinkle" transform="translate(45 19) scale(.75)"/></symbol>
+<symbol id="dock-port" viewBox="0 0 100 66"><path d="M1 41Q13 6 50 6T99 41L82 60H18Z" fill="#162f65" stroke="#7398d1" stroke-width="2.5"/><path d="M6 39Q18 8 50 8T94 39L80 49H20Z" fill="url(#dock-paint)"/><path d="M15 36Q25 16 50 16T85 36L76 43H24Z" fill="url(#dock-glass)" stroke="#183566" stroke-width="4"/><path d="M33 18 30 44M67 18 70 44" stroke="#193669" stroke-width="4"/><path d="M24 30Q35 17 59 21" fill="none" stroke="#f1ffff" stroke-width="3" stroke-linecap="round"/><path d="M38 53H62" stroke="#84fff6" stroke-width="4" stroke-linecap="round"/></symbol>
+<g id="bayunit">
+   <rect x="-74" y="-30" width="148" height="66" rx="12" fill="#081928" stroke="#456782"/>
+   <rect x="-74" y="-31" width="148" height="62" rx="12" fill="#112136" stroke="currentColor" stroke-width="1.8"/>
+   <rect x="-74" y="-31" width="148" height="62" rx="12" fill="currentColor" opacity=".13"/>
+   <rect x="-73" y="-30" width="146" height="61" rx="12" fill="currentColor" opacity=".19"/><path d="M-65-24H48" stroke="#fff" stroke-width="2" opacity=".22" stroke-linecap="round"/>
+   <circle cx="63" cy="-20" r="2.4" fill="currentColor"/>
+   <path d="M29 17H51M33 21H47" stroke="currentColor" opacity=".6" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <g id="bolt"><path d="M-37-15-53 3H-42L-45 15-28-4H-40Z" fill="#ffc669" stroke="#ffdc89" stroke-width="1.6" stroke-linejoin="round"/></g>
+  <g id="bridge">
+   <path d="M-40 0H40" stroke="#6182a3" stroke-width="7"/><path d="M-36 0H36" stroke="#8ff1dc" stroke-width="1.8"/>
+   <rect x="-23" y="-14" width="46" height="28" rx="10" fill="#123544" stroke="#54cebf" stroke-width="1.5"/>
+  </g>
+  <g id="bar"><rect width="150" y="0" height="9" rx="5" fill="#0c2535"/><rect x="2" y="2" width="146" height="5" rx="2.5" fill="#69eed0"/></g>
+ </defs>
+ <rect width="560" height="244" fill="url(#dock)"/>
+ <circle cx="519" cy="-59" r="163" fill="url(#earth)" stroke="#4988b7" stroke-width="1.5"/><ellipse rx="221" ry="65" fill="none" stroke="#5d91cc" stroke-width="2" opacity=".4" transform="translate(524 11) rotate(-28)"/>
+ <path d="M0 179Q169 174 99 249M-2 191Q136 189 87 245" fill="none" stroke="#7fa6c2" opacity=".19"/>
+ <rect width="560" height="244" fill="url(#field)" opacity=".8"/>
+ <g fill="#90d3f5"><use href="#spark" transform="translate(46 80) scale(.52)"/><use href="#spark" transform="translate(516 161) scale(.65)"/></g>
+ <rect x="74" y="32" width="412" height="185" rx="26" fill="#091725" opacity=".87"/>
+ <rect x="74" y="26" width="412" height="185" rx="26" fill="url(#plate)" stroke="#7499ad" stroke-width="1.6"/>
+ <rect x="82" y="34" width="396" height="169" rx="19" fill="#10253e" stroke="#131f32" stroke-width="2"/>
+ <path d="M280 58V199" stroke="#6d8ca5" stroke-width="2"/>
+ <use href="#bar" x="93" y="44"/><use href="#bar" x="317" y="44"/>
+ <path d="M280 27 297 37V56L280 66 263 56V37Z" fill="#134456" stroke="#84f3e0" stroke-width="1.9"/>
+ <path d="M272 54 280 35 288 54 280 50Z" fill="#9fffee"/><circle cx="280" cy="56" r="2" fill="#ffcb6f"/>
+ <use href="#bridge" x="280" y="93"/><use href="#bridge" x="280" y="166"/>
+ <g fill="#b0ffef" font-family="system-ui,sans-serif" font-weight="700" font-size="15" text-anchor="middle"><text x="280" y="98">Σ 4</text><text x="280" y="171">Σ 6</text></g>
+ <g font-family="system-ui,sans-serif" font-size="30" font-weight="750" fill="#f2faff">
+  <g transform="translate(168 93)" color="#ffcb76">
+   <use href="#bayunit"/><use href="#dock-toyP" x="-67.5" y="-27.5" width="55" height="55"/><text x="-3" y="10">3<tspan font-size="19" dx="5">t</tspan></text>
+  </g>
+  <g transform="translate(392 93)" color="#73dafe">
+   <use href="#bayunit"/><use href="#dock-toyC" x="-67.5" y="-27.5" width="55" height="55"/><text x="-3" y="10">1<tspan font-size="19" dx="5">t</tspan></text>
+  </g>
+  <g transform="translate(168 166)" color="#ffcb76">
+   <use href="#bayunit"/><use href="#dock-toyP" x="-67.5" y="-27.5" width="55" height="55"/><text x="-3" y="10">2<tspan font-size="19" dx="5">t</tspan></text>
+  </g>
+  <g transform="translate(392 166)" color="#c8adff">
+   <use href="#bayunit"/><use href="#dock-toyN" x="-67.5" y="-27.5" width="55" height="55"/><text x="-3" y="10">4<tspan font-size="19" dx="5">t</tspan></text>
+  </g>
+ </g>
+ </svg></div>
+ <div class="body">
+  <div class="mission"><span class="en">48 levels</span><span class="cn" lang="zh-Hans">48 关</span><i></i><span class="en">Daily challenge</span><span class="cn" lang="zh-Hans">每日挑战</span></div>
+  <h2>Astro<em>Bay</em><span class="cn" lang="zh-Hans"> · 星港配载</span></h2>
+  <p><span class="en">Match modules to their slots. Balance both cargo bays before departure.</span><span class="cn" lang="zh-Hans">按图标装入组件，算准重量，让两侧货舱平衡启航。</span></p>
+  <div class="actions">
+   <a class="launch" href="../astrobay/play.html"><span class="a11y">AstroBay · </span><span class="en">Play now</span><span class="cn" lang="zh-Hans">立即玩</span><svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+   <div class="links">
+    <a class="en" href="../astrobay/support.html">Support<span class="a11y"> · AstroBay</span></a><a class="en" href="../astrobay/privacy.html">Privacy<span class="a11y"> · AstroBay</span></a>
+    <a class="cn flex" lang="zh-Hans" href="../astrobay/support.html#zh">帮助<span class="a11y"> · AstroBay</span></a><a class="cn flex" lang="zh-Hans" href="../astrobay/privacy.html#zh">隐私<span class="a11y"> · AstroBay</span></a>
+   </div>
+  </div>
+ </div>
+ </article>
+ </div>
+</main>
+<footer>
+ <span>© 2026 AstroBridge Technology Limited</span>
+ <span class="stars"><svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true"><use href="#spark" x="16" y="16" fill="#8ef5dd"/></svg><span class="en">English &amp; Chinese</span><span class="cn" lang="zh-Hans">支持中文与英文</span></span>
+</footer>
+</div></body></html>
