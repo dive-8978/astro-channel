@@ -245,7 +245,7 @@
       <div class="eyebrow"><span class="status-dot"></span><span data-lang="en">MA / MADE FOR CONNECTION</span><span data-lang="zh">MA / 为联络而来</span></div>
       <h1><span data-lang="en">Stay close.<br><span>Even from afar.</span></span><span data-lang="zh">让牵挂，<br><span>随时相连。</span></span></h1><p class="lead" data-lang="en">A message to Mom. A call with a friend. A moment worth sharing. MA brings conversations, voice and video calls, and community into one familiar place.</p><p class="lead" data-lang="zh">给妈妈一条消息，和朋友通一次电话，分享一个值得记住的瞬间。MA 将聊天、语音视频和社区融入日常，让重要的人更近一些。</p>
       <div class="actions"><a class="btn btn-primary" href="#download"><i data-lucide="download" aria-hidden="true"></i><span data-lang="en">Get MA</span><span data-lang="zh">下载 MA</span></a><a class="btn btn-secondary" href="#product"><span data-lang="en">Explore</span><span data-lang="zh">功能</span><i data-lucide="arrow-down" aria-hidden="true"></i></a></div>
-      <div class="program-quicklinks" aria-label="MA program pages"><a class="program-pill" href="#care"><i data-lucide="heart" aria-hidden="true"></i><span data-lang="en">For family & friends</span><span data-lang="zh">联络家人和朋友</span></a><a class="program-pill" href="#security"><i data-lucide="shield-check" aria-hidden="true"></i><span data-lang="en">Your data, thoughtfully handled</span><span data-lang="zh">认真对待你的数据</span></a><a class="program-pill" href="ma-support.html"><i data-lucide="life-buoy" aria-hidden="true"></i><span data-lang="en">Official support</span><span data-lang="zh">官方客服</span></a></div>
+      <div class="program-quicklinks" aria-label="MA program pages"><a class="program-pill" id="ma-seven-days" href="ma-seven-days.html"><i data-lucide="messages-square" aria-hidden="true"></i><span>Seven days of hello</span></a><a class="program-pill" href="#care"><i data-lucide="heart" aria-hidden="true"></i><span data-lang="en">For family & friends</span><span data-lang="zh">联络家人和朋友</span></a><a class="program-pill" href="#security"><i data-lucide="shield-check" aria-hidden="true"></i><span data-lang="en">Your data, thoughtfully handled</span><span data-lang="zh">认真对待你的数据</span></a><a class="program-pill" href="ma-support.html"><i data-lucide="life-buoy" aria-hidden="true"></i><span data-lang="en">Official support</span><span data-lang="zh">官方客服</span></a></div>
       <div class="micro"><span><i data-lucide="user-round" aria-hidden="true"></i><span data-lang="en">No phone number to create a chat identity</span><span data-lang="zh">创建聊天身份无需手机号</span></span><span><i data-lucide="languages" aria-hidden="true"></i><span data-lang="en">7 interface languages</span><span data-lang="zh">七种界面语言</span></span><span><i data-lucide="hard-drive" aria-hidden="true"></i><span data-lang="en">Local-first conversations</span><span data-lang="zh">聊天记录本地优先</span></span></div>
     </div><div class="device-stage" aria-label="MA application preview"><div class="device"><img src="ma-device-preview-no-chinese.png" alt="MA application preview on Android" width="1080" height="2412" fetchpriority="high"></div><div class="live-chip"><strong><i data-lucide="heart" aria-hidden="true"></i><span data-lang="en">People first. Always.</span><span data-lang="zh">人与联络，始终优先。</span></strong><div class="chip-body"><span data-lang="en">Messages · Voice · Video</span><span data-lang="zh">消息 · 语音 · 视频</span></div></div></div></div></section>
     <div class="wrap metrics"><div class="metric"><strong>2</strong><span data-lang="en">MA & MA full</span><span data-lang="zh">MA 与 MA 全能版</span></div><div class="metric"><strong>7</strong><span data-lang="en">7 interface languages</span><span data-lang="zh">七种界面语言</span></div><div class="metric"><strong>18+</strong><span data-lang="en">Designed for adults</span><span data-lang="zh">面向成年用户</span></div></div>
@@ -275,5 +275,22 @@
   <footer><div class="wrap footer-inner"><span>© 2026 MA · <a href="/professional.html"><span data-lang="en">Built by AstroBridge</span><span data-lang="zh">由 AstroBridge 打造</span></a></span><a href="ma-policies.html"><span data-lang="en">Policies & Community Rules</span><span data-lang="zh">政策与社区规则</span></a><a href="ma-support.html"><span data-lang="en">Official support</span><span data-lang="zh">官方客服</span></a></div></footer>
   <script src="/painpoints-i18n.js?v=20261110a"></script>
   <script>if (window.lucide) lucide.createIcons();</script>
+  <script>
+    (() => {
+      const entry = document.getElementById('ma-seven-days');
+      const label = entry.querySelector('span');
+      const titles = {"en": "Seven days of hello", "zh": "七天问候", "es": "Siete días para charlar", "fr": "Sept jours pour se parler", "de": "Sieben Tage, sieben Fragen", "ja": "7日間のひとこと", "ko": "일주일 안부 나누기"};
+      function refreshEntry(initial) {
+        const code = document.documentElement.lang.split('-')[0];
+        const lang = Object.prototype.hasOwnProperty.call(titles, code) ? code : 'en';
+        const auto = initial && lang === 'en' && new URLSearchParams(location.search).get('lang') !== 'en';
+        entry.href = 'ma-seven-days.html' + (auto ? '' : '#' + lang);
+        label.textContent = titles[lang];
+        label.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      }
+      refreshEntry(true);
+      new MutationObserver(() => refreshEntry(false)).observe(document.documentElement, {attributes:true,attributeFilter:['lang']});
+    })();
+  </script>
 </body>
 </html>
