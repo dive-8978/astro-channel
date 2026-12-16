@@ -4,10 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081421">
-  <meta name="description" content="Explore MA, MA Full, AstroPart and AstroPart Factory: four released apps for communication, digital tools and robot-part discovery.">
+  <meta name="description" content="Try Seven Days of Hello on MA, explore AstroShelf Count and AstroBench RFQ demos, and discover MA Full, AstroPart and AstroPart Factory.">
   <link rel="icon" type="image/png" sizes="256x256" href="/assets/astrobridge-mark-256.png">
   <link rel="stylesheet" href="/assets/apps.css?v=20261117a">
   <title>Apps | AstroBridge</title>
+  <style>
+    .apps-hero h1 b{font:inherit}.apps-hero h1,.try-item,.try-note{overflow-wrap:anywhere;hyphens:auto}
+    .apps-hero h1{line-height:1.09;letter-spacing:-.045em;font-size:clamp(2.35rem,6.2vw,5.3rem)}
+    .apps-hero{padding-block:clamp(42px,6vw,78px) clamp(28px,4vw,48px);min-height:0}
+    .apps-hero .apps-lead{margin-top:19px}.apps-hero .apps-scroll{margin-top:22px}
+    .try-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .try-item{display:flex;flex-direction:column;gap:14px;padding:clamp(18px,2vw,26px);border:1px solid #304956;border-radius:20px;color:var(--ink);background:linear-gradient(145deg,#102933,#0a1926);text-decoration:none}
+    .try-item:first-child{background:linear-gradient(145deg,#18334a,#102335);border-color:#406178;--mint:#ffd297}
+    .try-item:hover,.try-item:focus-visible{border-color:var(--mint);background-color:#133344}.try-item:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+    .try-item>div{display:flex;gap:12px;align-items:center}.try-item img{border-radius:12px;flex:none}.try-item>div span{color:var(--mint);letter-spacing:.08em;font-weight:700;font-size:.76rem;line-height:1.5}
+    .try-item strong{font-size:clamp(1.28rem,1.95vw,1.58rem);line-height:1.25;letter-spacing:-.02em}.try-item p{margin:0;color:#d0dce1;font-size:1rem;line-height:1.63}
+    .try-item>span{margin-top:auto;display:flex;gap:10px;justify-content:space-between;color:var(--mint);font-weight:650;align-items:center;border-top:1px solid var(--line);padding-top:14px}
+    .try-note{color:#bdd0d5;font-size:.87rem;line-height:1.6;text-align:center;margin:16px 0 58px}
+    @media(max-width:870px){.try-row{grid-template-columns:1fr 1fr}.try-item:first-child{grid-column:1/-1}}
+    @media(max-width:620px){.try-row{grid-template-columns:1fr;gap:12px}.try-note{text-align:left;margin:12px 0 40px}.try-item{gap:11px}.apps-hero h1{letter-spacing:-.028em}.apps-header{flex-wrap:wrap}.apps-header nav{order:3;flex-basis:100%}}
+  </style>
 </head>
 <body class="apps-page">
   <header class="apps-header">
@@ -27,13 +43,31 @@
   <main>
     <section class="apps-hero">
       <p class="apps-eyebrow" data-apps="eyebrow">ASTROBRIDGE / APPLICATIONS</p>
-      <h1 data-apps="title">Four apps.<br><span>One connected horizon.</span></h1>
-      <p class="apps-lead" data-apps="intro">Built products for everyday communication, digital tools and practical robot-part discovery. Explore what is available today—and the larger network vision being built for tomorrow.</p>
+      <h1><b data-preview="0">Stay in touch.</b><br><span data-preview="1">Get work done.</span></h1>
+      <p class="apps-lead" data-preview="2">Try a conversation starter or work through a sample inventory count and a supplier quote. All three previews are free to use in your browser.</p>
       <a class="apps-scroll" href="#app-catalog"><span data-apps="explore">Explore the apps</span><span aria-hidden="true">↓</span></a>
       <div class="apps-orbit apps-orbit--one" aria-hidden="true"></div><div class="apps-orbit apps-orbit--two" aria-hidden="true"></div>
     </section>
 
     <section class="apps-catalog" id="app-catalog" aria-labelledby="apps-now-title">
+      <div class="try-row">
+        <a class="try-item" href="/ma-seven-days.html" data-try="0">
+          <div><img src="/assets/apps/ma.png" alt="" width="44" height="44"><span data-preview="3">MA · 18+</span></div>
+          <strong data-preview="4">Seven days of hello</strong><p data-preview="5">If we were cooking together tonight, what would you want to make?</p>
+          <span><span data-preview="6">Pick a question</span><span aria-hidden="true">→</span></span>
+        </a>
+        <a class="try-item" href="/astroshelf-count/index.html" data-try="1">
+          <div><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmFzZSIgeDE9IjAiIHkxPSIwIiB4Mj0iLjkyIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzBCNUI1MCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA0MkYyQyIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iYW1iZXIiIHgyPSIuNDUiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZENDhGIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRkY5MjNEIi8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJtaW50IiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNCQ0ZGRTQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0RkREQjEiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhcGVyIiB4Mj0iLjQiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZGRkY3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRjRFRkRCIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZmlsbD0idXJsKCNiYXNlKSIgZD0iTTAgMGgxMDI0djEwMjRIMHoiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MTIgNTEyKSBzY2FsZSgxLjA0KSB0cmFuc2xhdGUoLTUxMiAtNTEyKSI+PGc+CjxwYXRoIGQ9Ik0yMDQgMjQ0UTIwNCAyMDYgMjQyIDIwNkg0NDJRNDgwIDIwNiA0ODAgMjQ0VjQzNlE0ODAgNDc0IDQ0MiA0NzRIMjQyUTIwNCA0NzQgMjA0IDQzNloiIGZpbGw9InVybCgjcGFwZXIpIi8+CjxwYXRoIGQ9Ik0yOTAgMjA2aDEwNHY0OWMwIDEzLTEwIDI0LTI0IDI0aC01NmMtMTQgMC0yNC0xMS0yNC0yNHoiIGZpbGw9IiMxMzcyNjMiLz4KPHBhdGggZD0iTTU0NCAyNDRRNTQ0IDIwNiA1ODIgMjA2SDc4MlE4MjAgMjA2IDgyMCAyNDRWNDM2UTgyMCA0NzQgNzgyIDQ3NEg1ODJRNTQ0IDQ3NCA1NDQgNDM2WiIgZmlsbD0idXJsKCNhbWJlcikiLz4KPHBhdGggZD0iTTYzMCAyMDZoMTA0djQ5YzAgMTMtMTAgMjQtMjQgMjRoLTU2Yy0xNCAwLTI0LTExLTI0LTI0eiIgZmlsbD0iI0E3NEExOSIvPgo8cGF0aCBkPSJNMjA0IDU3OFEyMDQgNTQwIDI0MiA1NDBINDQyUTQ4MCA1NDAgNDgwIDU3OFY3NzBRNDgwIDgwOCA0NDIgODA4SDI0MlEyMDQgODA4IDIwNCA3NzBaIiBmaWxsPSJ1cmwoI21pbnQpIi8+CjxwYXRoIGQ9Ik0yOTAgNTQwaDEwNHY0OWMwIDEzLTEwIDI0LTI0IDI0aC01NmMtMTQgMC0yNC0xMS0yNC0yNHoiIGZpbGw9IiMxMTc1NjUiLz4KPHBhdGggZD0iTTU3NyA2NzJsODQgODggMTYzLTE3NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQThGRkRCIiBzdHJva2Utd2lkdGg9IjgwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9nPjwvZz48L3N2Zz4=" alt="" width="44" height="44"><span data-preview="7">STOCK COUNT</span></div>
+          <strong>AstroShelf Count</strong><p data-preview="8">One bin is two over, another is three short. How many pieces are missing overall?</p>
+          <span><span data-preview="9">Try the count</span><span aria-hidden="true">→</span></span>
+        </a>
+        <a class="try-item" href="/astrobench-rfq/index.html" data-try="2">
+          <div><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAyNCIgaGVpZ2h0PSIxMDI0IiB2aWV3Qm94PSIwIDAgMTAyNCAxMDI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8ZGVmcz4KICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iLjA4IiB5MT0iMCIgeDI9Ii44OCIgeTI9Ii45OSI+PHN0b3Agc3RvcC1jb2xvcj0iIzE0NjU3MCIvPjxzdG9wIG9mZnNldD0iLjUyIiBzdG9wLWNvbG9yPSIjMEQzRDQ4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDgyMjJFIi8+PC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9Iml2b3J5IiB4MT0iLjE4IiB5MT0iMCIgeDI9Ii43IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI0ZGRkRGNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0RDRURFNyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJhcXVhIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzE0QUU5NiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNkU2NyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJhbWJlciIgeDE9IjAiIHkxPSIwIiB4Mj0iLjUiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZEODc5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRkZBNzM1Ii8+PC9saW5lYXJHcmFkaWVudD4KICA8ZmlsdGVyIGlkPSJzaGFkb3ciIHg9Ii01MCUiIHk9Ii01MCUiIHdpZHRoPSIyMDAlIiBoZWlnaHQ9IjIyMCUiPjxmZURyb3BTaGFkb3cgZHg9IjAiIGR5PSIyNCIgc3RkRGV2aWF0aW9uPSIyMyIgZmxvb2QtY29sb3I9IiMwMDFCMjMiIGZsb29kLW9wYWNpdHk9Ii4zMiIvPjwvZmlsdGVyPgo8L2RlZnM+CjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIGZpbGw9InVybCgjYmcpIi8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4NSA1MDkpIHJvdGF0ZSgtOSkiIGZpbHRlcj0idXJsKCNzaGFkb3cpIj4KPHJlY3QgeD0iLTI1MSIgeT0iLTMxOSIgd2lkdGg9IjUwMiIgaGVpZ2h0PSI2MzgiIHJ4PSI3MCIgZmlsbD0idXJsKCNpdm9yeSkiLz4KPHJlY3QgeD0iLTE4MSIgeT0iLTI0NCIgd2lkdGg9IjIwOCIgaGVpZ2h0PSIzNiIgcng9IjE4IiBmaWxsPSIjMTAzRjQ2Ii8+CjxjaXJjbGUgY3g9IjE2MyIgY3k9Ii0yMjYiIHI9IjE5IiBmaWxsPSIjMDg4Nzc4Ii8+CjxwYXRoIGQ9Ik0tMTgxIDE1MWgyMTRNLTE4MSAyMjZILTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiM3MzlFOTkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzMSIvPgo8cGF0aCBkPSJNLTM0IC0xNTBRLTE5IC0xNTkgLTQgLTE1MEwxMDcgLTg2UTEyMiAtNzcgMTIyIC02MFY2MVExMjIgNzggMTA3IDg3TC00IDE1MVEtMTkgMTYwIC0zNCAxNTFMLTE0NSA4N1EtMTYwIDc4IC0xNjAgNjFWLTYwUS0xNjAgLTc3IC0xNDUgLTg2WiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTMgLTI4KSBzY2FsZSguODUpIiBmaWxsPSJ1cmwoI2FxdWEpIi8+CjxjaXJjbGUgY3g9Ii0xOSIgY3k9Ii0yOCIgcj0iNTQiIGZpbGw9IiNGMUY3RUUiLz4KPC9nPgo8ZyBmaWx0ZXI9InVybCgjc2hhZG93KSI+PGNpcmNsZSBjeD0iNzE0IiBjeT0iNjg1IiByPSIxNTMiIGZpbGw9InVybCgjYW1iZXIpIi8+CjxwYXRoIGQ9Ik02NDAgNjg2bDUwIDUwIDEwMC0xMDYiIHN0cm9rZT0iIzEyMzgzRCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjQzIi8+PC9nPgo8L3N2Zz4K" alt="" width="44" height="44"><span data-preview="10">QUOTE COMPARISON</span></div>
+          <strong>AstroBench RFQ</strong><p data-preview="11">A lower unit price can come with higher shipping costs. Which quote wins for your order?</p>
+          <span><span data-preview="12">Compare two quotes</span><span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+      <p class="try-note" data-preview="13">Paid Android apps in the US and Hong Kong. The demos use fictional data.</p>
       <div class="apps-section-heading"><p class="apps-eyebrow" data-apps="nowLabel">AVAILABLE PRODUCTS</p><h2 id="apps-now-title" data-apps="nowTitle">Made for real use today.</h2><p data-apps="nowIntro">Each app has its own purpose. Store availability and included features can vary by platform and edition.</p></div>
       <div class="app-grid">
         <article class="app-card" id="app-ma">
@@ -83,5 +117,154 @@
 
   <footer class="apps-footer"><a href="/professional.html">AstroBridge</a><span data-apps="footer">Products in use today. A bigger horizon still being built.</span><a href="/ma-privacy.html" data-apps="privacy">Privacy</a></footer>
   <script defer src="/assets/apps.js?v=20261116c"></script>
+  <script>
+    (() => {
+      const copy = {
+ "en": [
+  "Stay in touch.",
+  "Get work done.",
+  "Try a conversation starter or work through a sample inventory count and a supplier quote. All three previews are free to use in your browser.",
+  "MA · 18+",
+  "Seven days of hello",
+  "If we were cooking together tonight, what would you want to make?",
+  "Pick a question",
+  "STOCK COUNT",
+  "One bin is two over, another is three short. How many pieces are missing overall?",
+  "Try the count",
+  "QUOTE COMPARISON",
+  "A lower unit price can come with higher shipping costs. Which quote wins for your order?",
+  "Compare two quotes",
+  "Paid Android apps in the US and Hong Kong. The demos use fictional data."
+ ],
+ "zh": [
+  "联络亲友，",
+  "也把手头的事做好。",
+  "挑一句话问问家人，或试着盘点库存、比较供应商报价。三项体验都能直接在浏览器里免费使用。",
+  "MA · 18 岁及以上",
+  "七天问候",
+  "如果今晚咱俩一起做饭，你最想做哪道菜？",
+  "挑一句问候",
+  "库存盘点",
+  "一个库位多 2 件，另一个少 3 件。同款零件合起来缺几件？",
+  "试算库存",
+  "询价比价",
+  "一家单价低，另一家运费少。买多少件时换一家更划算？",
+  "比较两份报价",
+  "这两款安卓工具在美国和香港收费销售。网页演示使用虚构数据。"
+ ],
+ "es": [
+  "En contacto.",
+  "Manos a la obra.",
+  "Elige una pregunta para alguien cercano, cuenta existencias o compara presupuestos. Prueba las tres opciones gratis en el navegador.",
+  "MA · 18+",
+  "Siete días para charlar",
+  "Si esta noche cocináramos juntos, ¿qué te gustaría preparar?",
+  "Elegir una pregunta",
+  "INVENTARIO",
+  "En una ubicación sobran dos piezas y en otra faltan tres. ¿Cuántas faltan en total?",
+  "Probar el recuento",
+  "PRESUPUESTOS",
+  "El precio por unidad es menor, pero el envío cuesta más. ¿Qué oferta te conviene según la cantidad?",
+  "Comparar dos ofertas",
+  "Las dos herramientas de Android son de pago en EE. UU. y Hong Kong. Las demos en inglés usan datos ficticios."
+ ],
+ "fr": [
+  "Gardez le contact.",
+  "Passez à la pratique.",
+  "Choisissez une question pour un proche, vérifiez un stock ou comparez deux devis. Les trois essais sont gratuits dans le navigateur.",
+  "MA · 18+",
+  "Sept jours pour se parler",
+  "Si on cuisinait ensemble ce soir, tu aurais envie de préparer quoi ?",
+  "Choisir une question",
+  "INVENTAIRE",
+  "Deux pièces en trop dans un bac, trois en moins dans un autre. Combien en manque-t-il au total ?",
+  "Essayer le comptage",
+  "DEVIS",
+  "Un prix unitaire plus bas, mais des frais de port plus élevés. Quel devis choisir selon la quantité ?",
+  "Comparer deux devis",
+  "Ces deux outils Android sont payants aux États-Unis et à Hong Kong. Les démos en anglais utilisent des données fictives."
+ ],
+ "de": [
+  "In Kontakt bleiben.",
+  "Den Alltag meistern.",
+  "Wählen Sie eine Frage für einen vertrauten Menschen, prüfen Sie Bestände oder vergleichen Sie Angebote. Alle drei Beispiele sind im Browser kostenlos.",
+  "MA · 18+",
+  "Sieben Tage, sieben Fragen",
+  "Wenn wir heute Abend zusammen kochen würden, welches Gericht würdest du dir wünschen?",
+  "Eine Frage auswählen",
+  "INVENTUR",
+  "In einem Fach sind zwei Teile zu viel, in einem anderen fehlen drei. Wie viele fehlen insgesamt?",
+  "Bestand prüfen",
+  "ANGEBOTE",
+  "Ein Anbieter hat den günstigeren Stückpreis, verlangt aber mehr für den Versand. Wann lohnt sich welches Angebot?",
+  "Angebote vergleichen",
+  "Beide Android-Tools sind in den USA und Hongkong kostenpflichtig. Die englischen Demos verwenden fiktive Daten."
+ ],
+ "ja": [
+  "大切な人とつながる。",
+  "仕事にも役立つ。",
+  "身近な人への質問を選んだり、棚卸しや見積もりの比較を試したりできます。3 つともブラウザで無料で体験できます。",
+  "MA · 18歳以上",
+  "7日間のひとこと",
+  "今夜、二人でごはんを作るとしたら、何を作りたい？",
+  "質問を選ぶ",
+  "棚卸し",
+  "同じ部品が片方の棚で2個多く、もう片方で3個不足。全体では何個足りないでしょう？",
+  "棚卸しを試す",
+  "見積もり比較",
+  "単価は安くても送料が高い場合、注文数によってどちらがお得になるでしょう？",
+  "2件の見積もりを比較",
+  "Android 用の業務アプリ 2 本は米国と香港で有料販売中です。英語のデモには架空のデータを使っています。"
+ ],
+ "ko": [
+  "안부를 나누고",
+  "일도 가볍게.",
+  "가까운 사람에게 건넬 질문을 골라 보세요. 재고를 확인하거나 견적을 비교할 수도 있어요. 세 가지 모두 브라우저에서 무료로 체험할 수 있어요.",
+  "MA · 만 18세 이상",
+  "일주일 안부 나누기",
+  "오늘 저녁에 우리 둘이 같이 요리한다면 뭘 만들어 먹고 싶어요?",
+  "질문 고르기",
+  "재고 실사",
+  "같은 부품이 한 칸에는 2개 더 있고 다른 칸에는 3개 부족해요. 전체로는 몇 개가 부족할까요?",
+  "재고 계산해 보기",
+  "견적 비교",
+  "단가는 낮지만 배송비가 높다면 주문 수량에 따라 어느 쪽이 더 저렴할까요?",
+  "견적 두 건 비교하기",
+  "두 안드로이드 업무용 앱은 미국과 홍콩에서 유료로 판매됩니다. 영어 데모에는 가상 데이터를 사용합니다."
+ ]
+};
+      const paths = ["/ma-seven-days.html", "/astroshelf-count/index.html", "/astrobench-rfq/index.html"];
+      const catalog = document.getElementById('app-catalog');
+      const picker = document.getElementById('apps-language');
+      const supported = value => Object.prototype.hasOwnProperty.call(copy, value);
+      let preference = new URLSearchParams(location.search).get('lang');
+      if (!preference) {
+        try { preference = localStorage.getItem('ma.program.language'); } catch (_) {}
+      }
+      const browser = [...(navigator.languages || []), navigator.language]
+        .map(value => String(value).toLowerCase().split(/[-_]/)[0]).find(supported);
+      const initial = supported(preference) ? preference : (browser || 'en');
+      function refresh() {
+        const lang = document.documentElement.lang.split('-')[0];
+        const code = Object.prototype.hasOwnProperty.call(copy, lang) ? lang : 'en';
+        document.querySelectorAll('[data-preview]').forEach(node => {
+          node.textContent = copy[code][Number(node.dataset.preview)];
+        });
+        catalog.querySelectorAll('[data-try]').forEach(link => {
+          const index = Number(link.dataset.try);
+          const target = index === 0 ? code : (code === 'zh' ? 'zh' : 'en');
+          link.setAttribute('href', paths[index] + '#' + target);
+        });
+      }
+      document.addEventListener('DOMContentLoaded', () => {
+        if (picker.value !== initial) {
+          picker.value = initial;
+          picker.dispatchEvent(new Event('change'));
+        }
+        refresh();
+        picker.addEventListener('change',refresh);
+      });
+    })();
+  </script>
 </body>
 </html>
