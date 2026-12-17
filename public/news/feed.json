@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:12:40.241Z",
+  "generatedAt": "2026-12-17T06:05:15.595Z",
   "policy": {
     "mode": "headline-index",
     "fullTextStored": false,
@@ -58,12 +58,140 @@
   ],
   "items": [
     {
+      "id": "7b1cea512b7cd2703cd1",
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "fcecd92e61d6a3f6fb9f",
+      "source": "CoinDesk",
+      "title": "Major privacy coin debuts quantum defenses on its mainnet",
+      "summary": "Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets.",
+      "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "publishedAt": "2026-12-17T05:19:56.000Z"
+    },
+    {
+      "id": "d6e1666085ea7bd75280",
+      "source": "Cointelegraph",
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+      "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T05:14:29.000Z"
+    },
+    {
+      "id": "49cab6903ad4cdb23497",
+      "source": "The Block",
+      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+      "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+      "publishedAt": "2026-12-17T05:09:21.000Z"
+    },
+    {
+      "id": "ca3e76c0b47dc42fb0db",
+      "source": "The Block",
+      "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+      "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+      "publishedAt": "2026-12-17T04:35:00.000Z"
+    },
+    {
+      "id": "507759126dbd0cce43e3",
+      "source": "Cointelegraph",
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T00:44:15.000Z"
+    },
+    {
+      "id": "5141ccb69360fe5bf87a",
+      "source": "CryptoSlate",
+      "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
+      "summary": "A holder facing a poor after-hours bid could switch the same share to its listed form, then sell through a broker once the account is credited. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+      "url": "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-remains-a-major-hurdle/",
+      "publishedAt": "2026-12-17T00:10:07.000Z"
+    },
+    {
+      "id": "006d0c5edf5bc18c1e8c",
+      "source": "Cointelegraph",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-16T23:54:23.000Z"
+    },
+    {
+      "id": "8991a83327e15eb19d67",
+      "source": "The Block",
+      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+      "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "publishedAt": "2026-12-16T22:35:09.000Z"
+    },
+    {
+      "id": "00d7536c870cf4b4e245",
+      "source": "CryptoSlate",
+      "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
+      "summary": "BlackRock and Fidelity accounted for $719 million in net outflows over four sessions through Dec. 15. Just $26.9 million of the three-day rebound remained. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next.…",
+      "url": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
+      "publishedAt": "2026-12-16T22:30:22.000Z"
+    },
+    {
+      "id": "6a151c2386a3e261dc36",
+      "source": "Decrypt",
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+      "publishedAt": "2026-12-16T22:15:02.000Z"
+    },
+    {
+      "id": "23149ccb7bd9a9a2ea15",
+      "source": "Cointelegraph",
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+      "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-16T21:44:46.000Z"
+    },
+    {
+      "id": "d7e87d172e7de44ee9f8",
+      "source": "Bitcoin Magazine",
+      "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+      "summary": "▶ Bitcoin Magazine Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives. This post Alex Thorn:…",
+      "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+      "publishedAt": "2026-12-16T21:30:12.000Z"
+    },
+    {
+      "id": "2418079e12e0fdda15ac",
+      "source": "Cointelegraph",
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
+      "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-16T21:19:53.000Z"
+    },
+    {
+      "id": "90ef97f2e48d5d77afac",
+      "source": "CoinDesk",
+      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+      "summary": "The incoming Speaker of the House, Hakeem Jeffries, circulated a document that he says will form the backbone of the new legislative agenda for AI.",
+      "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+      "publishedAt": "2026-12-16T21:13:58.000Z"
+    },
+    {
       "id": "b89b9b25260c13502e9d",
       "source": "CryptoSlate",
       "title": "An AI robot controller went from 97% success to 18% when researchers put obstacles in its way",
       "summary": "A December preprint found 97.5% success on short simulated tasks and 18.5% on long detours using INTACT’s Direct planner. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
       "url": "https://cryptoslate.com/an-ai-robot-controller-went-from-97-success-to-18-when-researchers-put-obstacles-in-its-way/",
       "publishedAt": "2026-12-16T21:10:25.000Z"
+    },
+    {
+      "id": "e5fa6d95e26be5daa709",
+      "source": "Bitcoin Magazine",
+      "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
+      "summary": "▶ Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem…",
+      "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+      "publishedAt": "2026-12-16T21:00:20.000Z"
     },
     {
       "id": "df092f0c3832cf7a766c",
@@ -88,6 +216,14 @@
       "summary": "Bitcoin Magazine Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC Senate Democrats chose Sherrod Brown to lead the Agriculture Committee on Wednesday, handing the gavel over the CFTC to a former…",
       "url": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
       "publishedAt": "2026-12-16T20:15:35.000Z"
+    },
+    {
+      "id": "7d1fde5b254f44d30661",
+      "source": "Bitcoin Magazine",
+      "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
+      "summary": "▶ Bitcoin Magazine Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event Strive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the news\" event rather than a sell-off. This post Matt Cole: Bitcoin’s Upgrade a “Buy The…",
+      "url": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
+      "publishedAt": "2026-12-16T20:10:37.000Z"
     },
     {
       "id": "3f71b8d7d19a95e4f89e",
@@ -354,14 +490,6 @@
       "publishedAt": "2026-12-16T13:55:46.000Z"
     },
     {
-      "id": "7b1cea512b7cd2703cd1",
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-16T13:44:09.000Z"
-    },
-    {
       "id": "c8bd42775296321a074d",
       "source": "CryptoSlate",
       "title": "Why the UK’s 24-hour stablecoin deadline could still leave you waiting until Monday",
@@ -418,14 +546,6 @@
       "publishedAt": "2026-12-16T13:00:00.000Z"
     },
     {
-      "id": "6b157b9f5c142971234d",
-      "source": "CryptoSlate",
-      "title": "Ethereum’s quantum upgrade could undermine one of the biggest conveniences of crypto payments",
-      "summary": "In a Hegotá simulation, a legacy approval failed after migration and two routes that asked the wallet to verify a new signature worked. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
-      "url": "https://cryptoslate.com/ethereums-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-crypto-payments/",
-      "publishedAt": "2026-12-16T12:30:13.000Z"
-    },
-    {
       "id": "3f995239d0fd5217ed28",
       "source": "CoinDesk",
       "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
@@ -440,14 +560,6 @@
       "summary": "The Nasdaq gained nearly 2%, helping bitcoin climb nearly 3% from session lows.",
       "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
       "publishedAt": "2026-12-16T12:01:03.000Z"
-    },
-    {
-      "id": "5a9539ae60a12aed21a5",
-      "source": "CryptoSlate",
-      "title": "Core Lightning urges Bitcoin operators to upgrade but its newest release comes with a catch",
-      "summary": "The Dec. 15 maintenance release carries the same fixes as v26.12 and retains the bundled Validating Lightning Signer. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/core-lightning-urges-bitcoin-operators-to-upgrade-but-its-newest-release-comes-with-a-catch/",
-      "publishedAt": "2026-12-16T11:10:20.000Z"
     },
     {
       "id": "e7d3da12f57f3d4da48e",
@@ -578,124 +690,12 @@
       "publishedAt": "2026-12-16T01:25:00.000Z"
     },
     {
-      "id": "525e3bd2d3744906d16c",
-      "source": "Bitcoin Magazine",
-      "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
-      "summary": "▶ Bitcoin Magazine Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe Yale cryptographer and Espresso Systems CEO Ben Fisch reveals how to make Bitcoin quantum-safe today by adding a second lock with no consensus change. This post Yale…",
-      "url": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
-      "publishedAt": "2026-12-15T23:00:52.000Z"
-    },
-    {
       "id": "67c3c1e85f5f4b13e377",
       "source": "Decrypt",
       "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
       "summary": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
       "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
       "publishedAt": "2026-12-15T22:32:00.000Z"
-    },
-    {
-      "id": "9cd5e7e5fe6ce8a89fa4",
-      "source": "Cointelegraph",
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
-      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T22:02:20.000Z"
-    },
-    {
-      "id": "4987acdb3a05910b9c1a",
-      "source": "The Block",
-      "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
-      "summary": "The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
-      "publishedAt": "2026-12-15T21:56:53.000Z"
-    },
-    {
-      "id": "4aa47b3142cafe5e4539",
-      "source": "Cointelegraph",
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
-      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T21:47:40.000Z"
-    },
-    {
-      "id": "f529ab476bf41ac1f289",
-      "source": "CoinDesk",
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "summary": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity.",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-      "publishedAt": "2026-12-15T21:19:08.000Z"
-    },
-    {
-      "id": "ed5b84814c082073ee1d",
-      "source": "Cointelegraph",
-      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-      "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
-      "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T21:10:26.000Z"
-    },
-    {
-      "id": "fed02169b55494dbd488",
-      "source": "Bitcoin Magazine",
-      "title": "StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027",
-      "summary": "▶ Bitcoin Magazine StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027 StoneX senior analyst Mark Palmer keeps his $435 Strategy (MSTR) price target intact despite AI hacking and quantum fears, calling for a \"significant…",
-      "url": "https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027",
-      "publishedAt": "2026-12-15T21:00:14.000Z"
-    },
-    {
-      "id": "1fdd6cb6db38643b290e",
-      "source": "Bitcoin Magazine",
-      "title": "New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029",
-      "summary": "Bitcoin Magazine New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029 New York Fed President John Williams said his outlook assumes “some further tightening” next year and that inflation will not return to 2% until 2029, a day after…",
-      "url": "https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening",
-      "publishedAt": "2026-12-15T20:58:32.000Z"
-    },
-    {
-      "id": "c138d4a50db48cf44686",
-      "source": "Decrypt",
-      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-      "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
-      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-      "publishedAt": "2026-12-15T20:46:03.000Z"
-    },
-    {
-      "id": "d35bd1370dcaa4c7fcce",
-      "source": "Cointelegraph",
-      "title": "Bank of England lays out final terms for sterling stablecoins",
-      "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
-      "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T20:44:48.000Z"
-    },
-    {
-      "id": "942948519e6b346dd0a1",
-      "source": "Decrypt",
-      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-      "summary": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.",
-      "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
-      "publishedAt": "2026-12-15T20:26:28.000Z"
-    },
-    {
-      "id": "c10b3a96823079ed85a6",
-      "source": "The Block",
-      "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
-      "summary": "The turbulence of President Donald Trump-backed World Liberty Financial’s token last month resurfaced Tuesday.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693",
-      "publishedAt": "2026-12-15T20:21:25.000Z"
-    },
-    {
-      "id": "4b9c3cc52cce3c48d18a",
-      "source": "Decrypt",
-      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-      "summary": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
-      "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-      "publishedAt": "2026-12-15T19:16:03.000Z"
-    },
-    {
-      "id": "4760b0fadb69c0133147",
-      "source": "Cointelegraph",
-      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-      "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
-      "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T19:10:43.000Z"
     }
   ]
 }
