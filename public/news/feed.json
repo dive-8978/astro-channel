@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:13:52.536Z",
+  "generatedAt": "2026-12-18T05:35:31.358Z",
   "policy": {
     "mode": "headline-index",
     "fullTextStored": false,
@@ -22,7 +22,7 @@
     {
       "name": "Decrypt",
       "status": "ok",
-      "itemCount": 34,
+      "itemCount": 35,
       "error": null
     },
     {
@@ -58,20 +58,116 @@
   ],
   "items": [
     {
+      "id": "ad5bed3547605e377735",
+      "source": "CoinDesk",
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
+      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "publishedAt": "2026-12-18T05:30:56.000Z"
+    },
+    {
+      "id": "c4eb25dfcc5312e560d9",
+      "source": "The Block",
+      "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+      "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+      "publishedAt": "2026-12-18T04:44:13.000Z"
+    },
+    {
+      "id": "bdee51aa080ba2f1ea6a",
+      "source": "Cointelegraph",
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T04:43:46.000Z"
+    },
+    {
+      "id": "6f5f5a6098da38b339c9",
+      "source": "CryptoSlate",
+      "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
+      "summary": "Ethereum confirmed Jan. 26 for Glamsterdam, giving Lido a tight window to keep stETH balance updates and wstETH conversion rates on schedule. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+      "url": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
+      "publishedAt": "2026-12-18T03:30:54.000Z"
+    },
+    {
+      "id": "bd1fe3216ddbcb98bf1f",
+      "source": "The Block",
+      "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+      "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+      "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+      "publishedAt": "2026-12-18T02:36:49.000Z"
+    },
+    {
+      "id": "acfa9c86b181672ff1b5",
+      "source": "Cointelegraph",
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T01:45:14.000Z"
+    },
+    {
+      "id": "94653eb291a30866b456",
+      "source": "CryptoSlate",
+      "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+      "summary": "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+      "publishedAt": "2026-12-18T01:10:45.000Z"
+    },
+    {
+      "id": "fc4f39306957f6aecaa4",
+      "source": "Cointelegraph",
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T00:18:02.000Z"
+    },
+    {
+      "id": "b70e5c4703e512db7553",
+      "source": "CryptoSlate",
+      "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
+      "summary": "The wait can depend on how quickly the vault frees assets and how quickly Flare’s system turns FXRP back into native XRP. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+      "publishedAt": "2026-12-17T23:50:43.000Z"
+    },
+    {
+      "id": "07c807a811e3295c0761",
+      "source": "Decrypt",
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "publishedAt": "2026-12-17T22:59:41.000Z"
+    },
+    {
+      "id": "76a81065b1c33918421e",
+      "source": "Decrypt",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "publishedAt": "2026-12-17T22:41:13.000Z"
+    },
+    {
+      "id": "be8c9f9bdbe70432b618",
+      "source": "CryptoSlate",
+      "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
+      "summary": "With activation still pending, the proposed schedule would cut issuance rewards for delegators and reduce dilution for unstaked holders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in…",
+      "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
+      "publishedAt": "2026-12-17T22:40:30.000Z"
+    },
+    {
+      "id": "c63579f84ec8151a5494",
+      "source": "Bitcoin Magazine",
+      "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+      "summary": "▶ Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook:…",
+      "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+      "publishedAt": "2026-12-17T22:27:14.000Z"
+    },
+    {
       "id": "602b7517f73b10a88538",
       "source": "Cointelegraph",
       "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
       "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
       "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-17T22:02:28.000Z"
-    },
-    {
-      "id": "7b1cea512b7cd2703cd1",
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T21:59:21.000Z"
     },
     {
       "id": "7fbe33a8fc8708fcff1d",
@@ -402,14 +498,6 @@
       "publishedAt": "2026-12-17T14:58:00.000Z"
     },
     {
-      "id": "11081a84b0c754876434",
-      "source": "CryptoSlate",
-      "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
-      "summary": "Binance’s BTC/USDT records show sellers initiated far less volume on Dec. 16 UTC than they did on Dec. 5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net/",
-      "publishedAt": "2026-12-17T14:25:47.000Z"
-    },
-    {
       "id": "2c1190d9f3698f2028f4",
       "source": "Bitcoin Magazine",
       "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
@@ -442,28 +530,12 @@
       "publishedAt": "2026-12-17T14:00:00.000Z"
     },
     {
-      "id": "64a23bc20b897e170a6c",
-      "source": "Bitcoin Magazine",
-      "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
-      "summary": "Bitcoin Magazine CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers CleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with…",
-      "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
-      "publishedAt": "2026-12-17T13:53:40.000Z"
-    },
-    {
       "id": "4511c867a76345b7ee14",
       "source": "The Block",
       "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
       "summary": "Justin Drake said seven Ethereum Foundation researchers had identified a \"much more devastating attack\" on elliptic curve cryptography.",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
       "publishedAt": "2026-12-17T13:31:40.000Z"
-    },
-    {
-      "id": "b5bc32a0484932c3a3a6",
-      "source": "CryptoSlate",
-      "title": "Ledger CTO backs open Bitcoin research after author reports AI account ban",
-      "summary": "Kaiyi Zhang says he lost access to an AI account while finishing the preprint, as cryptographers seek access to advanced models under safeguards. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
-      "url": "https://cryptoslate.com/ledger-cto-backs-open-bitcoin-research-after-author-reports-ai-account-ban/",
-      "publishedAt": "2026-12-17T13:25:21.000Z"
     },
     {
       "id": "8d1756726e686489774d",
@@ -498,14 +570,6 @@
       "publishedAt": "2026-12-17T12:30:46.000Z"
     },
     {
-      "id": "bf3687b66d259aec0cc7",
-      "source": "CryptoSlate",
-      "title": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
-      "summary": "For the Dec. 17 sample, converting Binance’s Tether quote left an average gap of 0.010%, close to the 0.007% dollar-only gap against Kraken. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst…",
-      "url": "https://cryptoslate.com/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal/",
-      "publishedAt": "2026-12-17T12:25:46.000Z"
-    },
-    {
       "id": "2a0f1277b0d120c2c445",
       "source": "CoinDesk",
       "title": "Bitcoin's scariest signal is here and it has a bullish history",
@@ -536,14 +600,6 @@
       "summary": "The Nasdaq rose 4.2% Thursday and the S&P 500 gained 3.2%. The ECB hiked rates, as expected, while the Bank of England surprised by holding rates steady.",
       "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
       "publishedAt": "2026-12-17T11:06:15.000Z"
-    },
-    {
-      "id": "bb5904d6fc3f0ae04e0c",
-      "source": "CryptoSlate",
-      "title": "Initia’s token jumps more than 25% in a day despite a third hack in eight weeks",
-      "summary": "Initia halted its blockchain on Dec. 16 after an attacker stole about 3,500,000 USDC in the network’s third hack in less than eight weeks. On the morning of Dec. 17 (UTC), INIT, the network’s native token, was trading near 20 cents. It had gained 25.6% over…",
-      "url": "https://cryptoslate.com/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks/",
-      "publishedAt": "2026-12-17T11:04:22.000Z"
     },
     {
       "id": "bfa86b2ffd3a8285aa78",
@@ -640,62 +696,6 @@
       "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
       "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-16T23:54:23.000Z"
-    },
-    {
-      "id": "8991a83327e15eb19d67",
-      "source": "The Block",
-      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-      "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-      "publishedAt": "2026-12-16T22:35:09.000Z"
-    },
-    {
-      "id": "6a151c2386a3e261dc36",
-      "source": "Decrypt",
-      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-      "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
-      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-      "publishedAt": "2026-12-16T22:15:02.000Z"
-    },
-    {
-      "id": "23149ccb7bd9a9a2ea15",
-      "source": "Cointelegraph",
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-      "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-16T21:44:46.000Z"
-    },
-    {
-      "id": "2418079e12e0fdda15ac",
-      "source": "Cointelegraph",
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
-      "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-16T21:19:53.000Z"
-    },
-    {
-      "id": "90ef97f2e48d5d77afac",
-      "source": "CoinDesk",
-      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
-      "summary": "The incoming Speaker of the House, Hakeem Jeffries, circulated a document that he says will form the backbone of the new legislative agenda for AI.",
-      "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
-      "publishedAt": "2026-12-16T21:13:58.000Z"
-    },
-    {
-      "id": "df092f0c3832cf7a766c",
-      "source": "Decrypt",
-      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-      "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
-      "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-      "publishedAt": "2026-12-16T20:36:03.000Z"
-    },
-    {
-      "id": "b0c6c0cbd004425fb4a4",
-      "source": "Cointelegraph",
-      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-      "summary": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-      "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-16T20:20:56.000Z"
     }
   ]
 }
