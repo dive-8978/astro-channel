@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:28:06.864Z",
+  "generatedAt": "2026-12-20T05:16:03.978Z",
   "policy": {
     "mode": "headline-index",
     "fullTextStored": false,
@@ -57,6 +57,22 @@
     }
   ],
   "items": [
+    {
+      "id": "75314adeff92529bd55e",
+      "source": "The Block",
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "publishedAt": "2026-12-19T23:08:53.000Z"
+    },
+    {
+      "id": "330418ddf85038d3d5e6",
+      "source": "The Block",
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "publishedAt": "2026-12-19T21:47:34.000Z"
+    },
     {
       "id": "5d835eef836138d3fa35",
       "source": "CryptoSlate",
@@ -680,22 +696,6 @@
       "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
       "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
       "publishedAt": "2026-12-17T21:35:52.000Z"
-    },
-    {
-      "id": "e58c483d45b76c9ea151",
-      "source": "Cointelegraph",
-      "title": "Japan’s megabanks near stablecoin trading approval: Report",
-      "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T20:55:43.000Z"
-    },
-    {
-      "id": "8efbb62d96047549791d",
-      "source": "CoinDesk",
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "summary": "The Swiss banking giant's asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.",
-      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "publishedAt": "2026-12-17T20:44:33.000Z"
     }
   ]
 }
