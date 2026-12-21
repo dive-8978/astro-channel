@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:44:56.113Z",
+  "generatedAt": "2026-12-21T05:52:36.209Z",
   "policy": {
     "mode": "headline-index",
     "fullTextStored": false,
@@ -57,6 +57,62 @@
     }
   ],
   "items": [
+    {
+      "id": "c20a809059c3368326be",
+      "source": "CoinDesk",
+      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "summary": "An attacker created vast quantities of unbacked DOGE on Ethereum and BNB Chain, exchanging a tiny fraction for $2.9 million in cryptocurrency. Another $2 million in real DOGE left the bridge's reserves.",
+      "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+      "publishedAt": "2026-12-21T05:34:26.000Z"
+    },
+    {
+      "id": "07c9799067037a4b5472",
+      "source": "CoinDesk",
+      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "summary": "The amount of bitcoin held behind publicly revealed keys has fallen about 22%, with large exchanges moving hundreds of thousands of coins into addresses that conceal their keys.",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+      "publishedAt": "2026-12-21T05:16:41.000Z"
+    },
+    {
+      "id": "b829877fbbeb20e4b6e8",
+      "source": "Cointelegraph",
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-21T03:52:03.000Z"
+    },
+    {
+      "id": "d84479046d0a4dadea20",
+      "source": "Cointelegraph",
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-21T01:32:03.000Z"
+    },
+    {
+      "id": "8b9c96e28a30f594b35e",
+      "source": "CoinDesk",
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "summary": "\"The idea that he's dead, or burned his keys, because lots of old coins didn’t move - pure speculation,\" said legendary cypherpunk Adam Back.",
+      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "publishedAt": "2026-12-21T00:22:02.000Z"
+    },
+    {
+      "id": "130acf06afca3db6405c",
+      "source": "CoinDesk",
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "summary": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors.",
+      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "publishedAt": "2026-12-20T22:21:27.000Z"
+    },
+    {
+      "id": "80a03ea8c3b9e6bbb196",
+      "source": "The Block",
+      "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+      "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+      "publishedAt": "2026-12-20T21:48:21.000Z"
+    },
     {
       "id": "a1c12d77a07ec92b2da8",
       "source": "The Block",
@@ -160,14 +216,6 @@
       "summary": "A missed quorum delayed a vote that could expand capacity for class-share dividends and buybacks at the Bitcoin treasury company. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your…",
       "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
       "publishedAt": "2026-12-20T13:12:06.000Z"
-    },
-    {
-      "id": "7b1cea512b7cd2703cd1",
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-20T12:15:00.000Z"
     },
     {
       "id": "4a45c343d45f4064f849",
@@ -648,54 +696,6 @@
       "summary": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
       "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
       "publishedAt": "2026-12-18T07:52:10.000Z"
-    },
-    {
-      "id": "c21624515c9f70085d05",
-      "source": "Cointelegraph",
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
-      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T07:24:15.000Z"
-    },
-    {
-      "id": "a273a6f96bb271afcc43",
-      "source": "The Block",
-      "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
-      "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
-      "publishedAt": "2026-12-18T06:12:39.000Z"
-    },
-    {
-      "id": "6034d664299b640540bf",
-      "source": "The Block",
-      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-      "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-      "publishedAt": "2026-12-18T05:40:00.000Z"
-    },
-    {
-      "id": "ad5bed3547605e377735",
-      "source": "CoinDesk",
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures.",
-      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "publishedAt": "2026-12-18T05:30:56.000Z"
-    },
-    {
-      "id": "c4eb25dfcc5312e560d9",
-      "source": "The Block",
-      "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-      "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-      "publishedAt": "2026-12-18T04:44:13.000Z"
-    },
-    {
-      "id": "bdee51aa080ba2f1ea6a",
-      "source": "Cointelegraph",
-      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
-      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T04:43:46.000Z"
     }
   ]
 }
