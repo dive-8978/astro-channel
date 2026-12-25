@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:23:58.245Z",
+  "generatedAt": "2026-12-25T18:49:03.360Z",
   "policy": {
     "mode": "headline-index",
     "fullTextStored": false,
@@ -22,7 +22,7 @@
     {
       "name": "Decrypt",
       "status": "ok",
-      "itemCount": 37,
+      "itemCount": 36,
       "error": null
     },
     {
@@ -58,12 +58,108 @@
   ],
   "items": [
     {
-      "id": "7b0a009972ce18656f53",
+      "id": "5ef2b8f193fa9412bbfb",
+      "source": "Decrypt",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "publishedAt": "2026-12-25T18:01:02.000Z"
+    },
+    {
+      "id": "498a3738fb498d3e9c6b",
+      "source": "Cointelegraph",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T18:00:00.000Z"
+    },
+    {
+      "id": "283cd5c7d1280547717d",
+      "source": "CryptoSlate",
+      "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
+      "summary": "The same 1,000 BTC cutoff captures just 5% of exposed bitcoin in outputs at least a decade old. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
+      "publishedAt": "2026-12-25T17:30:19.000Z"
+    },
+    {
+      "id": "b3b5e811760caaec008c",
       "source": "CoinDesk",
-      "title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
-      "summary": "Bitcoin rose nearly 5% to just under $49,700, its highest level in two weeks, as falling crude prices and a rebound in tech shares lifted risk appetite. ZEC jumped 15% to lead major tokens, extending a run that began when Anthropic praised Zcash's…",
-      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "publishedAt": "2026-12-25T06:12:21.000Z"
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "summary": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose.",
+      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "publishedAt": "2026-12-25T17:00:00.000Z"
+    },
+    {
+      "id": "4918e54a79337e5769e7",
+      "source": "CryptoSlate",
+      "title": "Crypto won the White House but its biggest political battle is moving to Congress",
+      "summary": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot of its time discussing soybeans. The Senate Agriculture Committee, which…",
+      "url": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+      "publishedAt": "2026-12-25T16:30:37.000Z"
+    },
+    {
+      "id": "41f792fd78752763ca5b",
+      "source": "Cointelegraph",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T16:04:58.000Z"
+    },
+    {
+      "id": "bc8106acfc8d9ea73cf3",
+      "source": "Decrypt",
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "publishedAt": "2026-12-25T16:01:04.000Z"
+    },
+    {
+      "id": "a7d031b93f94ed22a777",
+      "source": "The Block",
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "publishedAt": "2026-12-25T15:01:03.000Z"
+    },
+    {
+      "id": "33b37751f306ccfc8fce",
+      "source": "CryptoSlate",
+      "title": "Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus",
+      "summary": "Coins that recent buyers moved on Dec. 24 showed a small average gain, even as most of their holdings sat below cost. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+      "url": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
+      "publishedAt": "2026-12-25T15:00:50.000Z"
+    },
+    {
+      "id": "f8f3b72a39a0fb2e4d52",
+      "source": "CoinDesk",
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "summary": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "publishedAt": "2026-12-25T15:00:00.000Z"
+    },
+    {
+      "id": "d96c8a3e6f263adfb832",
+      "source": "CoinDesk",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "publishedAt": "2026-12-25T14:24:30.000Z"
+    },
+    {
+      "id": "4921e3837602a4172a15",
+      "source": "Decrypt",
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+      "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
+      "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "publishedAt": "2026-12-25T14:01:03.000Z"
+    },
+    {
+      "id": "81bc1300a4bd22bb6f57",
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "summary": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by…",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "publishedAt": "2026-12-25T14:00:05.000Z"
     },
     {
       "id": "7b1cea512b7cd2703cd1",
@@ -71,7 +167,103 @@
       "title": "Here’s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-25T06:00:00.000Z"
+      "publishedAt": "2026-12-25T13:33:38.000Z"
+    },
+    {
+      "id": "a516e7eab0454749b208",
+      "source": "Cointelegraph",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T13:31:41.000Z"
+    },
+    {
+      "id": "d9e78f829bce6cc20f34",
+      "source": "CryptoSlate",
+      "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
+      "summary": "At Dec. 24 fee levels, bitcoin would have to rise 98.5% to keep gross dollars per block steady after the next halving if fees stay flat in BTC. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
+      "url": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
+      "publishedAt": "2026-12-25T13:30:13.000Z"
+    },
+    {
+      "id": "3a0312dd72f8ccd3404f",
+      "source": "CoinDesk",
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "summary": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
+      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "publishedAt": "2026-12-25T13:00:00.000Z"
+    },
+    {
+      "id": "70be084cf5a87e1aef96",
+      "source": "CryptoSlate",
+      "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+      "summary": "The Office of the Comptroller of the Currency (OCC) is reconsidering a rule that could make it considerably more expensive for companies to issue stablecoins on behalf of other businesses. Under regulations scheduled to take effect in January, issuers…",
+      "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+      "publishedAt": "2026-12-25T12:30:46.000Z"
+    },
+    {
+      "id": "a226357d969ac19d937e",
+      "source": "CoinDesk",
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "summary": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
+      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "publishedAt": "2026-12-25T12:30:00.000Z"
+    },
+    {
+      "id": "3fbdc415831bd5f4bab1",
+      "source": "CoinDesk",
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "summary": "Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year.",
+      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "publishedAt": "2026-12-25T11:30:00.000Z"
+    },
+    {
+      "id": "031d8b4662a5cda24856",
+      "source": "Cointelegraph",
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T09:42:25.000Z"
+    },
+    {
+      "id": "6ec4c4418f8afd263478",
+      "source": "CoinDesk",
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "summary": "A proposed amendment would bring 15 new network settings under Cardano’s governance rules as developers prepare an upgrade aimed at increasing transaction capacity.",
+      "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "publishedAt": "2026-12-25T09:37:58.000Z"
+    },
+    {
+      "id": "ecba1f4a97ee8a1d925c",
+      "source": "Cointelegraph",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T08:44:07.000Z"
+    },
+    {
+      "id": "8838e81a8401ecd3ea6c",
+      "source": "CryptoSlate",
+      "title": "The US government is now DeFi’s toughest competitor",
+      "summary": "For a brief period in the summer of 2020, some of the most lucrative opportunities in finance involved vegetables. People moved tens and hundreds of millions of dollars between experimental DeFi projects named after yams, sushi, and other assorted…",
+      "url": "https://cryptoslate.com/defi-us-government-competition/",
+      "publishedAt": "2026-12-25T08:30:42.000Z"
+    },
+    {
+      "id": "0410b6245d750fc77f90",
+      "source": "CoinDesk",
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "summary": "Draft rules would classify manufacturing, storing and repairing mining machines as mining itself, raising questions for Chinese suppliers whose customers span the globe.",
+      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "publishedAt": "2026-12-25T06:45:19.000Z"
+    },
+    {
+      "id": "7b0a009972ce18656f53",
+      "source": "CoinDesk",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+      "summary": "Bitcoin rose almost 5% over 24 hours to reach its highest level in two weeks after President Trump ruled out attacks on Iran in the immediate future.",
+      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "publishedAt": "2026-12-25T06:12:21.000Z"
     },
     {
       "id": "8e5f7d2787a47f4b7c43",
@@ -138,28 +330,12 @@
       "publishedAt": "2026-12-24T19:30:24.000Z"
     },
     {
-      "id": "6d8bd83852c717e29a88",
-      "source": "CryptoSlate",
-      "title": "XRP ETF split could cash out investors with fewer than 10 shares",
-      "summary": "XRPI will redeem fractional shares after a 1-for-10 reverse split, with brokers handling the proceeds for their customers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
-      "publishedAt": "2026-12-24T19:00:37.000Z"
-    },
-    {
       "id": "06fb409ad845c4082522",
       "source": "Decrypt",
       "title": "The Best AI Large Language Models of 2026",
       "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
       "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
       "publishedAt": "2026-12-24T18:01:03.000Z"
-    },
-    {
-      "id": "94eff9dff740e0bef872",
-      "source": "CryptoSlate",
-      "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
-      "summary": "Through Dec. 23, a wallet with an unchanged balance saw its share of total ETH supply shrink by just 0.81%. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
-      "publishedAt": "2026-12-24T18:00:31.000Z"
     },
     {
       "id": "6a3f2653b685dfaa62db",
@@ -194,14 +370,6 @@
       "publishedAt": "2026-12-24T17:01:02.000Z"
     },
     {
-      "id": "6d32faf228829fb133bb",
-      "source": "CryptoSlate",
-      "title": "Evernode plans to shut down after hack and warns against buying EVR",
-      "summary": "Evernode says changing its contracts takes more than five days, and fewer voters could help an attacker divert remaining EVR. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/",
-      "publishedAt": "2026-12-24T17:00:00.000Z"
-    },
-    {
       "id": "934731b938fa3464d494",
       "source": "The Block",
       "title": "One Token Is a Third of Tokenized Commodities",
@@ -226,22 +394,6 @@
       "publishedAt": "2026-12-24T16:01:02.000Z"
     },
     {
-      "id": "41c5da5f645ea01be7c7",
-      "source": "CryptoSlate",
-      "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
-      "summary": "A missing declaration could delay a sale or withdrawal, but some longtime customers may already have supplied everything their exchange needs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The…",
-      "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
-      "publishedAt": "2026-12-24T16:00:43.000Z"
-    },
-    {
-      "id": "f84f3cb06829b75e0079",
-      "source": "CryptoSlate",
-      "title": "Bitcoin miners could earn nearly 6% more BTC on the same power bill",
-      "summary": "A second difficulty cut around Dec. 26 would give miners a better chance of winning the fixed 3.125 BTC subsidy. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/bitcoin-miners-could-earn-nearly-6-more-btc-on-the-same-power-bill/",
-      "publishedAt": "2026-12-24T14:40:34.000Z"
-    },
-    {
       "id": "059de48a853bd9876c7f",
       "source": "Decrypt",
       "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
@@ -256,14 +408,6 @@
       "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
       "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
       "publishedAt": "2026-12-24T14:01:02.000Z"
-    },
-    {
-      "id": "7e021090a8dbee07b077",
-      "source": "CryptoSlate",
-      "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
-      "summary": "CryptoSlate’s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-      "url": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
-      "publishedAt": "2026-12-24T13:40:16.000Z"
     },
     {
       "id": "c7b9a15e62a10c604cdb",
@@ -506,14 +650,6 @@
       "publishedAt": "2026-12-23T16:00:00.000Z"
     },
     {
-      "id": "4fc083e15cc566778da7",
-      "source": "Bitcoin Magazine",
-      "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-      "summary": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opposition, and he and Lyn Alden expect a well-vetted post-quantum proposal in…",
-      "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-      "publishedAt": "2026-12-23T15:59:00.000Z"
-    },
-    {
       "id": "8f6a5c72f3bad45c2c52",
       "source": "The Block",
       "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
@@ -560,142 +696,6 @@
       "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
       "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
       "publishedAt": "2026-12-23T12:40:51.000Z"
-    },
-    {
-      "id": "af23835156ba524b5f18",
-      "source": "Cointelegraph",
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
-      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T12:30:44.000Z"
-    },
-    {
-      "id": "b972c0149c8d07365583",
-      "source": "CoinDesk",
-      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-      "summary": "Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second.",
-      "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-      "publishedAt": "2026-12-23T12:09:01.000Z"
-    },
-    {
-      "id": "c03aa9732b8a533a9320",
-      "source": "Cointelegraph",
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
-      "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T11:46:08.000Z"
-    },
-    {
-      "id": "6e0baa40325842e927f0",
-      "source": "Decrypt",
-      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-      "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
-      "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-      "publishedAt": "2026-12-23T11:38:12.000Z"
-    },
-    {
-      "id": "c4b4692b7087d222713f",
-      "source": "CoinDesk",
-      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-      "summary": "Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide.",
-      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-      "publishedAt": "2026-12-23T11:05:30.000Z"
-    },
-    {
-      "id": "4f988800f9771889e430",
-      "source": "Cointelegraph",
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T11:00:00.000Z"
-    },
-    {
-      "id": "c73433d7ac2bc21fd678",
-      "source": "Cointelegraph",
-      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-      "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
-      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T10:44:56.000Z"
-    },
-    {
-      "id": "296718d721ba1b2f5c12",
-      "source": "Decrypt",
-      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-      "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-      "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-      "publishedAt": "2026-12-23T10:43:50.000Z"
-    },
-    {
-      "id": "5317f7901a7cffb0e9b6",
-      "source": "Cointelegraph",
-      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-      "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
-      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T09:38:14.000Z"
-    },
-    {
-      "id": "16db501313297166a7ec",
-      "source": "Cointelegraph",
-      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-      "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
-      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T09:00:17.000Z"
-    },
-    {
-      "id": "71bbb0082d165cc77eb1",
-      "source": "The Block",
-      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-      "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-      "publishedAt": "2026-12-23T07:31:47.000Z"
-    },
-    {
-      "id": "6c5200c76c324a5508cd",
-      "source": "CoinDesk",
-      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-      "summary": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check.",
-      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-      "publishedAt": "2026-12-23T06:43:02.000Z"
-    },
-    {
-      "id": "e4b14b7dd010318ee35c",
-      "source": "CoinDesk",
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography.",
-      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "publishedAt": "2026-12-23T06:02:31.000Z"
-    },
-    {
-      "id": "81d38747a08d4789326c",
-      "source": "The Block",
-      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-      "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-      "publishedAt": "2026-12-23T06:00:00.000Z"
-    },
-    {
-      "id": "9b5a3bf0f76dfbbb7d45",
-      "source": "CoinDesk",
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.",
-      "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-      "publishedAt": "2026-12-23T05:21:39.000Z"
-    },
-    {
-      "id": "7c4fe61c11644d48303d",
-      "source": "Cointelegraph",
-      "title": "Governments take services offline as AI hackers threaten Christmas",
-      "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
-      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T04:07:23.000Z"
-    },
-    {
-      "id": "c973ad8aedd1e05c6e77",
-      "source": "Cointelegraph",
-      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-      "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
-      "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T00:55:18.000Z"
     }
   ]
 }
