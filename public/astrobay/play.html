@@ -419,6 +419,20 @@ let en=typeof old.en==='boolean'?old.en:!/^zh/i.test(navigator.language),
     tactile=old.tactile!==false, k=isIndex(old.k)?old.k:0,
     route=isIndex(old.route)&&old.route<TOTAL?old.route:0, states={},best={},
     page=0,mode='',L,A,s,stored=true,highlight='',message='',warning=false;
+// A language link overrides the saved locale only when explicitly requested.
+const languageHash = /^#(zh|en)$/.test(location.hash);
+const languageQuery = new URLSearchParams(location.search).get('lang');
+const languageHint = languageHash ? location.hash.slice(1) : languageQuery;
+function syncLanguageLink(next) {
+ if (languageHint !== 'zh' && languageHint !== 'en') return;
+ try {
+  const link = new URL(location.href);
+  if (languageHash) link.hash = next;
+  if (languageQuery === 'zh' || languageQuery === 'en') link.searchParams.set('lang',next);
+  window.history.replaceState(window.history.state,'',link.href);
+ } catch {}
+}
+if (languageHint === 'zh' || languageHint === 'en') en = languageHint === 'en';
 const V=(a,b)=>en?b:a, modeID=()=>k<TOTAL?String(k+1):'D'+(k-TOTAL+1);
 function native(type){
   if(tactile)try{window.bayNative?.event?.(type,modeID())}catch{}
@@ -667,7 +681,7 @@ $('undo').onclick=()=>{
   if(!s.undo.length)return;
   [s.x,s.sel]=s.undo.pop();s.moves++;native('undo');clearStatus();save();renderBoard();
 };
-$('lang').onclick=()=>{en=!en;clearStatus();save();draw()};
+$('lang').onclick=()=>{en=!en;clearStatus();save();draw();syncLanguageLink(en?'en':'zh')};
 $('help').onclick=()=>modal('help');
 $('privacy').onclick=()=>modal('privacy');
 $('restart').onclick=()=>hasWon()?reset():s.moves||s.hints?modal('reset'):reset();

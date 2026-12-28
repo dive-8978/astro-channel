@@ -539,6 +539,20 @@ try{
  if(Number.isInteger(saved.num)&&saved.num>=0&&saved.num<boards.length)num=saved.num;
  if(Array.isArray(saved.best))best=best.map((n,i)=>Number.isSafeInteger(saved.best[i])&&saved.best[i]>=boards[i].p?saved.best[i]:0);
 }catch{}
+// A language link overrides the saved locale only when explicitly requested.
+const languageHash = /^#(zh|en)$/.test(location.hash);
+const languageQuery = new URLSearchParams(location.search).get('lang');
+const languageHint = languageHash ? location.hash.slice(1) : languageQuery;
+function syncLanguageLink(next) {
+ if (languageHint !== 'zh' && languageHint !== 'en') return;
+ try {
+  const link = new URL(location.href);
+  if (languageHash) link.hash = next;
+  if (languageQuery === 'zh' || languageQuery === 'en') link.searchParams.set('lang',next);
+  window.history.replaceState(window.history.state,'',link.href);
+ } catch {}
+}
+if (languageHint === 'zh' || languageHint === 'en') zh = languageHint === 'zh';
 function remember(){
  try{localStorage.setItem(key,JSON.stringify({num,best,zh,lastDay,dailyBest,streak}))}catch{}
 }
@@ -761,7 +775,7 @@ $('mirrors').addEventListener('click',e=>{const btn=e.target.closest('[data-mirr
 $('choices').addEventListener('click',e=>{const btn=e.target.closest('[data-level]');if(btn){$('map').close();load(Number(btn.dataset.level));play([494])}});
 $('undo').onclick=undo;$('reset-btn').onclick=reset;$('action').onclick=action;
 $('volume').onclick=()=>{volume=!volume;if(!volume)silence();play([392,523]);render()};
-$('language').onclick=()=>{zh=!zh;remember();render()};
+$('language').onclick=()=>{zh=!zh;remember();render();syncLanguageLink(zh?'zh':'en')};
 $('levels').onclick=openMap;$('close').onclick=()=>$('map').close();
 $('map').addEventListener('click',e=>{if(e.target===$('map')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('map').close()}});
 document.addEventListener('keydown',e=>{

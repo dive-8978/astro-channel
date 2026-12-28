@@ -4,26 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081421">
-  <meta name="description" content="Try Seven Days of Hello on MA, explore AstroShelf Count and AstroBench RFQ demos, and discover MA Full, AstroPart and AstroPart Factory.">
+  <meta name="description" content="Make a PDF from photos, print QR labels, play AstroBeam Relay and AstroBay, and explore AstroBridge apps for messaging, inventory, equipment service and robot parts.">
   <link rel="icon" type="image/png" sizes="256x256" href="/assets/astrobridge-mark-256.png">
   <link rel="stylesheet" href="/assets/apps.css?v=20261117a">
-  <title>Apps | AstroBridge</title>
+  <link rel="canonical" href="https://www.astrochannel.one/apps.html">
+  <title>Apps &amp; games | AstroBridge</title>
   <style>
-    .apps-hero h1 b{font:inherit}.apps-hero h1,.try-item,.try-note{overflow-wrap:anywhere;hyphens:auto}
-    .apps-hero h1{line-height:1.09;letter-spacing:-.045em;font-size:clamp(2.35rem,6.2vw,5.3rem)}
-    .apps-hero{padding-block:clamp(42px,6vw,78px) clamp(28px,4vw,48px);min-height:0}
-    .apps-hero .apps-lead{margin-top:19px}.apps-hero .apps-scroll{margin-top:22px}
-    .try-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-    .try-item{display:flex;flex-direction:column;gap:14px;padding:clamp(18px,2vw,26px);border:1px solid #304956;border-radius:20px;color:var(--ink);background:linear-gradient(145deg,#102933,#0a1926);text-decoration:none}
-    .try-item:first-child{background:linear-gradient(145deg,#18334a,#102335);border-color:#406178;--mint:#ffd297}
-    .try-item:hover,.try-item:focus-visible{border-color:var(--mint);background-color:#133344}.try-item:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
-    .try-item>div{display:flex;gap:12px;align-items:center}.try-item img{border-radius:12px;flex:none}.try-item>div span{color:var(--mint);letter-spacing:.08em;font-weight:700;font-size:.76rem;line-height:1.5}
-    .try-item strong{font-size:clamp(1.28rem,1.95vw,1.58rem);line-height:1.25;letter-spacing:-.02em}.try-item p{margin:0;color:#d0dce1;font-size:1rem;line-height:1.63}
-    .try-item>span{margin-top:auto;display:flex;gap:10px;justify-content:space-between;color:var(--mint);font-weight:650;align-items:center;border-top:1px solid var(--line);padding-top:14px}
-    .try-note{color:#bdd0d5;font-size:.87rem;line-height:1.6;text-align:center;margin:16px 0 58px}
-    @media(max-width:870px){.try-row{grid-template-columns:1fr 1fr}.try-item:first-child{grid-column:1/-1}}
-    @media(max-width:620px){.try-row{grid-template-columns:1fr;gap:12px}.try-note{text-align:left;margin:12px 0 40px}.try-item{gap:11px}.apps-hero h1{letter-spacing:-.028em}.apps-header{flex-wrap:wrap}.apps-header nav{order:3;flex-basis:100%}}
-  </style>
+.apps-catalog{padding:0 28px 60px;overflow-wrap:anywhere;hyphens:auto}.splash{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.35fr);align-items:center;gap:clamp(20px,4vw,58px);padding:44px 0 15px}
+.splash h1{font-size:clamp(2.5rem,4.55vw,4.1rem);letter-spacing:-.045em;line-height:1.06;margin:0;text-wrap:balance}.splash .apps-eyebrow{margin-bottom:13px}.splash .apps-lead{margin:15px 0 20px;font-size:17px;line-height:1.55;max-width:31em}
+.jump{display:flex;gap:10px 19px;flex-wrap:wrap}.jump a,.headrow a{font-size:14px;color:var(--mint);text-underline-offset:4px;text-decoration:none;font-weight:620}.jump a:hover,.headrow a:hover{text-decoration:underline}
+.focus{padding:clamp(21px,2.4vw,34px);border-radius:24px;background:radial-gradient(ellipse at right center,#fff6,transparent 65%),linear-gradient(117deg,#f6f9ff,#ccd6ff);text-decoration:none;color:#112252;display:grid;grid-template-columns:1.44fr 1fr;align-items:center;min-width:0;position:relative;isolation:isolate;overflow:hidden}
+.focus:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.45;background:radial-gradient(#8897cc 1px,transparent 1px) 0 0/15px 15px;mask-image:linear-gradient(90deg,transparent 39%,#000)}
+.focus strong{display:block;font-size:clamp(22px,2.25vw,32px);letter-spacing:-.04em;line-height:1.12;margin:8px 0 11px}.focus small,.unit small{display:block;font-size:12px;font-weight:690;letter-spacing:.02em}.focus small{color:#31489c}.focus p{font-size:15px;line-height:1.54;margin:0 0 19px;color:#3b4a71}
+.focus .papers{width:118%;margin-left:-6%;transition:transform .2s}.focus:hover .papers{transform:translateY(-4px) rotate(2deg)}.focus .action{display:inline-flex;gap:18px;color:#fff;background:#304ac8;font-weight:680;padding:10px 17px;border-radius:11px;font-size:14px}
+.headrow{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:40px 0 18px;flex-wrap:wrap}.headrow h2{font-size:clamp(25px,2.4vw,32px);letter-spacing:-.025em;margin:0;line-height:1.2}
+.tools,.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.unit,.strip{border:1px solid var(--line);border-radius:20px;background:linear-gradient(130deg,#112936,#0b1c29);padding:22px;display:flex;flex-direction:column;min-width:0;transition:border-color .2s}
+.unit:hover,.strip:hover{border-color:#447575}.tools .unit:first-child{background:linear-gradient(132deg,#13373b,#0d262c)}.row28,.strip{display:flex;align-items:center;gap:15px}.row28>img,.row28>svg,.strip>img,.strip>svg{border-radius:13px;display:block;width:56px;height:56px;flex:none}.unit small,.strip small{color:#93d8c7}.unit h3,.strip h3{line-height:1.25;letter-spacing:-.024em;font-size:22px;margin:3px 0 0}.unit p,.strip p{font-size:15px;color:#c0d2d9;margin:14px 0 19px;line-height:1.55}
+.buttons{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px;margin-top:auto;align-items:stretch}.buttons .store-button:first-child,.strip .store-button{color:var(--mint);background:#9ef1d10c;border-color:#9ef1d14a}.buttons .store-button:hover,.strip .store-button:hover{background:#9ef1d122}
+.price28{font:500 12px/1.5 -apple-system,system-ui,sans-serif;letter-spacing:.005em;color:#a8bec7;margin-top:15px}.tools .unit:first-child .price28{color:#a7edc9}.price28 span{display:inline-block}.tools .unit:first-child .buttons{grid-template-columns:1fr}.apps-catalog .store-button{font-size:14px;line-height:1.35;text-wrap:balance}
+.strip{flex-direction:row;margin-top:17px;gap:18px;align-items:center}.strip small{font-weight:600}.strip div{flex:1}.strip .store-button{flex:0 1 auto;max-width:35%;gap:25px}.strip p{margin:4px 0 0}.strip h3{font-size:20px;margin:0;display:inline}.strip small{display:inline-block;margin-left:9px}
+.notice28{font-size:13px;color:#a8bec7;margin:15px 0 0}
+.games .unit{padding:0;overflow:hidden;background:#111d32}.game-info{padding:18px 22px 22px;flex:1;display:flex;flex-direction:column}.games h3{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}.games h3 small{font-size:14px;color:#cccdff}.games p{margin-top:9px}.art28{width:100%;aspect-ratio:560/244;display:block;background:#171833;overflow:hidden}.art28 svg{display:block;width:100%;height:100%}
+#hello{margin:0 0 17px;background:linear-gradient(120deg,#132b48,#102430)}#hello small{color:#ffcf90;margin-left:0;display:block}#hello h3{display:block;margin-top:2px}
+#games,#app-catalog,#connect,#tools{scroll-margin-top:18px}.apps-page a:focus-visible{outline:3px solid #80b9f9;outline-offset:4px}
+@media(max-width:960px){.splash{grid-template-columns:1fr;gap:25px;padding-top:30px}.splash .apps-lead{max-width:none}.focus{grid-template-columns:1fr minmax(170px,34%)}.focus .papers{width:108%;margin:0}.unit{padding:18px}.buttons{grid-template-columns:1fr}.strip small{margin-left:0;display:block}.apps-catalog .app-grid .store-actions{grid-template-columns:1fr}}
+@media(max-width:700px){.apps-header{flex-wrap:wrap;row-gap:10px}.apps-header nav{order:3;flex-basis:100%}.apps-catalog{padding:0 16px 44px}.splash{gap:19px}.splash h1{font-size:39px}.splash .apps-lead{font-size:15px;margin:12px 0 17px}.splash .jump{gap:9px 14px}.jump a{font-size:13px}.headrow{margin:31px 0 14px}.tools,.games,.app-grid{grid-template-columns:minmax(0,1fr);gap:13px}.strip{flex-wrap:wrap;gap:13px;padding:17px}.strip .store-button{flex:1 0 100%;max-width:none}.unit h3{font-size:20px}.row28>img,.row28>svg,.strip>img,.strip>svg{width:49px;height:49px}.game-info{padding:15px 17px 17px}.focus{grid-template-columns:1fr;border-radius:19px;padding:19px}.focus strong{font-size:23px;max-width:73%;text-wrap:balance}.focus p{margin:19px 0 14px;max-width:83%}.focus .papers{position:absolute;right:-10px;top:5px;width:min(29%,135px)}.buttons,.apps-catalog .app-grid .store-actions{grid-template-columns:1fr 1fr}.apps-catalog .store-button{font-size:13px;gap:4px;padding:10px}.apps-header nav>a{padding-block:4px}}
+@media(max-width:465px){.focus p{max-width:none}.focus strong{max-width:74%;font-size:21px}.focus small{max-width:70%}.apps-header nav{display:flex;gap:20px}.app-card-top{gap:13px}.app-card .app-icon,.app-card .app-icon-wrap,.app-card .app-icon-wrap .app-icon{width:60px;height:60px;flex-basis:60px}.app-card-top{min-height:65px}.app-card h3{font-size:21px}.splash h1{font-size:34px}}
+@media(max-width:380px){.buttons,.apps-catalog .app-grid .store-actions{grid-template-columns:minmax(0,1fr)}.focus strong{max-width:none}.focus .papers{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.apps-page *{transition:none!important}}
+
+</style>
 </head>
 <body class="apps-page">
   <header class="apps-header">
@@ -41,48 +51,288 @@
   </header>
 
   <main>
-    <section class="apps-hero">
-      <p class="apps-eyebrow" data-apps="eyebrow">ASTROBRIDGE / APPLICATIONS</p>
-      <h1><b data-preview="0">Stay in touch.</b><br><span data-preview="1">Get work done.</span></h1>
-      <p class="apps-lead" data-preview="2">Try a conversation starter or work through a sample inventory count and a supplier quote. All three previews are free to use in your browser.</p>
-      <a class="apps-scroll" href="#app-catalog"><span data-apps="explore">Explore the apps</span><span aria-hidden="true">↓</span></a>
-      <div class="apps-orbit apps-orbit--one" aria-hidden="true"></div><div class="apps-orbit apps-orbit--two" aria-hidden="true"></div>
-    </section>
-
-    <section class="apps-catalog" id="app-catalog" aria-labelledby="apps-now-title">
-      <div class="try-row">
-        <a class="try-item" href="/ma-seven-days.html" data-try="0">
-          <div><img src="/assets/apps/ma.png" alt="" width="44" height="44"><span data-preview="3">MA · 18+</span></div>
-          <strong data-preview="4">Seven days of hello</strong><p data-preview="5">If we were cooking together tonight, what would you want to make?</p>
-          <span><span data-preview="6">Pick a question</span><span aria-hidden="true">→</span></span>
-        </a>
-        <a class="try-item" href="/astroshelf-count/index.html" data-try="1">
-          <div><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmFzZSIgeDE9IjAiIHkxPSIwIiB4Mj0iLjkyIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzBCNUI1MCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA0MkYyQyIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iYW1iZXIiIHgyPSIuNDUiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZENDhGIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRkY5MjNEIi8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJtaW50IiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNCQ0ZGRTQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0RkREQjEiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhcGVyIiB4Mj0iLjQiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZGRkY3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRjRFRkRCIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZmlsbD0idXJsKCNiYXNlKSIgZD0iTTAgMGgxMDI0djEwMjRIMHoiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MTIgNTEyKSBzY2FsZSgxLjA0KSB0cmFuc2xhdGUoLTUxMiAtNTEyKSI+PGc+CjxwYXRoIGQ9Ik0yMDQgMjQ0UTIwNCAyMDYgMjQyIDIwNkg0NDJRNDgwIDIwNiA0ODAgMjQ0VjQzNlE0ODAgNDc0IDQ0MiA0NzRIMjQyUTIwNCA0NzQgMjA0IDQzNloiIGZpbGw9InVybCgjcGFwZXIpIi8+CjxwYXRoIGQ9Ik0yOTAgMjA2aDEwNHY0OWMwIDEzLTEwIDI0LTI0IDI0aC01NmMtMTQgMC0yNC0xMS0yNC0yNHoiIGZpbGw9IiMxMzcyNjMiLz4KPHBhdGggZD0iTTU0NCAyNDRRNTQ0IDIwNiA1ODIgMjA2SDc4MlE4MjAgMjA2IDgyMCAyNDRWNDM2UTgyMCA0NzQgNzgyIDQ3NEg1ODJRNTQ0IDQ3NCA1NDQgNDM2WiIgZmlsbD0idXJsKCNhbWJlcikiLz4KPHBhdGggZD0iTTYzMCAyMDZoMTA0djQ5YzAgMTMtMTAgMjQtMjQgMjRoLTU2Yy0xNCAwLTI0LTExLTI0LTI0eiIgZmlsbD0iI0E3NEExOSIvPgo8cGF0aCBkPSJNMjA0IDU3OFEyMDQgNTQwIDI0MiA1NDBINDQyUTQ4MCA1NDAgNDgwIDU3OFY3NzBRNDgwIDgwOCA0NDIgODA4SDI0MlEyMDQgODA4IDIwNCA3NzBaIiBmaWxsPSJ1cmwoI21pbnQpIi8+CjxwYXRoIGQ9Ik0yOTAgNTQwaDEwNHY0OWMwIDEzLTEwIDI0LTI0IDI0aC01NmMtMTQgMC0yNC0xMS0yNC0yNHoiIGZpbGw9IiMxMTc1NjUiLz4KPHBhdGggZD0iTTU3NyA2NzJsODQgODggMTYzLTE3NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQThGRkRCIiBzdHJva2Utd2lkdGg9IjgwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9nPjwvZz48L3N2Zz4=" alt="" width="44" height="44"><span data-preview="7">STOCK COUNT</span></div>
-          <strong>AstroShelf Count</strong><p data-preview="8">One bin is three short and another has three extra. The total matches. Which bins need a recount?</p>
-          <span><span data-preview="9">Try the count</span><span aria-hidden="true">→</span></span>
-        </a>
-        <a class="try-item" href="/astrobench-rfq/index.html" data-try="2">
-          <div><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAyNCIgaGVpZ2h0PSIxMDI0IiB2aWV3Qm94PSIwIDAgMTAyNCAxMDI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8ZGVmcz4KICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iLjA4IiB5MT0iMCIgeDI9Ii44OCIgeTI9Ii45OSI+PHN0b3Agc3RvcC1jb2xvcj0iIzE0NjU3MCIvPjxzdG9wIG9mZnNldD0iLjUyIiBzdG9wLWNvbG9yPSIjMEQzRDQ4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDgyMjJFIi8+PC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9Iml2b3J5IiB4MT0iLjE4IiB5MT0iMCIgeDI9Ii43IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI0ZGRkRGNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0RDRURFNyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJhcXVhIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzE0QUU5NiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNkU2NyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJhbWJlciIgeDE9IjAiIHkxPSIwIiB4Mj0iLjUiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZEODc5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRkZBNzM1Ii8+PC9saW5lYXJHcmFkaWVudD4KICA8ZmlsdGVyIGlkPSJzaGFkb3ciIHg9Ii01MCUiIHk9Ii01MCUiIHdpZHRoPSIyMDAlIiBoZWlnaHQ9IjIyMCUiPjxmZURyb3BTaGFkb3cgZHg9IjAiIGR5PSIyNCIgc3RkRGV2aWF0aW9uPSIyMyIgZmxvb2QtY29sb3I9IiMwMDFCMjMiIGZsb29kLW9wYWNpdHk9Ii4zMiIvPjwvZmlsdGVyPgo8L2RlZnM+CjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIGZpbGw9InVybCgjYmcpIi8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4NSA1MDkpIHJvdGF0ZSgtOSkiIGZpbHRlcj0idXJsKCNzaGFkb3cpIj4KPHJlY3QgeD0iLTI1MSIgeT0iLTMxOSIgd2lkdGg9IjUwMiIgaGVpZ2h0PSI2MzgiIHJ4PSI3MCIgZmlsbD0idXJsKCNpdm9yeSkiLz4KPHJlY3QgeD0iLTE4MSIgeT0iLTI0NCIgd2lkdGg9IjIwOCIgaGVpZ2h0PSIzNiIgcng9IjE4IiBmaWxsPSIjMTAzRjQ2Ii8+CjxjaXJjbGUgY3g9IjE2MyIgY3k9Ii0yMjYiIHI9IjE5IiBmaWxsPSIjMDg4Nzc4Ii8+CjxwYXRoIGQ9Ik0tMTgxIDE1MWgyMTRNLTE4MSAyMjZILTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiM3MzlFOTkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzMSIvPgo8cGF0aCBkPSJNLTM0IC0xNTBRLTE5IC0xNTkgLTQgLTE1MEwxMDcgLTg2UTEyMiAtNzcgMTIyIC02MFY2MVExMjIgNzggMTA3IDg3TC00IDE1MVEtMTkgMTYwIC0zNCAxNTFMLTE0NSA4N1EtMTYwIDc4IC0xNjAgNjFWLTYwUS0xNjAgLTc3IC0xNDUgLTg2WiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTMgLTI4KSBzY2FsZSguODUpIiBmaWxsPSJ1cmwoI2FxdWEpIi8+CjxjaXJjbGUgY3g9Ii0xOSIgY3k9Ii0yOCIgcj0iNTQiIGZpbGw9IiNGMUY3RUUiLz4KPC9nPgo8ZyBmaWx0ZXI9InVybCgjc2hhZG93KSI+PGNpcmNsZSBjeD0iNzE0IiBjeT0iNjg1IiByPSIxNTMiIGZpbGw9InVybCgjYW1iZXIpIi8+CjxwYXRoIGQ9Ik02NDAgNjg2bDUwIDUwIDEwMC0xMDYiIHN0cm9rZT0iIzEyMzgzRCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjQzIi8+PC9nPgo8L3N2Zz4K" alt="" width="44" height="44"><span data-preview="10">QUOTE COMPARISON</span></div>
-          <strong>AstroBench RFQ</strong><p data-preview="11">A lower unit price can come with higher shipping costs. Which quote wins for your order?</p>
-          <span><span data-preview="12">Compare two quotes</span><span aria-hidden="true">→</span></span>
-        </a>
-      </div>
-      <p class="try-note" data-preview="13">Paid Android apps in the US and Hong Kong. The demos use fictional data.</p>
-      <div class="apps-section-heading"><p class="apps-eyebrow" data-apps="nowLabel">AVAILABLE PRODUCTS</p><h2 id="apps-now-title" data-apps="nowTitle">Made for real use today.</h2><p data-apps="nowIntro">Each app has its own purpose. Store availability and included features can vary by platform and edition.</p></div>
+<div class="apps-catalog">
+<section class="splash" id="app-catalog">
+ <div><p class="apps-eyebrow" data-apps="eyebrow">ASTROBRIDGE / APPLICATIONS</p><h1 data-deck="title">Apps &amp; games</h1>
+ <p class="apps-lead" data-deck="lead">Turn phone photos into a PDF, try a work tool or solve a space puzzle.</p>
+ <nav class="jump"><a href="#tools"><span data-deck="tools">Work tools</span> <span aria-hidden="true">↓</span></a><a href="#games"><span data-deck="games">Free games</span> <span aria-hidden="true">↓</span></a><a href="#connect"><span data-deck="more">Messaging &amp; robot parts</span> <span aria-hidden="true">↓</span></a></nav></div>
+ <a class="focus" href="/astropocket-pdf/index.html?lang=en" data-seven id="app-astropocket">
+ <div><small data-deck="featured">Free · Browser tool</small><strong>AstroPocket PDF</strong><p data-deck="pock">Combine photos into one PDF or compress a single photo to a JPG under your file size limit. Your files stay on your device.</p><span class="action"><span data-deck="start">Choose photos</span> <span aria-hidden="true">→</span></span></div>
+ <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 320 173" class="papers">
+<defs>
+<filter id="soft" x="-50%" width="200%" y="-40%" height="210%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#182f85" flood-opacity=".19"/></filter>
+<linearGradient id="sky" x1=".3" y1="0" x2="1" y2="1"><stop stop-color="#7586ff"/><stop offset="1" stop-color="#b7f3ff"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#67e1df"/><stop offset="1" stop-color="#5d8de7"/></linearGradient>
+</defs>
+<path d="M19 113C-8 51 293 8 302 72Q308 107 191 127" fill="none" stroke="#99aaff" stroke-width="1.4" stroke-dasharray="4 5"/>
+<g transform="rotate(13 210 89)" filter="url(#soft)"><rect x="159" y="22" width="99" height="119" rx="9" fill="#a0aefb"/><rect x="169" y="34" width="80" height="74" rx="4" fill="#e0eaff"/><path d="m177 79 29-11 12 9 21-25" fill="none" stroke="#62aad7" stroke-width="5"/></g>
+<g transform="rotate(-14 108 91)" filter="url(#soft)"><rect x="54" y="31" width="109" height="113" rx="8" fill="white"/><rect x="61" y="38" width="95" height="89" rx="4" fill="url(#sky)"/>
+<circle cx="88" cy="60" r="11" fill="#fff3a7"/><path d="M61 99 115 61 156 86V114H61" fill="#5362d1"/><path d="m61 79 23-12 56 44H61" fill="#3344aa"/><path d="M61 92Q92 88 109 95T156 93v30q0 4-4 4H65q-4 0-4-4z" fill="url(#sea)"/></g>
+<g filter="url(#soft)" transform="rotate(3 174 82)"><path d="M132 13h61l32 32v89q0 10-10 10h-83q-10 0-10-10V23q0-10 10-10" fill="#fff"/><path d="M193 13v23q0 9 9 9h23" fill="#ced9ff"/><path stroke="#4055dc" stroke-width="7" stroke-linecap="round" d="M140 37h31"/><path stroke="#d9e2fc" stroke-width="6" stroke-linecap="round" d="M140 57h65m-65 15h65m-65 15h40m-40 24h24"/>
+<rect x="169" y="97" rx="9" width="77" height="38" fill="#324bd6"/><text x="207" y="123" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="22" fill="white">PDF</text></g>
+<path d="M271 12q0 16 16 16-16 0-16 16 0-16-16-16 16 0 16-16M35 112q0 10 10 10-10 0-10 10 0-10-10-10 10 0 10-10" fill="#536af1"/>
+</svg>
+</a>
+</section>
+<section id="tools"><div class="headrow"><h2 data-deck="tools">Work tools</h2></div><div class="tools">
+<article class="unit" id="app-astrolabel"><div class="row28"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
+<rect width="64" height="64" rx="15" fill="#a9f6a7"/>
+<g transform="rotate(-10 32 32)"><path d="M8 18q0-4 4-4h26l18 17v3L39 50H12q-4 0-4-4z" fill="#123743"/>
+<circle cx="45" cy="32" r="3" fill="#a9f6a7"/>
+<path d="M16 22h8v8h-8zm12 0h8v8h-8zM16 34h8v8h-8zM28 34h4v4h4v4h-8z" fill="#fff"/></g></svg>
+<div><small data-deck="featured">Free · Browser tool</small><h3>AstroLabel</h3></div></div><p data-deck="label">Turn a spreadsheet into a batch of QR labels and download a print-ready PDF.</p><div class="buttons"><a class="store-button" href="/astrolabel/index.html?lang=en" data-seven><span data-deck="labels">Make labels</span><span aria-hidden="true">→</span></a></div><div class="price28"><span data-deck="free">Free to use</span> · PDF / PNG / CSV</div></article>
+<article class="unit" id="app-astroshelf-count"><div class="row28"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmFzZSIgeDE9IjAiIHkxPSIwIiB4Mj0iLjkyIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzBCNUI1MCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA0MkYyQyIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0iYW1iZXIiIHgyPSIuNDUiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZENDhGIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRkY5MjNEIi8+PC9saW5lYXJHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJtaW50IiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNCQ0ZGRTQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0RkREQjEiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InBhcGVyIiB4Mj0iLjQiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZGRkY3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRjRFRkRCIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZmlsbD0idXJsKCNiYXNlKSIgZD0iTTAgMGgxMDI0djEwMjRIMHoiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MTIgNTEyKSBzY2FsZSgxLjA0KSB0cmFuc2xhdGUoLTUxMiAtNTEyKSI+PGc+CjxwYXRoIGQ9Ik0yMDQgMjQ0UTIwNCAyMDYgMjQyIDIwNkg0NDJRNDgwIDIwNiA0ODAgMjQ0VjQzNlE0ODAgNDc0IDQ0MiA0NzRIMjQyUTIwNCA0NzQgMjA0IDQzNloiIGZpbGw9InVybCgjcGFwZXIpIi8+CjxwYXRoIGQ9Ik0yOTAgMjA2aDEwNHY0OWMwIDEzLTEwIDI0LTI0IDI0aC01NmMtMTQgMC0yNC0xMS0yNC0yNHoiIGZpbGw9IiMxMzcyNjMiLz4KPHBhdGggZD0iTTU0NCAyNDRRNTQ0IDIwNiA1ODIgMjA2SDc4MlE4MjAgMjA2IDgyMCAyNDRWNDM2UTgyMCA0NzQgNzgyIDQ3NEg1ODJRNTQ0IDQ3NCA1NDQgNDM2WiIgZmlsbD0idXJsKCNhbWJlcikiLz4KPHBhdGggZD0iTTYzMCAyMDZoMTA0djQ5YzAgMTMtMTAgMjQtMjQgMjRoLTU2Yy0xNCAwLTI0LTExLTI0LTI0eiIgZmlsbD0iI0E3NEExOSIvPgo8cGF0aCBkPSJNMjA0IDU3OFEyMDQgNTQwIDI0MiA1NDBINDQyUTQ4MCA1NDAgNDgwIDU3OFY3NzBRNDgwIDgwOCA0NDIgODA4SDI0MlEyMDQgODA4IDIwNCA3NzBaIiBmaWxsPSJ1cmwoI21pbnQpIi8+CjxwYXRoIGQ9Ik0yOTAgNTQwaDEwNHY0OWMwIDEzLTEwIDI0LTI0IDI0aC01NmMtMTQgMC0yNC0xMS0yNC0yNHoiIGZpbGw9IiMxMTc1NjUiLz4KPHBhdGggZD0iTTU3NyA2NzJsODQgODggMTYzLTE3NyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQThGRkRCIiBzdHJva2Utd2lkdGg9IjgwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9nPjwvZz48L3N2Zz4=" width="56" height="56" alt=""><div><small data-deck="stock">Inventory count</small><h3>AstroShelf Count</h3></div></div><p data-deck="story">One bin is three short and another has three extra. The total matches. Which bins need a recount?</p>
+<div class="buttons"><a class="store-button" href="/astroshelf-count/index.html#en" data-dual><span data-deck="demo">Web demo</span><span aria-hidden="true">→</span></a><a class="store-button" href="https://play.google.com/store/apps/details?id=one.astrochannel.astroshelfcount" target="_blank" rel="noopener noreferrer"><span>Google Play<span class="sr-only"> · AstroShelf Count</span></span><span aria-hidden="true">↗</span></a></div><div class="price28"><span data-deck="paid">Android · One-time purchase</span> · <span>US$4.99 / HK$39.90</span></div></article>
+<article class="unit" id="app-astrobench-rfq"><div class="row28"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAyNCIgaGVpZ2h0PSIxMDI0IiB2aWV3Qm94PSIwIDAgMTAyNCAxMDI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8ZGVmcz4KICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iLjA4IiB5MT0iMCIgeDI9Ii44OCIgeTI9Ii45OSI+PHN0b3Agc3RvcC1jb2xvcj0iIzE0NjU3MCIvPjxzdG9wIG9mZnNldD0iLjUyIiBzdG9wLWNvbG9yPSIjMEQzRDQ4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDgyMjJFIi8+PC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9Iml2b3J5IiB4MT0iLjE4IiB5MT0iMCIgeDI9Ii43IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI0ZGRkRGNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0RDRURFNyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJhcXVhIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzE0QUU5NiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNkU2NyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJhbWJlciIgeDE9IjAiIHkxPSIwIiB4Mj0iLjUiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZEODc5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRkZBNzM1Ii8+PC9saW5lYXJHcmFkaWVudD4KICA8ZmlsdGVyIGlkPSJzaGFkb3ciIHg9Ii01MCUiIHk9Ii01MCUiIHdpZHRoPSIyMDAlIiBoZWlnaHQ9IjIyMCUiPjxmZURyb3BTaGFkb3cgZHg9IjAiIGR5PSIyNCIgc3RkRGV2aWF0aW9uPSIyMyIgZmxvb2QtY29sb3I9IiMwMDFCMjMiIGZsb29kLW9wYWNpdHk9Ii4zMiIvPjwvZmlsdGVyPgo8L2RlZnM+CjxyZWN0IHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIGZpbGw9InVybCgjYmcpIi8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4NSA1MDkpIHJvdGF0ZSgtOSkiIGZpbHRlcj0idXJsKCNzaGFkb3cpIj4KPHJlY3QgeD0iLTI1MSIgeT0iLTMxOSIgd2lkdGg9IjUwMiIgaGVpZ2h0PSI2MzgiIHJ4PSI3MCIgZmlsbD0idXJsKCNpdm9yeSkiLz4KPHJlY3QgeD0iLTE4MSIgeT0iLTI0NCIgd2lkdGg9IjIwOCIgaGVpZ2h0PSIzNiIgcng9IjE4IiBmaWxsPSIjMTAzRjQ2Ii8+CjxjaXJjbGUgY3g9IjE2MyIgY3k9Ii0yMjYiIHI9IjE5IiBmaWxsPSIjMDg4Nzc4Ii8+CjxwYXRoIGQ9Ik0tMTgxIDE1MWgyMTRNLTE4MSAyMjZILTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiM3MzlFOTkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzMSIvPgo8cGF0aCBkPSJNLTM0IC0xNTBRLTE5IC0xNTkgLTQgLTE1MEwxMDcgLTg2UTEyMiAtNzcgMTIyIC02MFY2MVExMjIgNzggMTA3IDg3TC00IDE1MVEtMTkgMTYwIC0zNCAxNTFMLTE0NSA4N1EtMTYwIDc4IC0xNjAgNjFWLTYwUS0xNjAgLTc3IC0xNDUgLTg2WiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTMgLTI4KSBzY2FsZSguODUpIiBmaWxsPSJ1cmwoI2FxdWEpIi8+CjxjaXJjbGUgY3g9Ii0xOSIgY3k9Ii0yOCIgcj0iNTQiIGZpbGw9IiNGMUY3RUUiLz4KPC9nPgo8ZyBmaWx0ZXI9InVybCgjc2hhZG93KSI+PGNpcmNsZSBjeD0iNzE0IiBjeT0iNjg1IiByPSIxNTMiIGZpbGw9InVybCgjYW1iZXIpIi8+CjxwYXRoIGQ9Ik02NDAgNjg2bDUwIDUwIDEwMC0xMDYiIHN0cm9rZT0iIzEyMzgzRCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjQzIi8+PC9nPgo8L3N2Zz4K" width="56" height="56" alt=""><div><small data-deck="quote">Quote comparison</small><h3>AstroBench RFQ</h3></div></div><p data-deck="ask">A lower unit price can come with higher shipping costs. Which quote wins for your order?</p>
+<div class="buttons"><a class="store-button" href="/astrobench-rfq/index.html#en" data-dual><span data-deck="demo">Web demo</span><span aria-hidden="true">→</span></a><a class="store-button" href="https://play.google.com/store/apps/details?id=one.astrochannel.astrobenchrfq" target="_blank" rel="noopener noreferrer"><span>Google Play<span class="sr-only"> · AstroBench RFQ</span></span><span aria-hidden="true">↗</span></a></div><div class="price28"><span data-deck="paid">Android · One-time purchase</span> · <span>US$4.99 / HK$39.90</span></div></article>
+<article class="unit" id="app-astroservice-log"><div class="row28"><img src="/astroservice-log/icon.png" width="56" height="56" alt=""><div><small data-deck="log">Equipment work orders</small><h3>AstroService Log</h3></div></div><p data-deck="logline">Log downtime and check which jobs need to pass to the next shift.</p>
+<div class="buttons"><a class="store-button" href="/astroservice-log/index.html#en" data-dual><span data-deck="demo">Web demo</span><span aria-hidden="true">→</span></a><a class="store-button" href="https://play.google.com/store/apps/details?id=one.astrochannel.astroservicelog" target="_blank" rel="noopener noreferrer"><span>Google Play<span class="sr-only"> · AstroService Log</span></span><span aria-hidden="true">↗</span></a></div><div class="price28"><span data-deck="paid">Android · One-time purchase</span> · <span>US$4.99 / HK$39.90</span></div></article></div>
+<p class="notice28"><span data-deck="cost">Check Google Play for US and Hong Kong prices for the three paid tools. The demos use fictional data.</span> <span data-deck="langNote"></span></p>
+<article id="app-insights" class="strip">
+<svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="13" fill="#264775"/><path d="M13 40h30M15 32V19m8 13v-9m9 9V14m9 18v-4" stroke="#b3daff" stroke-width="4" stroke-linecap="round"/></svg>
+<div><h3>AstroQF Insights</h3><small data-deck="study">Learning demo</small><p data-deck="insight">Adjust the simulated fees and slippage to see how each affects the result.</p></div><a class="store-button" href="/astroqf-insights/index.html#en" data-dual><span data-deck="calc">Simulate costs</span><span aria-hidden="true">→</span></a></article>
+</section>
+<section id="games"><div class="headrow"><h2 data-deck="games">Free games</h2><a class="arcade" href="/games/index.html#en" data-dual><span data-deck="arcade">Game room</span><span aria-hidden="true">→</span></a></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <pattern id="field" width="354" height="288" patternUnits="userSpaceOnUse">
+  <g fill="#b8b8fa"><circle cx="32" cy="90" r="1"/><circle cx="78" cy="20" r=".8"/><circle cx="152" cy="252" r="1"/><circle cx="290" cy="190" r=".7"/><circle cx="237" cy="36" r=".8"/><circle cx="120" cy="112" r="1"/><circle cx="194" cy="126" r=".7"/><circle cx="318" cy="50" r="1.1"/><circle cx="80" cy="212" r=".7"/><circle cx="334" cy="263" r="1"/><circle cx="178" cy="150" r=".6"/><circle cx="180" cy="48" r=".7"/></g>
+ </pattern>
+ <symbol id="world" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12H21"/></g></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+ <path id="spark" d="M0-14C2-3 3-2 14 0 3 2 2 3 0 14-2 3-3 2-14 0-3-2-2-3 0-14Z"/>
+ <linearGradient id="peach" x1=".15" y1=".15" x2=".82" y2=".85"><stop stop-color="#fff3a7"/><stop offset=".32" stop-color="#ffa35f"/><stop offset=".65" stop-color="#ff7ca7"/><stop offset="1" stop-color="#9a61b5"/></linearGradient>
+</defs></svg>
+<div class="games"><article class="unit" id="app-astrobeam-relay"><div class="art28" aria-hidden="true"><svg viewBox="0 0 560 244" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  
+ <linearGradient id="ray-moon" x2=".3" y2="1"><stop stop-color="#ffd8a2"/><stop offset=".42" stop-color="#ff877c"/><stop offset="1" stop-color="#ba487d"/></linearGradient>
+ <linearGradient id="ray-sky" x2=".85" y2="1"><stop stop-color="#2c205a"/><stop offset=".58" stop-color="#211a4e"/><stop offset="1" stop-color="#10133d"/></linearGradient>
+ <linearGradient id="ray-glass" x2="0" y2="1"><stop stop-color="#f7fffe"/><stop offset=".56" stop-color="#98f9e4"/><stop offset=".57" stop-color="#5ad3c8"/><stop offset="1" stop-color="#1d858e"/></linearGradient>
+ <linearGradient id="ray-stone" x1="0" y1="0" x2="0.7" y2="1"><stop stop-color="#8782aa"/><stop offset=".45" stop-color="#686992"/><stop offset="1" stop-color="#3d446e"/></linearGradient>
+ <linearGradient id="ray-prism" x2=".3" y2="1"><stop stop-color="#fffcc4"/><stop offset=".5" stop-color="#ffda6e"/><stop offset="1" stop-color="#ff8e42"/></linearGradient>
+ <linearGradient id="ray-panel"><stop stop-color="#668bef"/><stop offset="1" stop-color="#454ebd"/></linearGradient>
+ <linearGradient id="ray-hull" x2=".25" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#eaecff"/><stop offset=".48" stop-color="#b5c6f9"/><stop offset="1" stop-color="#6974bd"/></linearGradient>
+ <linearGradient id="ray-red" x2=".25" y2="1"><stop stop-color="#fff786"/><stop offset=".2" stop-color="#ff9755"/><stop offset=".6" stop-color="#ff4967"/><stop offset="1" stop-color="#9a236e"/></linearGradient>
+ <linearGradient id="ray-cyan" x2=".2" y2="1"><stop stop-color="#dcffff"/><stop offset=".32" stop-color="#65ffff"/><stop offset=".54" stop-color="#15ebfa"/><stop offset="1" stop-color="#3041cf"/></linearGradient>
+ <linearGradient id="ray-metal" x2=".45" y2="1"><stop stop-color="#d3d6ff"/><stop offset=".21" stop-color="#5361cc"/><stop offset=".6" stop-color="#2e2676"/><stop offset="1" stop-color="#7061db"/></linearGradient>
+ <radialGradient id="ray-glow"><stop stop-color="#fffa96" stop-opacity=".88"/><stop offset=".52" stop-color="#ff871a" stop-opacity=".42"/><stop offset="1" stop-color="#ff8721" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ray-ice"><stop stop-color="#8bffff" stop-opacity=".85"/><stop offset="1" stop-color="#23d5ff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ray-tile" cx=".3" cy="0" r="1"><stop stop-color="#514488" stop-opacity=".42"/><stop offset="1" stop-color="#252258" stop-opacity=".72"/></radialGradient>
+ <linearGradient id="ray-tileRim" x2="0" y2="1"><stop stop-color="#9385ee" stop-opacity=".46"/><stop offset=".47" stop-color="#6968dd" stop-opacity=".19"/><stop offset="1" stop-color="#4a49a2" stop-opacity=".36"/></linearGradient>
+ <symbol id="ray-sat" viewBox="0 0 100 100">
+ <g transform="rotate(-23 50 50)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M8 60H92" stroke="#161639" stroke-width="15"/><path d="M8 57H92" stroke="url(#ray-hull)" stroke-width="9"/>
+ <path fill="#1e1761" stroke="#090827" stroke-width="3" d="M3 36H28V74H3ZM72 36H97V74H72Z"/>
+ <path fill="url(#ray-cyan)" stroke="#c6faff" stroke-width="2" d="M4 36H27V71H4ZM73 36H96V71H73Z"/>
+ <path stroke="#354cc3" stroke-width="2.5" d="M15 37V70M85 37V70M5 48H26M5 59H26M74 48H95M74 59H95"/>
+ <path d="M45 22H55V90H45Z" fill="#ffbb34" stroke="#6d327c" stroke-width="2"/>
+ <rect x="28" y="30" width="44" height="53" rx="14" fill="url(#ray-metal)" stroke="#151043" stroke-width="3"/>
+ <rect x="30" y="30" width="40" height="47" rx="13" fill="url(#ray-hull)" stroke="#e9efff" stroke-width="2"/>
+ <rect x="31" y="39" width="38" height="24" rx="12" fill="#100e39" stroke="#8484d8" stroke-width="2"/>
+ <path d="M42 48V54M58 48V54" stroke="currentColor" stroke-width="6"/>
+ <path d="M43 69H57" stroke="#ff8046" stroke-width="5"/>
+ <path d="M30 11Q29 29 50 29T70 11Z" fill="url(#ray-hull)" stroke="#48458d" stroke-width="2"/>
+ <ellipse cx="50" cy="11" rx="20" ry="4" fill="#929cdb" stroke="#fff" stroke-width="2"/>
+ <path d="M50 12V4" stroke="#fff" stroke-width="3"/><circle cx="50" cy="4" r="4" fill="#ffcb30"/>
+ </g></symbol>
+ <symbol id="ray-comet" viewBox="0 0 100 100">
+ <path d="M9 55L21 25 44 12 73 18 91 44 84 76 56 93 22 84Z" fill="#100d35" stroke="#100c2a" stroke-width="4"/>
+ <path d="M8 46L20 20 45 7 72 15 90 40 83 69 55 86 21 77Z" fill="url(#ray-stone)" stroke="#aba0ef" stroke-width="2"/>
+ <path d="M8 46L20 20 45 7 72 15 49 15 25 26Z" fill="#d1ceff"/><path d="M8 46 25 26 23 54 52 71 55 86 21 77Z" fill="#565397"/>
+ <path d="M55 86 52 71 73 47 72 15 90 40 83 69Z" fill="#37366e"/><path d="M45 7 72 15 73 47 59 30Z" fill="#afa8ec" opacity=".42"/>
+ <g fill="#292b5e" stroke="#a49de4" stroke-width="2"><ellipse cx="40" cy="35" rx="12" ry="10" transform="rotate(-30 40 35)"/><circle cx="57" cy="55" r="7"/><circle cx="30" cy="54" r="4"/><circle cx="62" cy="30" r="4"/></g>
+ </symbol>
+ <symbol id="ray-beacon" viewBox="0 0 100 100">
+ <path d="M50 4 64 33 96 38 73 60 78 93 50 77 22 93 27 60 4 38 36 33Z" stroke="#8a331e" stroke-width="6" stroke-linejoin="round" fill="#ff8211"/>
+ <path d="M50 3 64 32 96 37 73 59 78 89 50 74 22 89 27 59 4 37 36 32Z" stroke="#fff49c" stroke-width="5" stroke-linejoin="round" fill="#ffbb1d"/>
+ <path fill="#fffda1" d="M50 3 36 32 50 51 64 32ZM4 37 50 51 36 32ZM96 37 50 51 73 59Z"/>
+ <path d="M50 3V51L64 32ZM22 89 50 51 27 59ZM78 89 50 51 50 74Z" fill="#ff8711"/>
+ <path d="M22 89 50 51 50 74ZM64 32 50 51 96 37Z" fill="#ffe83a"/>
+ <path d="M45 22 48 33 58 36 48 39 45 49 42 39 31 36 42 33Z" fill="#fff"/>
+ </symbol>
+ <symbol id="ray-emitter" viewBox="0 0 100 100">
+ <g stroke-linejoin="round">
+ <path fill="url(#ray-red)" stroke="#211343" stroke-width="4" d="M26 41 17 12Q38 6 57 34V66Q38 94 17 88L26 59Z"/>
+ <path d="M27 17 41 25M27 83 41 75" stroke="#ffce9c" stroke-width="4" stroke-linecap="round"/>
+ <path d="M10 50 26 38V62Z" fill="#ffba3b"/><path d="M4 50 24 45V55Z" fill="#fff8b5"/>
+ <rect x="17" y="31" width="15" height="38" rx="5" fill="url(#ray-metal)" stroke="#080f39" stroke-width="3"/>
+ <path d="M27 31Q54 18 79 32V68Q54 82 27 69Z" fill="url(#ray-hull)" stroke="#201042" stroke-width="3"/>
+ <path d="M30 32Q48 25 65 30L53 37H30Z" fill="#fff"/>
+ <path d="M64 28Q81 27 92 45V55Q81 73 64 72Q73 50 64 28Z" fill="url(#ray-red)" stroke="#713368" stroke-width="2"/>
+ <circle cx="46" cy="50" r="16" fill="#1e2354" stroke="#979edb" stroke-width="3"/><circle cx="46" cy="50" r="10" fill="url(#ray-cyan)"/><ellipse cx="43" cy="46" rx="5" ry="3" fill="#fff" transform="rotate(-25 43 46)"/>
+ <ellipse cx="88" cy="50" rx="8" ry="14" fill="#ffaf2e"/><ellipse cx="90" cy="50" rx="5" ry="10" fill="#fffbc7"/>
+ </g></symbol>
+ <symbol id="ray-lens" viewBox="0 0 100 100">
+ <path d="M8 46 16 38H84L92 46V58L84 66H16L8 58Z" fill="#0c154d" stroke="#061133" stroke-width="2"/>
+ <path d="M8 44 16 36H84L92 44V55L84 63H16L8 55Z" fill="url(#ray-cyan)" stroke="#baffff" stroke-width="2"/>
+ <path d="M16 39H84L78 46H22Z" fill="#ecffff"/>
+ <path d="M11 44 20 48H80L89 44V53L81 59H19L11 53Z" fill="#0cc2eb"/>
+ <path d="M17 39 23 47 17 58 10 52V45ZM83 39 77 47 83 58 90 52V45Z" fill="#82fffe"/>
+ <path d="M18 58 27 52H74L82 58Z" fill="#3671d9"/>
+ <path d="M40 39 28 57H36L48 39ZM53 39 41 57H45L57 39Z" fill="#e1ffff" opacity=".81"/>
+ <path d="M21 47H80" stroke="white" stroke-width="2" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="ray-u-turn" viewBox="0 0 24 24"><path d="M4 9h10a6 6 0 0 1 0 12h-3M9 4 4 9l5 5"/></symbol>
+ <symbol id="ray-reset" viewBox="0 0 24 24"><path d="M4.4 9a8 8 0 1 1 0 6M4 4v5h5"/></symbol>
+ <symbol id="ray-bulb" viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9ZM10 21h4"/></symbol>
+ <symbol id="ray-next" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+ <symbol id="ray-list" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+ <symbol id="ray-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 9l6 6m0-6-6 6"/></symbol>
+ <symbol id="ray-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Zm13-1q4 4 0 8m3-11q7 7 0 14"/></symbol>
+ <symbol id="ray-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="ray-check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+ <linearGradient id="nebula" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#40336b"/><stop offset=".7" stop-color="#212246"/><stop offset="1" stop-color="#222f55"/></linearGradient>
+  <linearGradient id="mirror" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#80ffe6"/><stop offset=".55" stop-color="#4ccacb"/><stop offset="1" stop-color="#20989e"/></linearGradient>
+  <pattern id="grid" width="62" height="62" x="0" y="29" patternUnits="userSpaceOnUse"><path d="M0 62V0H62" stroke="#a394f5" opacity=".25" fill="none" stroke-width="1.2"/><circle r="2" fill="#c1c7ff" opacity=".38"/></pattern>
+  <g id="disc"><circle r="25" cy="3" fill="#070e28"/><circle r="24" fill="#132553" stroke="#6fabff" stroke-width="1.7"/><circle r="17" fill="#174672" stroke="#32efff" stroke-width="2.5"/><use href="#ray-lens" x="-30.5" y="-30.5" width="61" height="61"/></g>
+  <filter id="light" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="6"/></filter>
+  <g id="lit"><circle r="17" fill="#fc8044" opacity=".95" filter="url(#light)"/><use href="#ray-beacon" x="-22.5" y="-22.5" width="45" height="45"/></g>
+  <path id="beam" d="M93 182V60H279V184H461" fill="none" stroke-linejoin="round"/>
+  <g id="rock"><use href="#ray-comet" x="-26" y="-26" width="52" height="52"/></g>
+ </defs>
+ <rect width="560" height="244" fill="url(#nebula)"/>
+ <circle cx="5" cy="-60" r="138" fill="#987ada" opacity=".07"/><circle cx="5" cy="-60" r="149" fill="none" stroke="#b0a0ff" opacity=".16" stroke-width="4"/>
+ <rect width="560" height="244" fill="url(#grid)"/><rect width="560" height="244" fill="url(#field)" opacity=".6"/>
+ <use href="#beam" stroke="#ff7945" filter="url(#light)" stroke-width="11"/><use href="#beam" stroke="#ff9e45" stroke-width="5"/><use href="#beam" stroke="#fff6be" stroke-width="2.5"/>
+ <use href="#lit" x="186" y="60"/><use href="#lit" x="279" y="122"/><use href="#lit" x="374" y="184"/>
+ <use href="#disc" transform="translate(93 60) rotate(-45)"/><use href="#disc" transform="translate(279 60) rotate(45)"/><use href="#disc" transform="translate(279 184) rotate(45)"/>
+ <use href="#disc" transform="translate(403 60) rotate(-45)" opacity=".72"/><use href="#disc" transform="translate(155 184) rotate(45)" opacity=".72"/>
+ <use href="#rock" transform="translate(466 119) rotate(-26) scale(.94)"/><use href="#rock" transform="translate(217 121) rotate(32) scale(.8)"/><use href="#rock" transform="translate(340 60) scale(.58)"/>
+ <g transform="translate(93 181) rotate(-90)"><use href="#ray-emitter" x="-34.5" y="-34.5" width="69" height="69"/></g><g transform="translate(467 184) rotate(-16)"><use href="#ray-sat" x="-41.5" y="-41.5" width="83" height="83"/></g></svg></div>
+ <div class="game-info"><h3>AstroBeam Relay <small data-deck="beamLevels">36 levels</small></h3><p data-deck="beam">Rotate mirrors to light the stars and guide the beam to the satellite.</p>
+ <div class="buttons"><a class="store-button" href="/astrobeam-relay/play.html#en" data-dual><span data-deck="play">Play in browser</span><span aria-hidden="true">→</span></a><a class="store-button" href="https://play.google.com/store/apps/details?id=one.astrochannel.astrobeamrelay" target="_blank" rel="noopener noreferrer"><span>Google Play<span class="sr-only"> · AstroBeam Relay</span></span><span aria-hidden="true">↗</span></a></div></div></article><article class="unit" id="app-astrobay"><div class="art28" aria-hidden="true"><svg viewBox="0 0 560 244" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="dock" x1="0" x2=".9" y1="0" y2=".6"><stop stop-color="#153956"/><stop offset=".66" stop-color="#103146"/><stop offset="1" stop-color="#0f233b"/></linearGradient>
+  <radialGradient id="earth" cx=".33" cy=".86" r=".78"><stop stop-color="#2c7b95"/><stop offset="1" stop-color="#212f5a"/></radialGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5d8aa6"/><stop offset=".14" stop-color="#3b5876"/><stop offset=".9" stop-color="#17334e"/><stop offset="1" stop-color="#122439"/></linearGradient>
+  
+<linearGradient id="dock-sunny" x1=".14" y1="0" x2=".83" y2="1"><stop stop-color="#fff9b9"/><stop offset=".23" stop-color="#ffec51"/><stop offset=".55" stop-color="#ffb509"/><stop offset="1" stop-color="#ff6d00"/></linearGradient>
+<linearGradient id="dock-steel" x1="0" x2="1" y1=".2" y2=".7"><stop stop-color="#6d7db4"/><stop offset=".17" stop-color="#f3ffff"/><stop offset=".44" stop-color="#c4dcff"/><stop offset=".87" stop-color="#728cc8"/><stop offset="1" stop-color="#374893"/></linearGradient>
+<linearGradient id="dock-glass" x1=".2" x2=".7" y1="0" y2="1"><stop stop-color="#e9ffff"/><stop offset=".18" stop-color="#64f8ff"/><stop offset=".55" stop-color="#30b8fa"/><stop offset="1" stop-color="#1263d4"/></linearGradient>
+<linearGradient id="dock-gem" x1=".1" x2=".9" y1=".1" y2="1"><stop stop-color="#fffaff"/><stop offset=".25" stop-color="#ffd7ff"/><stop offset=".7" stop-color="#fb6fae"/><stop offset="1" stop-color="#c23b8c"/></linearGradient>
+<linearGradient id="dock-aqua" x1="0" x2=".85" y1="0" y2=".8"><stop stop-color="#ffffca"/><stop offset=".26" stop-color="#aaffe9"/><stop offset="1" stop-color="#20c8c3"/></linearGradient>
+<linearGradient id="dock-paint" x1=".2" y1="0" x2=".6" y2=".95"><stop stop-color="#ffffff"/><stop offset=".35" stop-color="#cdf4ff"/><stop offset=".66" stop-color="#78a2df"/><stop offset="1" stop-color="#40629e"/></linearGradient>
+<path id="dock-twinkle" d="M0-14Q1-1 12 0 1 1 0 14-1 1-12 0-1-1 0-14" fill="#fffcea"/>
+<symbol id="dock-toyP" viewBox="0 0 88 84">
+ <g transform="translate(44 42) rotate(13)">
+  <path d="M-10-26V-34Q-10-38 0-38T10-34V-26Z" stroke="#69300a" stroke-width="3" fill="url(#dock-steel)"/>
+  <path d="M-24-24C-24-36 24-36 24-24V25C24 38-24 38-24 25Z" fill="#a94814" stroke="#703012" stroke-width="3"/>
+  <path d="M-24-24V21C-24 33 24 33 24 21V-24Z" fill="url(#dock-sunny)"/>
+  <path d="M-24-17C-19-9 19-9 24-17V-24Q23-32 0-32T-24-24Z" fill="#f3790b" stroke="#bc4e0a" stroke-width="1.5"/>
+  <ellipse cy="-24" rx="24" ry="8.5" fill="url(#dock-sunny)" stroke="#ffdf82" stroke-width="1.6"/>
+  <path d="M-10-25V-34C-10-39 10-39 10-34V-25C9-20-9-20-10-25Z" fill="url(#dock-steel)" stroke="#914925" stroke-width="1.4"/>
+  <ellipse cy="-34" rx="9" ry="3" fill="#fffbfb"/>
+  <path d="M-23 17C-19 25 19 25 23 17V25C23 36-23 36-23 25Z" fill="url(#dock-steel)" stroke="#793d1b" stroke-width="2"/>
+  <path d="M-17-11V16" stroke="#fff897" stroke-width="5" stroke-linecap="round"/>
+  <path d="M17-10V18" stroke="#ec6900" stroke-opacity=".65" stroke-width="5" stroke-linecap="round"/>
+  <path d="M5-12-9 6H0L-2 19 12 0H4Z" stroke="#974116" stroke-width="5" fill="#fffdf0" stroke-linejoin="round"/>
+  <path d="M5-12-9 6H0L-2 19 12 0H4Z" stroke="#fff5c4" stroke-width="1.3" fill="#fffdf0" stroke-linejoin="round"/>
+ </g>
+ <use href="#dock-twinkle" transform="translate(71 25) scale(.65)"/>
+</symbol>
+<symbol id="dock-toyC" viewBox="0 0 88 84">
+ <path d="M30 72 9 57 5 28 29 32 43 5 59 34 81 24 77 58 53 74Z" fill="#097ecc" stroke="#0b4c96" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M12 56 6 28 24 34 35 61 35 71Z" fill="url(#dock-glass)" stroke="#a9fdff" stroke-width="1.6"/>
+ <path d="M6 28 19 43 12 56Z" fill="#fbfffd"/><path d="M19 43 24 34 35 61 35 71Z" fill="#1486fb"/>
+ <path d="M49 71 61 33 80 25 77 56Z" fill="url(#dock-glass)" stroke="#d6ffff" stroke-width="2"/>
+ <path d="M80 25 68 45 61 33Z" fill="#e7fffb"/><path d="M68 45 77 56 49 71Z" fill="#46faff"/>
+ <path d="M44 6 62 29 57 65 43 75 25 63 24 30Z" fill="url(#dock-glass)" stroke="#cfffff" stroke-width="2" stroke-linejoin="round"/>
+ <path d="M44 6 24 30 39 37Z" fill="#f0ffff"/><path d="M44 6 39 37 62 29Z" fill="#79fcff"/>
+ <path d="M39 37 57 65 62 29Z" fill="#019bf6"/><path d="M39 37 25 63 43 75Z" fill="#a3ffff"/>
+ <path d="M39 37 43 75 57 65Z" fill="#31d6ff"/>
+ <path d="M44 9 39 37 43 72M25 30 39 37 61 29" fill="none" stroke="#e1ffff" stroke-width="2.4"/>
+ <use href="#dock-twinkle" x="54" y="30"/><use href="#dock-twinkle" transform="translate(23 49) scale(.6)"/>
+</symbol>
+<symbol id="dock-toyN" viewBox="0 0 88 84">
+ <g transform="translate(44 42) rotate(26)">
+  <circle cy="-30" r="9" stroke="#693c94" stroke-width="7" fill="none"/><circle cy="-30" r="9" stroke="url(#dock-sunny)" stroke-width="4" fill="none"/>
+  <circle cy="4" r="32" fill="#c07522" stroke="#58235d" stroke-width="3"/>
+  <circle r="32" fill="url(#dock-sunny)" stroke="#ffefa4" stroke-width="2"/>
+  <circle r="25" fill="#3f368c" stroke="#98551f" stroke-width="3"/>
+  <circle r="23" fill="#463e9e" stroke="#7c74d4" stroke-width="2"/>
+  <path d="M-20 0H20M-14-14 14 14M-14 14 14-14" fill="none" stroke="#a8a1fc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M0-24 10 0 0 24-10 0Z" fill="#b4fff7" stroke="#3c287b" stroke-width="3"/>
+  <path d="M0-24 10 0-10 0Z" fill="url(#dock-gem)"/><path d="M0-24V0H10Z" fill="#ff387d"/><path d="M0 24V0H10Z" fill="#5ad2f2"/>
+  <circle r="5" fill="url(#dock-sunny)" stroke="#fffdd2" stroke-width="1.6"/>
+ </g>
+ <use href="#dock-twinkle" transform="translate(20 26) scale(.75)"/>
+</symbol>
+<symbol id="dock-ship" viewBox="0 0 120 128">
+ <path d="M46 92Q48 116 60 128Q72 116 74 92Z" fill="#ff8050"/><path d="M51 94Q54 115 60 118Q66 115 69 94Z" fill="#fff493"/>
+ <path d="M45 52Q10 61 9 102L43 89 60 81 77 89 111 102Q110 61 75 52Z" stroke="#202d66" stroke-width="5" fill="url(#dock-aqua)" stroke-linejoin="round"/>
+ <path d="M10 99 24 74 42 66 43 87Z M110 99 96 74 78 66 77 87Z" fill="#13aabb"/>
+ <path d="M41 81V98H79V81" stroke="#263d78" stroke-width="4" fill="url(#dock-steel)"/>
+ <path d="M60 5Q16 45 39 89H81Q104 45 60 5Z" fill="url(#dock-paint)" stroke="#20376c" stroke-width="4"/>
+ <path d="M60 7Q51 15 43 29Q60 35 77 29Q69 15 60 7Z" fill="url(#dock-aqua)"/>
+ <path d="M39 80H81L79 88H41Z" fill="#295393"/>
+ <circle cx="60" cy="52" r="17" fill="url(#dock-glass)" stroke="#243f79" stroke-width="5"/>
+ <path d="M50 51Q51 44 59 42" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/>
+</symbol>
+<symbol id="dock-award" viewBox="0 0 64 64"><path d="M32 3 42 21 62 25 48 40 50 60 32 51 14 60 16 40 2 25 22 21Z" fill="#cf6605" stroke="#cc6541" stroke-width="3" stroke-linejoin="round"/><path d="M32 2 41 19 60 23 46 37 49 56 32 47 15 56 18 37 4 23 23 19Z" fill="url(#dock-sunny)" stroke="#fff1a5" stroke-width="3" stroke-linejoin="round"/><path d="M32 7V31L9 24 25 21Z" fill="#fff3ad"/><use href="#dock-twinkle" transform="translate(45 19) scale(.75)"/></symbol>
+<symbol id="dock-port" viewBox="0 0 100 66"><path d="M1 41Q13 6 50 6T99 41L82 60H18Z" fill="#162f65" stroke="#7398d1" stroke-width="2.5"/><path d="M6 39Q18 8 50 8T94 39L80 49H20Z" fill="url(#dock-paint)"/><path d="M15 36Q25 16 50 16T85 36L76 43H24Z" fill="url(#dock-glass)" stroke="#183566" stroke-width="4"/><path d="M33 18 30 44M67 18 70 44" stroke="#193669" stroke-width="4"/><path d="M24 30Q35 17 59 21" fill="none" stroke="#f1ffff" stroke-width="3" stroke-linecap="round"/><path d="M38 53H62" stroke="#84fff6" stroke-width="4" stroke-linecap="round"/></symbol>
+<g id="bayunit">
+   <rect x="-74" y="-30" width="148" height="66" rx="12" fill="#081928" stroke="#456782"/>
+   <rect x="-74" y="-31" width="148" height="62" rx="12" fill="#112136" stroke="currentColor" stroke-width="1.8"/>
+   <rect x="-74" y="-31" width="148" height="62" rx="12" fill="currentColor" opacity=".13"/>
+   <rect x="-73" y="-30" width="146" height="61" rx="12" fill="currentColor" opacity=".19"/><path d="M-65-24H48" stroke="#fff" stroke-width="2" opacity=".22" stroke-linecap="round"/>
+   <circle cx="63" cy="-20" r="2.4" fill="currentColor"/>
+   <path d="M29 17H51M33 21H47" stroke="currentColor" opacity=".6" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <g id="bolt"><path d="M-37-15-53 3H-42L-45 15-28-4H-40Z" fill="#ffc669" stroke="#ffdc89" stroke-width="1.6" stroke-linejoin="round"/></g>
+  <g id="bridge">
+   <path d="M-40 0H40" stroke="#6182a3" stroke-width="7"/><path d="M-36 0H36" stroke="#8ff1dc" stroke-width="1.8"/>
+   <rect x="-23" y="-14" width="46" height="28" rx="10" fill="#123544" stroke="#54cebf" stroke-width="1.5"/>
+  </g>
+  <g id="bar"><rect width="150" y="0" height="9" rx="5" fill="#0c2535"/><rect x="2" y="2" width="146" height="5" rx="2.5" fill="#69eed0"/></g>
+ </defs>
+ <rect width="560" height="244" fill="url(#dock)"/>
+ <circle cx="519" cy="-59" r="163" fill="url(#earth)" stroke="#4988b7" stroke-width="1.5"/><ellipse rx="221" ry="65" fill="none" stroke="#5d91cc" stroke-width="2" opacity=".4" transform="translate(524 11) rotate(-28)"/>
+ <path d="M0 179Q169 174 99 249M-2 191Q136 189 87 245" fill="none" stroke="#7fa6c2" opacity=".19"/>
+ <rect width="560" height="244" fill="url(#field)" opacity=".8"/>
+ <g fill="#90d3f5"><use href="#spark" transform="translate(46 80) scale(.52)"/><use href="#spark" transform="translate(516 161) scale(.65)"/></g>
+ <rect x="74" y="32" width="412" height="185" rx="26" fill="#091725" opacity=".87"/>
+ <rect x="74" y="26" width="412" height="185" rx="26" fill="url(#plate)" stroke="#7499ad" stroke-width="1.6"/>
+ <rect x="82" y="34" width="396" height="169" rx="19" fill="#10253e" stroke="#131f32" stroke-width="2"/>
+ <path d="M280 58V199" stroke="#6d8ca5" stroke-width="2"/>
+ <use href="#bar" x="93" y="44"/><use href="#bar" x="317" y="44"/>
+ <path d="M280 27 297 37V56L280 66 263 56V37Z" fill="#134456" stroke="#84f3e0" stroke-width="1.9"/>
+ <path d="M272 54 280 35 288 54 280 50Z" fill="#9fffee"/><circle cx="280" cy="56" r="2" fill="#ffcb6f"/>
+ <use href="#bridge" x="280" y="93"/><use href="#bridge" x="280" y="166"/>
+ <g fill="#b0ffef" font-family="system-ui,sans-serif" font-weight="700" font-size="15" text-anchor="middle"><text x="280" y="98">Σ 4</text><text x="280" y="171">Σ 6</text></g>
+ <g font-family="system-ui,sans-serif" font-size="30" font-weight="750" fill="#f2faff">
+  <g transform="translate(168 93)" color="#ffcb76">
+   <use href="#bayunit"/><use href="#dock-toyP" x="-67.5" y="-27.5" width="55" height="55"/><text x="-3" y="10">3<tspan font-size="19" dx="5">t</tspan></text>
+  </g>
+  <g transform="translate(392 93)" color="#73dafe">
+   <use href="#bayunit"/><use href="#dock-toyC" x="-67.5" y="-27.5" width="55" height="55"/><text x="-3" y="10">1<tspan font-size="19" dx="5">t</tspan></text>
+  </g>
+  <g transform="translate(168 166)" color="#ffcb76">
+   <use href="#bayunit"/><use href="#dock-toyP" x="-67.5" y="-27.5" width="55" height="55"/><text x="-3" y="10">2<tspan font-size="19" dx="5">t</tspan></text>
+  </g>
+  <g transform="translate(392 166)" color="#c8adff">
+   <use href="#bayunit"/><use href="#dock-toyN" x="-67.5" y="-27.5" width="55" height="55"/><text x="-3" y="10">4<tspan font-size="19" dx="5">t</tspan></text>
+  </g>
+ </g>
+ </svg></div>
+ <div class="game-info"><h3>AstroBay <small data-deck="bayLevels">48 levels</small></h3><p data-deck="bay">Choose the right modules to balance the cargo bays on both sides of the ship.</p>
+ <div class="buttons"><a class="store-button" href="/astrobay/play.html#en" data-dual><span data-deck="play">Play in browser</span><span aria-hidden="true">→</span></a><a class="store-button" href="https://play.google.com/store/apps/details?id=one.astrochannel.astrobay" target="_blank" rel="noopener noreferrer"><span>Google Play<span class="sr-only"> · AstroBay</span></span><span aria-hidden="true">↗</span></a></div></div></article></div></section>
+<section id="connect"><div class="headrow"><h2 data-deck="more">Messaging &amp; robot parts</h2></div>
+<article class="strip" id="hello"><img src="/assets/apps/ma.png" alt="" width="56" height="56"><div><small data-deck="ma">MA · 18+</small><h3 data-deck="days">Seven days of hello</h3><p data-deck="question">If we were cooking together tonight, what would you want to make?</p></div>
+<a class="store-button" href="/ma-seven-days.html#en" data-ma><span data-deck="pick">Pick a question</span><span aria-hidden="true">→</span></a></article>
       <div class="app-grid">
         <article class="app-card" id="app-ma">
           <div class="app-card-top"><img class="app-icon" src="/assets/apps/ma.png" width="92" height="92" alt="MA app icon"><div><span class="app-kicker" data-apps="communication">COMMUNICATION</span><h3>MA</h3><p class="app-tagline" data-apps="maTag">Connect through chat, calls and digital tools.</p></div></div>
           <p class="app-description" data-apps="maDesc">MA is one communication app in the wider AstroAI Chain ecosystem. Its current Web3 wallet tools support selected digital assets and user-confirmed transfers on supported blockchains; native AstroAI Chain integration is a future stage.</p>
           <div class="app-capabilities"><span data-apps="maCap1">Chat &amp; groups</span><span data-apps="maCap2">Voice &amp; video</span><span data-apps="maCap3">Web3 wallet tools</span></div>
-          <div class="store-status"><span class="availability-dot"></span><span data-apps="maAvailability">Android available · iOS review in progress</span></div>
-          <div class="store-actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.astrobridge.ma" target="_blank" rel="noopener noreferrer"><span class="store-label" data-apps="googlePlay">Google Play</span><span aria-hidden="true">↗</span></a><span class="store-button store-button--disabled" aria-disabled="true"><span class="store-label" data-apps="iosReview">App Store · In review</span><span aria-hidden="true">…</span></span></div>
+          <div class="store-status"><span class="availability-dot"></span><span data-deck="android">Android · Check the store for availability in your region.</span></div>
+          <div class="store-actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.astrobridge.ma" target="_blank" rel="noopener noreferrer"><span class="store-label" data-apps="googlePlay">Google Play</span><span aria-hidden="true">↗</span></a><span class="store-button store-button--disabled" aria-disabled="true"><span class="store-label" data-deck="ios">No iOS download link yet</span><span aria-hidden="true">…</span></span></div>
         </article>
 
         <article class="app-card" id="app-ma-full">
           <div class="app-card-top"><div class="app-icon-wrap"><img class="app-icon" src="/assets/apps/ma.png" width="92" height="92" alt="MA Full app icon"><span class="app-edition">FULL</span></div><div><span class="app-kicker" data-apps="communication">COMMUNICATION</span><h3>MA Full</h3><p class="app-tagline" data-apps="fullTag">A fuller MA experience for faith and everyday life.</p></div></div>
           <p class="app-description" data-apps="fullDesc">MA Full is one communication app in the wider AstroAI Chain ecosystem, bringing chats, calls and supported Web3 wallet tools together with a Bible and hymn library. Transfers on supported blockchains remain user-confirmed; native AstroAI Chain integration is a future stage.</p>
           <div class="app-capabilities"><span data-apps="maCap1">Chat &amp; groups</span><span data-apps="maCap2">Voice &amp; video</span><span data-apps="bible">Bible &amp; hymns</span></div>
-          <div class="store-status"><span class="availability-dot"></span><span data-apps="bothAvailable">Available on iOS and Android</span></div>
+          <div class="store-status"><span class="availability-dot"></span><span data-deck="both">iOS &amp; Android · Check the stores for availability in your region.</span></div>
           <div class="store-actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=com.astrobridge.ma.full" target="_blank" rel="noopener noreferrer"><span class="store-label" data-apps="googlePlay">Google Play</span><span aria-hidden="true">↗</span></a><a class="store-button" href="https://apps.apple.com/app/ma-full/id6820893444" target="_blank" rel="noopener noreferrer"><span class="store-label" data-apps="appStore">App Store</span><span aria-hidden="true">↗</span></a></div>
         </article>
 
@@ -90,7 +340,7 @@
           <div class="app-card-top"><img class="app-icon" src="/assets/apps/astropart.png" width="92" height="92" alt="AstroPart app icon"><div><span class="app-kicker" data-apps="robotMobility">ROBOT MOBILITY</span><h3>AstroPart</h3><p class="app-tagline" data-apps="partTag">Find the right part. Make repair easier.</p></div></div>
           <p class="app-description" data-apps="partDesc">AstroPart is a Web3 robot-parts app in the wider AstroAI Chain ecosystem. Find registered robots and parts, review manufacturer-declared compatibility and contact suppliers. The current release verifies stored record hashes; direct blockchain anchoring on AstroAI Chain is a future integration.</p>
           <div class="app-capabilities"><span data-apps="partCap1">Part discovery</span><span data-apps="partCap2">Compatibility</span><span data-apps="partCap3">Supplier contacts</span></div>
-          <div class="store-status"><span class="availability-dot"></span><span data-apps="bothAvailable">Available on iOS and Android</span></div>
+          <div class="store-status"><span class="availability-dot"></span><span data-deck="both">iOS &amp; Android · Check the stores for availability in your region.</span></div>
           <div class="store-actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=one.astrochannel.astropart" target="_blank" rel="noopener noreferrer"><span class="store-label" data-apps="googlePlay">Google Play</span><span aria-hidden="true">↗</span></a><a class="store-button" href="https://apps.apple.com/hk/app/astropart/id6833765522" target="_blank" rel="noopener noreferrer"><span class="store-label" data-apps="appStore">App Store</span><span aria-hidden="true">↗</span></a></div>
         </article>
 
@@ -98,13 +348,14 @@
           <div class="app-card-top"><img class="app-icon" src="/assets/apps/astropart-factory.png" width="92" height="92" alt="AstroPart Factory app icon"><div><span class="app-kicker" data-apps="manufacturerTools">MANUFACTURER TOOLS</span><h3>AstroPart Factory</h3><p class="app-tagline" data-apps="factoryTag">Bring robot and part records into production.</p></div></div>
           <p class="app-description" data-apps="factoryDesc">AstroPart Factory is one manufacturer workflow app in the wider AstroAI Chain ecosystem. Register robot and part records, publish compatibility and supply details, and create QR labels. Direct blockchain anchoring remains a future integration.</p>
           <div class="app-capabilities"><span data-apps="factoryCap1">Robot &amp; part records</span><span data-apps="factoryCap2">QR label creation</span><span data-apps="factoryCap3">Production workflows</span></div>
-          <div class="store-status"><span class="availability-dot"></span><span data-apps="bothAvailable">Available on iOS and Android</span></div>
+          <div class="store-status"><span class="availability-dot"></span><span data-deck="both">iOS &amp; Android · Check the stores for availability in your region.</span></div>
           <div class="store-actions"><a class="store-button" href="https://play.google.com/store/apps/details?id=one.astrochannel.astropart.factory" target="_blank" rel="noopener noreferrer"><span class="store-label" data-apps="googlePlay">Google Play</span><span aria-hidden="true">↗</span></a><a class="store-button" href="https://apps.apple.com/hk/app/astropart-factory/id6833766080" target="_blank" rel="noopener noreferrer"><span class="store-label" data-apps="appStore">App Store</span><span aria-hidden="true">↗</span></a></div>
         </article>
       </div>
       <p class="apps-footnote" data-apps="availabilityNote">Some services require network access or an approved account. App availability, supported regions and features depend on each store listing and edition.</p>
     </section>
 
+    </div>
     <section class="apps-horizon" aria-labelledby="horizon-title">
       <div class="horizon-mark" aria-hidden="true"><span>∞</span></div>
       <div><p class="apps-eyebrow" data-apps="futureLabel">THE LONG HORIZON</p><h2 id="horizon-title" data-apps="futureTitle">Useful technology on Earth.<br>Possibility beyond it.</h2>
@@ -118,123 +369,296 @@
   <footer class="apps-footer"><a href="/professional.html">AstroBridge</a><span data-apps="footer">Products in use today. A bigger horizon still being built.</span><a href="/ma-privacy.html" data-apps="privacy">Privacy</a></footer>
   <script defer src="/assets/apps.js?v=20261116c"></script>
   <script>
-    (() => {
+    (()=>{
       const copy = {
- "en": [
-  "Stay in touch.",
-  "Get work done.",
-  "Try a conversation starter or work through a sample inventory count and a supplier quote. All three previews are free to use in your browser.",
-  "MA · 18+",
-  "Seven days of hello",
-  "If we were cooking together tonight, what would you want to make?",
-  "Pick a question",
-  "STOCK COUNT",
-  "One bin is three short and another has three extra. The total matches. Which bins need a recount?",
-  "Try the count",
-  "QUOTE COMPARISON",
-  "A lower unit price can come with higher shipping costs. Which quote wins for your order?",
-  "Compare two quotes",
-  "Paid Android apps in the US and Hong Kong. The demos use fictional data."
- ],
- "zh": [
-  "联络亲友，",
-  "也把手头的事做好。",
-  "挑一句话问问家人，或试着盘点库存、比较供应商报价。三项体验都能直接在浏览器里免费使用。",
-  "MA · 18 岁及以上",
-  "七天问候",
-  "如果今晚咱俩一起做饭，你最想做哪道菜？",
-  "挑一句问候",
-  "库存盘点",
-  "一个库位少 3 件，另一个多 3 件。总数对得上，还要复点哪些库位？",
-  "试算库存",
-  "询价比价",
-  "一家单价低，另一家运费少。买多少件时换一家更划算？",
-  "比较两份报价",
-  "这两款安卓工具在美国和香港收费销售。网页演示使用虚构数据。"
- ],
- "es": [
-  "En contacto.",
-  "Manos a la obra.",
-  "Elige una pregunta para alguien cercano, cuenta existencias o compara presupuestos. Prueba las tres opciones gratis en el navegador.",
-  "MA · 18+",
-  "Siete días para charlar",
-  "Si esta noche cocináramos juntos, ¿qué te gustaría preparar?",
-  "Elegir una pregunta",
-  "INVENTARIO",
-  "En una ubicación faltan tres piezas y en otra sobran tres. El total cuadra. ¿Dónde hay que volver a contar?",
-  "Probar el recuento",
-  "PRESUPUESTOS",
-  "El precio por unidad es menor, pero el envío cuesta más. ¿Qué oferta te conviene según la cantidad?",
-  "Comparar dos ofertas",
-  "Las dos herramientas de Android son de pago en EE. UU. y Hong Kong. Las demos en inglés usan datos ficticios."
- ],
- "fr": [
-  "Gardez le contact.",
-  "Passez à la pratique.",
-  "Choisissez une question pour un proche, vérifiez un stock ou comparez deux devis. Les trois essais sont gratuits dans le navigateur.",
-  "MA · 18+",
-  "Sept jours pour se parler",
-  "Si on cuisinait ensemble ce soir, tu aurais envie de préparer quoi ?",
-  "Choisir une question",
-  "INVENTAIRE",
-  "Il manque trois pièces dans un bac et il y en a trois de trop dans un autre. Le total est juste. Quels bacs faut-il recompter ?",
-  "Essayer le comptage",
-  "DEVIS",
-  "Un prix unitaire plus bas, mais des frais de port plus élevés. Quel devis choisir selon la quantité ?",
-  "Comparer deux devis",
-  "Ces deux outils Android sont payants aux États-Unis et à Hong Kong. Les démos en anglais utilisent des données fictives."
- ],
- "de": [
-  "In Kontakt bleiben.",
-  "Den Alltag meistern.",
-  "Wählen Sie eine Frage für einen vertrauten Menschen, prüfen Sie Bestände oder vergleichen Sie Angebote. Alle drei Beispiele sind im Browser kostenlos.",
-  "MA · 18+",
-  "Sieben Tage, sieben Fragen",
-  "Wenn wir heute Abend zusammen kochen würden, welches Gericht würdest du dir wünschen?",
-  "Eine Frage auswählen",
-  "INVENTUR",
-  "In einem Fach fehlen drei Teile, in einem anderen sind drei zu viel. Die Summe stimmt. Wo sollten Sie nachzählen?",
-  "Bestand prüfen",
-  "ANGEBOTE",
-  "Ein Anbieter hat den günstigeren Stückpreis, verlangt aber mehr für den Versand. Wann lohnt sich welches Angebot?",
-  "Angebote vergleichen",
-  "Beide Android-Tools sind in den USA und Hongkong kostenpflichtig. Die englischen Demos verwenden fiktive Daten."
- ],
- "ja": [
-  "大切な人とつながる。",
-  "仕事にも役立つ。",
-  "身近な人への質問を選んだり、棚卸しや見積もりの比較を試したりできます。3 つともブラウザで無料で体験できます。",
-  "MA · 18歳以上",
-  "7日間のひとこと",
-  "今夜、二人でごはんを作るとしたら、何を作りたい？",
-  "質問を選ぶ",
-  "棚卸し",
-  "一方の棚では3個不足し、もう一方では3個余っています。合計は一致します。どの棚を数え直しますか？",
-  "棚卸しを試す",
-  "見積もり比較",
-  "単価は安くても送料が高い場合、注文数によってどちらがお得になるでしょう？",
-  "2件の見積もりを比較",
-  "Android 用の業務アプリ 2 本は米国と香港で有料販売中です。英語のデモには架空のデータを使っています。"
- ],
- "ko": [
-  "안부를 나누고",
-  "일도 가볍게.",
-  "가까운 사람에게 건넬 질문을 골라 보세요. 재고를 확인하거나 견적을 비교할 수도 있어요. 세 가지 모두 브라우저에서 무료로 체험할 수 있어요.",
-  "MA · 만 18세 이상",
-  "일주일 안부 나누기",
-  "오늘 저녁에 우리 둘이 같이 요리한다면 뭘 만들어 먹고 싶어요?",
-  "질문 고르기",
-  "재고 실사",
-  "한 칸에는 3개가 부족하고 다른 칸에는 3개가 더 있어요. 합계는 맞는데 어느 칸을 다시 세어야 할까요?",
-  "재고 계산해 보기",
-  "견적 비교",
-  "단가는 낮지만 배송비가 높다면 주문 수량에 따라 어느 쪽이 더 저렴할까요?",
-  "견적 두 건 비교하기",
-  "두 안드로이드 업무용 앱은 미국과 홍콩에서 유료로 판매됩니다. 영어 데모에는 가상 데이터를 사용합니다."
- ]
+ "en": {
+  "title": "Apps & games",
+  "lead": "Turn phone photos into a PDF, try a work tool or solve a space puzzle.",
+  "featured": "Free · Browser tool",
+  "pock": "Combine photos into one PDF or compress a single photo to a JPG under your file size limit. Your files stay on your device.",
+  "start": "Choose photos",
+  "tools": "Work tools",
+  "games": "Free games",
+  "more": "Messaging & robot parts",
+  "label": "Turn a spreadsheet into a batch of QR labels and download a print-ready PDF.",
+  "labels": "Make labels",
+  "free": "Free to use",
+  "stock": "Inventory count",
+  "quote": "Quote comparison",
+  "log": "Equipment work orders",
+  "logline": "Log downtime and check which jobs need to pass to the next shift.",
+  "demo": "Web demo",
+  "paid": "Android · One-time purchase",
+  "cost": "Check Google Play for US and Hong Kong prices for the three paid tools. The demos use fictional data.",
+  "insight": "Adjust the simulated fees and slippage to see how each affects the result.",
+  "calc": "Simulate costs",
+  "study": "Learning demo",
+  "arcade": "Game room",
+  "beam": "Rotate mirrors to light the stars and guide the beam to the satellite.",
+  "bay": "Choose the right modules to balance the cargo bays on both sides of the ship.",
+  "play": "Play in browser",
+  "levels": "{n} levels",
+  "android": "Android · Check the store for availability in your region.",
+  "ios": "No iOS download link yet",
+  "both": "iOS & Android · Check the stores for availability in your region.",
+  "promo": "Try photo-to-PDF conversion, label printing and games, or download MA and our robot parts apps.",
+  "langNote": "",
+  "ma": "MA · 18+",
+  "days": "Seven days of hello",
+  "question": "If we were cooking together tonight, what would you want to make?",
+  "pick": "Pick a question",
+  "story": "One bin is three short and another has three extra. The total matches. Which bins need a recount?",
+  "ask": "A lower unit price can come with higher shipping costs. Which quote wins for your order?",
+  "beamLevels": "36 levels",
+  "bayLevels": "48 levels"
+ },
+ "zh": {
+  "title": "应用与游戏",
+  "lead": "把手机里的照片整理成 PDF，试用工作工具，或玩一局太空解谜。",
+  "featured": "免费 · 浏览器工具",
+  "pock": "把多张照片合成一份 PDF，也能将一张照片压成指定大小以内的 JPG。文件在本机处理。",
+  "start": "选择照片",
+  "tools": "工作工具",
+  "games": "免费游戏",
+  "more": "沟通与机器人配件",
+  "label": "用表格批量生成二维码标签，导出可打印的 PDF。",
+  "labels": "制作标签",
+  "free": "免费使用",
+  "stock": "库存盘点",
+  "quote": "询价比价",
+  "log": "设备工单",
+  "logline": "记录停机时间，检查下一班还有哪些工单要接手。",
+  "demo": "网页演示",
+  "paid": "安卓买断",
+  "cost": "三款付费工具在美国和香港的价格以 Google Play 为准。演示使用虚构数据。",
+  "insight": "调整模拟费用和滑点，看看每一项怎样影响计算结果。",
+  "calc": "试算模拟成本",
+  "study": "教学演示",
+  "arcade": "游戏大厅",
+  "beam": "转动反射镜，点亮星星，让光束抵达卫星。",
+  "bay": "选对组件，平衡飞船两侧的货舱。",
+  "play": "网页试玩",
+  "levels": "{n} 关",
+  "android": "Android 版 · 具体地区以商店为准",
+  "ios": "iOS 暂无下载链接",
+  "both": "iOS 和 Android · 地区供应情况以商店为准",
+  "promo": "试试照片转 PDF、标签打印和小游戏，或下载 MA 和机器人配件应用。",
+  "langNote": "",
+  "ma": "MA · 18 岁及以上",
+  "days": "七天问候",
+  "question": "如果今晚咱俩一起做饭，你最想做哪道菜？",
+  "pick": "挑一句问候",
+  "story": "一个库位少 3 件，另一个多 3 件。总数对得上，还要复点哪些库位？",
+  "ask": "一家单价低，另一家运费少。买多少件时换一家更划算？",
+  "beamLevels": "36 关",
+  "bayLevels": "48 关"
+ },
+ "es": {
+  "title": "Aplicaciones y juegos",
+  "lead": "Convierte las fotos del móvil en un PDF, prueba herramientas de trabajo o resuelve un puzle espacial.",
+  "featured": "Gratis · En el navegador",
+  "pock": "Une varias fotos en un PDF o comprime una sola en un JPG que respete el límite de tamaño que elijas. Todo se procesa en tu dispositivo.",
+  "start": "Elegir fotos",
+  "tools": "Herramientas de trabajo",
+  "games": "Juegos gratis",
+  "more": "Mensajería y piezas de robots",
+  "label": "Crea etiquetas QR en lote desde una hoja de cálculo y expórtalas en un PDF listo para imprimir.",
+  "labels": "Crear etiquetas",
+  "free": "Uso gratuito",
+  "stock": "Recuento de existencias",
+  "quote": "Comparar presupuestos",
+  "log": "Órdenes de mantenimiento",
+  "logline": "Registra el tiempo de inactividad y revisa las tareas pendientes para el siguiente turno.",
+  "demo": "Demo web",
+  "paid": "Android · Pago único",
+  "cost": "Consulta en Google Play los precios de las tres herramientas de pago en EE. UU. y Hong Kong. Las demos usan datos ficticios.",
+  "insight": "Ajusta las comisiones y el deslizamiento simulados para ver cómo influye cada uno en el resultado.",
+  "calc": "Simular costes",
+  "study": "Demo educativa",
+  "arcade": "Sala de juegos",
+  "beam": "Gira los espejos para encender las estrellas y guiar el rayo hasta el satélite.",
+  "bay": "Elige los módulos adecuados para equilibrar las bodegas a ambos lados de la nave.",
+  "play": "Jugar en la web",
+  "levels": "{n} niveles",
+  "android": "Android · Consulta la disponibilidad en la tienda de tu región.",
+  "ios": "Aún no hay enlace de descarga para iOS",
+  "both": "iOS y Android · Consulta la disponibilidad en las tiendas de tu región.",
+  "promo": "Convierte fotos en PDF, imprime etiquetas, prueba nuestros juegos o descarga MA y las apps de piezas de robots.",
+  "langNote": "Las demos y los juegos están disponibles en inglés y chino.",
+  "ma": "MA · 18+",
+  "days": "Siete días para charlar",
+  "question": "Si esta noche cocináramos juntos, ¿qué te gustaría preparar?",
+  "pick": "Elegir una pregunta",
+  "story": "En una ubicación faltan tres piezas y en otra sobran tres. El total cuadra. ¿Dónde hay que volver a contar?",
+  "ask": "El precio por unidad es menor, pero el envío cuesta más. ¿Qué oferta te conviene según la cantidad?",
+  "beamLevels": "36 niveles",
+  "bayLevels": "48 niveles"
+ },
+ "fr": {
+  "title": "Applis et jeux",
+  "lead": "Créez un PDF avec vos photos, essayez nos outils de travail ou résolvez un casse-tête spatial.",
+  "featured": "Gratuit · Dans le navigateur",
+  "pock": "Réunissez vos photos dans un PDF ou compressez une photo en JPG selon la taille maximale choisie. Les fichiers restent sur votre appareil.",
+  "start": "Choisir des photos",
+  "tools": "Outils de travail",
+  "games": "Jeux gratuits",
+  "more": "Messagerie et pièces de robot",
+  "label": "Créez des étiquettes QR en série à partir d’un tableur et exportez un PDF prêt à imprimer.",
+  "labels": "Créer des étiquettes",
+  "free": "Accès gratuit",
+  "stock": "Inventaire",
+  "quote": "Comparaison de devis",
+  "log": "Bons d’intervention",
+  "logline": "Notez les temps d’arrêt et vérifiez les interventions à transmettre à l’équipe suivante.",
+  "demo": "Démo en ligne",
+  "paid": "Android · Achat unique",
+  "cost": "Consultez Google Play pour les prix des trois outils payants aux États-Unis et à Hong Kong. Les démos utilisent des données fictives.",
+  "insight": "Modifiez les frais et le glissement de prix simulés pour voir l’effet de chacun sur le résultat.",
+  "calc": "Simuler les coûts",
+  "study": "Démo pédagogique",
+  "arcade": "Salle de jeux",
+  "beam": "Tournez les miroirs pour allumer les étoiles et guider le faisceau jusqu’au satellite.",
+  "bay": "Choisissez les bons modules pour équilibrer les soutes des deux côtés du vaisseau.",
+  "play": "Jouer en ligne",
+  "levels": "{n} niveaux",
+  "android": "Android · Vérifiez la disponibilité sur le store de votre région.",
+  "ios": "Pas encore de lien de téléchargement pour iOS",
+  "both": "iOS et Android · Vérifiez la disponibilité sur les stores de votre région.",
+  "promo": "Convertissez des photos en PDF, imprimez des étiquettes, jouez ou téléchargez MA et nos applis de pièces de robot.",
+  "langNote": "Les démos et les jeux sont disponibles en anglais et en chinois.",
+  "ma": "MA · 18+",
+  "days": "Sept jours pour se parler",
+  "question": "Si on cuisinait ensemble ce soir, tu aurais envie de préparer quoi ?",
+  "pick": "Choisir une question",
+  "story": "Il manque trois pièces dans un bac et il y en a trois de trop dans un autre. Le total est juste. Quels bacs faut-il recompter ?",
+  "ask": "Un prix unitaire plus bas, mais des frais de port plus élevés. Quel devis choisir selon la quantité ?",
+  "beamLevels": "36 niveaux",
+  "bayLevels": "48 niveaux"
+ },
+ "de": {
+  "title": "Apps und Spiele",
+  "lead": "Handyfotos in ein PDF umwandeln, praktische Werkzeuge testen oder ein Weltraumrätsel lösen.",
+  "featured": "Kostenlos · Im Browser",
+  "pock": "Mehrere Fotos als PDF zusammenfassen oder ein Foto als JPG auf die gewünschte Höchstgröße verkleinern. Die Dateien bleiben auf deinem Gerät.",
+  "start": "Fotos auswählen",
+  "tools": "Arbeitswerkzeuge",
+  "games": "Kostenlose Spiele",
+  "more": "Kommunikation und Roboterteile",
+  "label": "QR-Etiketten aus einer Tabelle erstellen und als druckfertiges PDF exportieren.",
+  "labels": "Etiketten erstellen",
+  "free": "Kostenlos nutzen",
+  "stock": "Inventur",
+  "quote": "Angebote vergleichen",
+  "log": "Wartungsaufträge",
+  "logline": "Stillstandszeiten erfassen und offene Aufträge für die nächste Schicht prüfen.",
+  "demo": "Web-Demo",
+  "paid": "Android · Einmalkauf",
+  "cost": "Die Preise der drei kostenpflichtigen Tools für die USA und Hongkong stehen bei Google Play. Die Demos verwenden fiktive Daten.",
+  "insight": "Simulierte Gebühren und Slippage anpassen und ihren jeweiligen Einfluss auf das Ergebnis prüfen.",
+  "calc": "Kosten simulieren",
+  "study": "Lernbeispiel",
+  "arcade": "Spielhalle",
+  "beam": "Drehe die Spiegel, bring die Sterne zum Leuchten und lenke den Strahl zum Satelliten.",
+  "bay": "Wähle die passenden Module und bring die Frachträume auf beiden Seiten des Raumschiffs ins Gleichgewicht.",
+  "play": "Im Browser spielen",
+  "levels": "{n} Level",
+  "android": "Android · Verfügbarkeit für deine Region im Store prüfen.",
+  "ios": "Noch kein Downloadlink für iOS",
+  "both": "iOS und Android · Verfügbarkeit für deine Region im jeweiligen Store prüfen.",
+  "promo": "Wandle Fotos in PDF um, drucke Etiketten oder probiere die Spiele aus. Hier findest du auch MA und unsere Apps für Roboterteile zum Download.",
+  "langNote": "Demos und Spiele sind auf Englisch und Chinesisch verfügbar.",
+  "ma": "MA · 18+",
+  "days": "Sieben Tage, sieben Fragen",
+  "question": "Wenn wir heute Abend zusammen kochen würden, welches Gericht würdest du dir wünschen?",
+  "pick": "Eine Frage auswählen",
+  "story": "In einem Fach fehlen drei Teile, in einem anderen sind drei zu viel. Die Summe stimmt. Wo sollten Sie nachzählen?",
+  "ask": "Ein Anbieter hat den günstigeren Stückpreis, verlangt aber mehr für den Versand. Wann lohnt sich welches Angebot?",
+  "beamLevels": "36 Level",
+  "bayLevels": "48 Level"
+ },
+ "ja": {
+  "title": "アプリとゲーム",
+  "lead": "スマホの写真を PDF にまとめたり、仕事用ツールを試したり、宇宙パズルで遊んだりできます。",
+  "featured": "無料 · ブラウザツール",
+  "pock": "複数の写真を 1 つの PDF にまとめたり、写真 1 枚を指定サイズ以内の JPG に圧縮したりできます。処理は端末内で完結します。",
+  "start": "写真を選ぶ",
+  "tools": "仕事用ツール",
+  "games": "無料ゲーム",
+  "more": "メッセージとロボット部品",
+  "label": "表から QR コード付きのラベルを一括作成し、印刷用の PDF に書き出せます。",
+  "labels": "ラベルを作る",
+  "free": "無料で使う",
+  "stock": "棚卸し",
+  "quote": "見積もり比較",
+  "log": "設備の作業指示書",
+  "logline": "停止時間を記録し、次のシフトに引き継ぐ作業を確認できます。",
+  "demo": "ウェブデモ",
+  "paid": "Android 版 · 買い切り",
+  "cost": "有料ツール 3 本の米国と香港での価格は Google Play でご確認ください。デモには架空のデータを使用しています。",
+  "insight": "シミュレーションの手数料とスリッページを変えて、計算結果への影響をそれぞれ確認できます。",
+  "calc": "コストを試算",
+  "study": "学習用デモ",
+  "arcade": "ゲーム広場",
+  "beam": "鏡を回して星を光らせ、光線を衛星まで導こう。",
+  "bay": "パーツを選んで、宇宙船の左右の貨物室のバランスを取ろう。",
+  "play": "ブラウザで遊ぶ",
+  "levels": "全 {n} ステージ",
+  "android": "Android 版 · 配信地域はストアでご確認ください。",
+  "ios": "iOS 版のダウンロードリンクは現在ありません",
+  "both": "iOS・Android 版 · 配信地域は各ストアでご確認ください。",
+  "promo": "写真の PDF 化、ラベル印刷、ミニゲームを試したり、MA やロボット部品アプリをダウンロードしたりできます。",
+  "langNote": "デモとゲームは英語と中国語に対応しています。",
+  "ma": "MA · 18歳以上",
+  "days": "7日間のひとこと",
+  "question": "今夜、二人でごはんを作るとしたら、何を作りたい？",
+  "pick": "質問を選ぶ",
+  "story": "一方の棚では3個不足し、もう一方では3個余っています。合計は一致します。どの棚を数え直しますか？",
+  "ask": "単価は安くても送料が高い場合、注文数によってどちらがお得になるでしょう？",
+  "beamLevels": "全 36 ステージ",
+  "bayLevels": "全 48 ステージ"
+ },
+ "ko": {
+  "title": "앱과 게임",
+  "lead": "휴대폰 사진을 PDF로 묶고 업무 도구를 써 보세요. 우주 퍼즐도 즐길 수 있어요.",
+  "featured": "무료 · 브라우저 도구",
+  "pock": "여러 사진을 PDF 하나로 묶거나 사진 한 장을 지정한 용량 이하의 JPG로 압축하세요. 파일은 기기에서만 처리됩니다.",
+  "start": "사진 선택",
+  "tools": "업무 도구",
+  "games": "무료 게임",
+  "more": "메신저와 로봇 부품",
+  "label": "표에서 QR 라벨을 한꺼번에 만들고 인쇄용 PDF로 내보내세요.",
+  "labels": "라벨 만들기",
+  "free": "무료로 사용",
+  "stock": "재고 실사",
+  "quote": "견적 비교",
+  "log": "설비 작업 지시서",
+  "logline": "가동 중단 시간을 기록하고 다음 교대조에 넘길 작업을 확인하세요.",
+  "demo": "웹 데모",
+  "paid": "Android · 한 번 구매",
+  "cost": "유료 도구 3종의 미국과 홍콩 가격은 Google Play에서 확인하세요. 데모에는 가상 데이터를 사용합니다.",
+  "insight": "모의 수수료와 슬리피지를 조절해 각각이 계산 결과에 미치는 영향을 확인하세요.",
+  "calc": "비용 시뮬레이션",
+  "study": "학습용 데모",
+  "arcade": "게임 라운지",
+  "beam": "거울을 돌려 별을 밝히고 빛을 위성까지 보내세요.",
+  "bay": "알맞은 부품을 골라 우주선 양쪽 화물칸의 균형을 맞추세요.",
+  "play": "웹에서 플레이",
+  "levels": "{n}개 레벨",
+  "android": "Android · 지역별 제공 여부는 스토어에서 확인하세요.",
+  "ios": "현재 iOS 다운로드 링크 없음",
+  "both": "iOS 및 Android · 지역별 제공 여부는 각 스토어에서 확인하세요.",
+  "promo": "사진을 PDF로 만들고 라벨을 인쇄하거나 미니 게임을 즐겨 보세요. MA와 로봇 부품 앱도 다운로드할 수 있습니다.",
+  "langNote": "데모와 게임은 영어와 중국어로 제공됩니다.",
+  "ma": "MA · 만 18세 이상",
+  "days": "일주일 안부 나누기",
+  "question": "오늘 저녁에 우리 둘이 같이 요리한다면 뭘 만들어 먹고 싶어요?",
+  "pick": "질문 고르기",
+  "story": "한 칸에는 3개가 부족하고 다른 칸에는 3개가 더 있어요. 합계는 맞는데 어느 칸을 다시 세어야 할까요?",
+  "ask": "단가는 낮지만 배송비가 높다면 주문 수량에 따라 어느 쪽이 더 저렴할까요?",
+  "beamLevels": "36개 레벨",
+  "bayLevels": "48개 레벨"
+ }
 };
-      const paths = ["/ma-seven-days.html", "/astroshelf-count/index.html", "/astrobench-rfq/index.html"];
-      const catalog = document.getElementById('app-catalog');
       const picker = document.getElementById('apps-language');
       const supported = value => Object.prototype.hasOwnProperty.call(copy, value);
       let preference = new URLSearchParams(location.search).get('lang');
@@ -244,25 +668,18 @@
       const browser = [...(navigator.languages || []), navigator.language]
         .map(value => String(value).toLowerCase().split(/[-_]/)[0]).find(supported);
       const initial = supported(preference) ? preference : (browser || 'en');
-      function refresh() {
-        const lang = document.documentElement.lang.split('-')[0];
-        const code = Object.prototype.hasOwnProperty.call(copy, lang) ? lang : 'en';
-        document.querySelectorAll('[data-preview]').forEach(node => {
-          node.textContent = copy[code][Number(node.dataset.preview)];
-        });
-        catalog.querySelectorAll('[data-try]').forEach(link => {
-          const index = Number(link.dataset.try);
-          const target = index === 0 ? code : (code === 'zh' ? 'zh' : 'en');
-          link.setAttribute('href', paths[index] + '#' + target);
-        });
+
+      function refresh(){
+        const k=picker.value, message=copy[k]||copy.en;
+        document.querySelectorAll('[data-deck]').forEach(e=>e.textContent=message[e.dataset.deck]);
+        document.querySelectorAll('[data-dual]').forEach(a=>a.setAttribute('href',a.pathname+(k==='zh'?'#zh':'#en')));
+        document.querySelector('[data-ma]').setAttribute('href','/ma-seven-days.html#'+k);
+        document.querySelectorAll('[data-seven]').forEach(a=>a.setAttribute('href',a.pathname+'?lang='+k));
+        document.title=message.title+' | AstroBridge';
       }
-      document.addEventListener('DOMContentLoaded', () => {
-        if (picker.value !== initial) {
-          picker.value = initial;
-          picker.dispatchEvent(new Event('change'));
-        }
-        refresh();
-        picker.addEventListener('change',refresh);
+      document.addEventListener('DOMContentLoaded',()=>{
+        if(picker.value!==initial){picker.value=initial;picker.dispatchEvent(new Event('change'))}
+        picker.addEventListener('change',refresh);refresh();
       });
     })();
   </script>

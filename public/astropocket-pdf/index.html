@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f8fc">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="description" content="Combine photos into a PDF or compress a JPG to an upload limit. Sort, rotate and crop. Free, no account or uploads. Works on your device.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20aria-hidden%3D%22true%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22dip%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23506bfc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232633ae%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22url%28%23dip%29%22%2F%3E%3Crect%20x%3D%2215%22%20y%3D%2213%22%20width%3D%2227%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%2384e2fc%22%20transform%3D%22rotate%28-17%2029%2030%29%22%2F%3E%3Cpath%20d%3D%22M24%2017h15l10%2010v21q0%204-4%204H24q-4%200-4-4V21q0-4%204-4Z%22%20fill%3D%22white%22%2F%3E%3Cpath%20d%3D%22M39%2017v7q0%203%203%203h7%22%20fill%3D%22%23b8caff%22%2F%3E%3Cpath%20d%3D%22M27%2033h15m-15%207h10%22%20stroke%3D%22%233855de%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E%0A"><link rel="canonical" href="https://www.astrochannel.one/astropocket-pdf/index.html">
+<title>AstroPocket PDF · Photos to PDF &amp; JPG</title>
+<style>*{box-sizing:border-box}body{margin:0;background:linear-gradient(#eff3fc,transparent 500px),#f8f9fc;color:#172343;font:15px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--blue:#364cda;--line:#d9dfec;--muted:#56617a}
+nav,main,footer{width:min(1100px,calc(100% - 64px));margin:auto}header{border-bottom:1px solid #dfe3ef}nav,.brand,.row,.mini,.bar,footer,.privacy,#customRow{display:flex;align-items:center;gap:10px}nav,footer,.mini{justify-content:space-between}nav{padding:13px 0}a{color:var(--blue);text-underline-offset:4px}nav a{text-decoration:none;color:#162443}nav a span{margin-left:8px;font-size:13px;color:#495674}
+h1,h2,h3,p{margin:0;line-height:1.26}h1{font-size:clamp(29px,3.3vw,43px);letter-spacing:-.043em;text-wrap:balance}h2{font-size:21px;letter-spacing:-.024em}p{line-height:1.6;color:var(--muted)}main>p{margin:8px 0 24px;font-size:16px}
+.brand{margin:28px 0 14px;font-size:18px;letter-spacing:-.026em;font-weight:720;flex-wrap:wrap}.brand svg{width:33px;height:33px}.brand small{color:#176855;background:#dbf5ea;padding:4px 10px;border-radius:8px;font-size:12px;letter-spacing:0}
+.work{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(320px,1fr);align-items:start;gap:21px}
+section{padding:24px;border-radius:21px;background:white;border:1px solid #e0e4ee;box-shadow:0 10px 25px #22376908;min-width:0}
+.left{padding:16px}#drop{background:radial-gradient(#dbe3fa 1px,transparent 1.2px) 0 0/18px 18px,#f4f7ff;border:1.7px dashed #adbaef;border-radius:14px;padding:34px 20px 24px;text-align:center}
+.papers{width:min(266px,91%);display:block;margin:0 auto 14px}#drop h2{margin-bottom:7px}#drop>span,.privacy,.mini,#estimate,details,footer{color:var(--muted);font-size:13px}
+button,input,select,.row a{font:inherit;color:inherit;border-radius:10px;padding:9px 13px;min-height:42px;font-size:14px;border:1px solid var(--line);background:#fff}
+button,.row a,summary,select{cursor:pointer}button,.row a{font-weight:630;line-height:1.3;text-align:center}button:not(:disabled):hover,.row a:hover,select:hover{border-color:var(--blue);background:#f1f4ff;color:#283dc0}
+button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,select:focus-visible,label:has(:focus-visible),a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #667afa;outline-offset:3px}
+.main,#save{background:var(--blue);color:white;border-color:var(--blue);box-shadow:0 4px 10px #354edc17;font-size:16px;min-height:49px}
+.main:not(:disabled):hover,#save:hover{background:#293dc0;color:#fff}
+#add{display:flex;align-items:center;justify-content:center;margin:24px auto 3px;gap:9px;min-width:min(195px,100%)}#add span{font-size:21px}.flat{background:transparent;color:#344ac7;border:none;padding:6px 9px}#sample:hover{text-decoration:underline}.privacy{justify-content:center;padding:14px 3px 0;text-align:center;gap:7px;color:#46625f}.privacy svg{flex:none}
+#settings h2{margin-bottom:19px}fieldset{margin:0;border:none;padding:0;min-width:0}legend,#settings label:not(.tabs label){font-size:14px;font-weight:580;padding:0;display:block}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:6px}.tabs label{position:relative;min-width:0;border-radius:11px}.tabs input,.vh{position:absolute;clip-path:inset(100%);width:1px;height:1px;min-height:0;padding:0;margin:0;overflow:hidden}
+.tabs span{display:grid;gap:2px;cursor:pointer;padding:10px 12px;border-radius:11px;border:1px solid var(--line);font-size:17px;font-weight:720;height:100%;line-height:1.4}.tabs small{font-size:12px;font-weight:450}.tabs input:checked+span{border-color:#4453db;box-shadow:inset 0 0 0 1px #4453db;background:#eef1ff;color:#293dc0}
+#settings>label{margin-top:16px}#settings select,#custom{display:block;width:100%;margin-top:6px;font-weight:500}#lang{min-height:36px;padding:6px 10px}#settings #customRow{display:flex;align-items:baseline;gap:10px;margin-top:4px}#make{width:100%;margin:19px auto 0}#estimate{margin-top:14px;font-variant-numeric:tabular-nums}
+details{margin-top:19px;border-top:1px solid #e3e6ef;padding-top:14px}details p{margin:9px 0}#pages{padding:5px}.bar{flex-wrap:wrap}.bar h2{margin-right:auto}.bar output{font-weight:500;color:var(--blue)}.row{flex-wrap:wrap;gap:7px;margin-top:10px}.row>*{flex:auto;min-width:0}.row select{width:100%}
+#thumbs{display:flex;gap:9px;padding:8px 4px;margin:8px -4px 6px;overflow:auto}
+#thumbs button{flex:none;position:relative;padding:3px;background:#eff1f7;min-height:0}
+#thumbs button[aria-pressed=true]{box-shadow:0 0 0 2px #4854ee;border-color:white}#thumbs img{width:54px;height:62px;object-fit:contain;display:block}#thumbs span{position:absolute;bottom:2px;right:2px;background:#12205cda;color:#fff;padding:2px 5px;border-radius:6px;font-size:11px}
+.screen{display:grid;align-items:center;justify-items:center;background:#edf0f7;border-radius:10px;padding:14px;min-height:176px}
+.screen canvas{max-width:100%;max-height:324px;background:white;box-shadow:0 4px 10px #0002;object-fit:contain}
+.mini{margin-top:6px;flex-wrap:wrap}#delete{color:#a01e33}#busy{display:flex;align-items:center;gap:8px;margin-top:10px}progress{flex:1;min-width:0;accent-color:var(--blue)}
+#problem,#importError{color:#952614;margin-top:12px;font-size:14px}#result{margin-top:14px;background:#ebf8f3;border-radius:12px;padding:14px;color:#134e44}#finalSize{display:block;margin:4px 0;font-variant-numeric:tabular-nums}#advice{font-size:13px;color:#37544f}#result a{display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:14px;min-height:41px}
+#outsideUndo{text-align:center;margin-top:8px}#workspace.over{outline:3px solid var(--blue)}footer{margin:25px auto;flex-wrap:wrap;font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:820px){.work{grid-template-columns:minmax(0,1fr);gap:14px}nav,main,footer{width:min(610px,calc(100% - 30px))}section{padding:18px}.brand{margin:20px 0 12px;font-size:16px}.brand small{font-size:11px}.left{padding:12px}.papers{width:175px;margin-bottom:8px}#drop{padding:19px 10px 10px}#drop h2{font-size:18px}#add{margin-top:16px}main>p{font-size:14px;margin-bottom:16px}.screen canvas{max-height:226px}.row button,.bar button{font-size:13px;padding:7px 10px}button,select,#custom{font-size:16px}#lang{font-size:13px;max-width:102px}.privacy{padding-top:9px;font-size:12px}nav{padding:10px 0}nav a span{font-size:12px}#settings h2{margin-bottom:14px}}
+@media(max-width:420px){nav a span{display:none}.row select{font-size:14px;padding-inline:5px}.row button{padding-inline:7px}#pages{padding:2px}.row{gap:5px}.mini{font-size:12px}#thumbs img{width:44px;height:49px}.bar{gap:5px}.tabs span{padding:8px}}
+</style>
+</head>
+<body>
+<header><nav><a id="back" href="https://www.astrochannel.one/apps.html">← <b>AstroBridge</b> <span data-i="apps"></span></a>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="zh">中文</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ja">日本語</option><option value="ko">한국어</option></select></nav></header>
+<main>
+<div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#506bfc"/><stop offset="1" stop-color="#2633ae"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#dip)"/><rect x="15" y="13" width="27" height="34" rx="4" fill="#84e2fc" transform="rotate(-17 29 30)"/><path d="M24 17h15l10 10v21q0 4-4 4H24q-4 0-4-4V21q0-4 4-4Z" fill="white"/><path d="M39 17v7q0 3 3 3h7" fill="#b8caff"/><path d="M27 33h15m-15 7h10" stroke="#3855de" stroke-width="3.5" stroke-linecap="round"/></svg>
+ AstroPocket PDF <small data-i="badge"></small></div>
+<h1 data-i="title">Photos ready to upload</h1><p data-i="intro"></p>
+<noscript>JavaScript is required. 请开启 JavaScript 进行本机处理。</noscript>
+<div class="work">
+<section class="left" id="workspace">
+<input hidden id="photos" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,.heic,.heif" multiple>
+<div id="drop">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 320 173" class="papers">
+<defs>
+<filter id="soft" x="-50%" width="200%" y="-40%" height="210%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#182f85" flood-opacity=".19"/></filter>
+<linearGradient id="sky" x1=".3" y1="0" x2="1" y2="1"><stop stop-color="#7586ff"/><stop offset="1" stop-color="#b7f3ff"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#67e1df"/><stop offset="1" stop-color="#5d8de7"/></linearGradient>
+</defs>
+<path d="M19 113C-8 51 293 8 302 72Q308 107 191 127" fill="none" stroke="#99aaff" stroke-width="1.4" stroke-dasharray="4 5"/>
+<g transform="rotate(13 210 89)" filter="url(#soft)"><rect x="159" y="22" width="99" height="119" rx="9" fill="#a0aefb"/><rect x="169" y="34" width="80" height="74" rx="4" fill="#e0eaff"/><path d="m177 79 29-11 12 9 21-25" fill="none" stroke="#62aad7" stroke-width="5"/></g>
+<g transform="rotate(-14 108 91)" filter="url(#soft)"><rect x="54" y="31" width="109" height="113" rx="8" fill="white"/><rect x="61" y="38" width="95" height="89" rx="4" fill="url(#sky)"/>
+<circle cx="88" cy="60" r="11" fill="#fff3a7"/><path d="M61 99 115 61 156 86V114H61" fill="#5362d1"/><path d="m61 79 23-12 56 44H61" fill="#3344aa"/><path d="M61 92Q92 88 109 95T156 93v30q0 4-4 4H65q-4 0-4-4z" fill="url(#sea)"/></g>
+<g filter="url(#soft)" transform="rotate(3 174 82)"><path d="M132 13h61l32 32v89q0 10-10 10h-83q-10 0-10-10V23q0-10 10-10" fill="#fff"/><path d="M193 13v23q0 9 9 9h23" fill="#ced9ff"/><path stroke="#4055dc" stroke-width="7" stroke-linecap="round" d="M140 37h31"/><path stroke="#d9e2fc" stroke-width="6" stroke-linecap="round" d="M140 57h65m-65 15h65m-65 15h40m-40 24h24"/>
+<rect x="169" y="97" rx="9" width="77" height="38" fill="#324bd6"/><text x="207" y="123" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="22" fill="white">PDF</text></g>
+<path d="M271 12q0 16 16 16-16 0-16 16 0-16-16-16 16 0 16-16M35 112q0 10 10 10-10 0-10 10 0-10-10-10 10 0 10-10" fill="#536af1"/>
+</svg>
+
+<h2 data-i="drop"></h2>
+<span data-i="accept"></span>
+<button class="main" id="add"><span aria-hidden="true">＋</span><b data-i="add"></b></button>
+<button id="sample" class="flat" data-i="sample"></button>
+</div>
+<div id="pages" hidden>
+<div class="bar"><h2><span data-i="list"></span> <output id="count"></output></h2>
+<button id="undo" class="flat" hidden data-i="undo"></button><button id="append">＋ <b data-i="add"></b></button></div>
+<div id="thumbs" dir="ltr"></div>
+<div class="screen" id="view"></div>
+<div class="mini"><span id="position"></span><span id="dim"></span></div>
+<div class="row"><button id="left">← <span data-i="earlier"></span></button><button id="right"><span data-i="later"></span> →</button><button id="spin">↻ <span data-i="rotate"></span></button><button id="delete" data-i="remove"></button></div>
+<div class="row"><label><select id="tone" aria-label="Color"><option value="color" data-i="color"></option><option value="gray" data-i="gray"></option></select></label>
+<label><span class="vh" data-i="crop"></span><select id="crop"><option value="original" data-i="original"></option><option value="portrait" data-i="portrait"></option></select></label></div>
+</div>
+<div id="outsideUndo" hidden><button id="undo2" data-i="undo"></button></div>
+<p id="importError" role="alert" hidden></p>
+<p class="privacy"><svg width="16" height="18" viewBox="0 0 18 20" aria-hidden="true"><path d="M9 1 2 4v6q0 5 7 9 7-4 7-9V4Z" stroke="currentColor" stroke-width="1.7" fill="none"/><path d="m5.7 9.5 2.4 2.4 4.6-5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span data-i="privacy"></span></p>
+</section>
+<section id="settings">
+<h2 data-i="output"></h2>
+<fieldset><legend data-i="type"></legend><div class="tabs">
+<label><input type="radio" name="format" value="pdf" checked><span>PDF<small data-i="all"></small></span></label>
+<label><input type="radio" name="format" value="jpg"><span>JPG<small data-i="one"></small></span></label></div></fieldset>
+<label id="paperRow"><span data-i="paper"></span><select id="paper"><option>A4</option><option value="Letter">US Letter</option><option value="fit" data-i="fit"></option></select></label>
+<label for="limit" data-i="limit"></label>
+<select id="limit">
+<option value="200">200 KB</option><option value="500">500 KB</option><option value="1000">1 MB</option><option value="2000" selected>2 MB</option><option value="3000">3 MB</option><option value="5000">5 MB</option><option value="custom" data-i="custom"></option><option value="0" data-i="none"></option>
+</select>
+<label id="customRow" hidden><input id="custom" type="number" min="20" max="50000" step="1" value="2000" inputmode="numeric" aria-label="KB"> KB</label>
+<div id="estimate" hidden></div>
+<button id="make" class="main" data-i="pdf" disabled></button>
+<div id="busy" hidden><progress id="progress" value="0" max="1"></progress><button id="cancel" data-i="cancel"></button></div>
+<p role="alert" id="problem" hidden></p>
+<div id="result" hidden aria-live="polite">
+<h3 data-i="success"></h3><strong id="finalSize"></strong><p id="advice"></p>
+<div class="row"><a id="preview" target="_blank" rel="noopener noreferrer" data-i="preview"></a><a id="save" data-i="save"></a></div>
+</div>
+<details><summary data-i="more"></summary><p data-i="note"></p><a id="offline" href="index.html" download="AstroPocket-PDF.html" data-i="offline"></a></details>
+</section></div></main>
+<footer>AstroBridge Technology Limited <span>AstroPocket PDF · 1.0</span></footer>
+<script>/* Photo pages to a self-contained JPEG PDF. No source files enter the PDF. */
+(function () {
+  'use strict';
+  const MAX_EDGE = 2800, MIN_EDGE = 320, MAX_PAGES = 20;
+  const sizes = { A4: [210 * 72 / 25.4, 297 * 72 / 25.4], Letter: [612, 792] };
+
+  function check(signal) {
+    if (signal && signal.aborted) {
+      const error = new Error('cancelled');
+      error.name = 'AbortError';
+      throw error;
+    }
+  }
+  function release(canvas) {
+    if (canvas) { canvas.width = 0; canvas.height = 0; }
+  }
+  // Native decoders and canvas encoders may finish after cancellation.
+  function pending(work, signal, dispose) {
+    if (!signal) return work;
+    return new Promise((resolve, reject) => {
+      const abort = () => {
+        try { check(signal); } catch (error) { reject(error); }
+      };
+      signal.addEventListener('abort', abort, { once: true });
+      if (signal.aborted) abort();
+      Promise.resolve(work).then(value => {
+        signal.removeEventListener('abort', abort);
+        if (signal.aborted && dispose) dispose(value);
+        else resolve(value);
+      }, error => {
+        signal.removeEventListener('abort', abort);
+        reject(error);
+      });
+    });
+  }
+  function smaller(source, edge) {
+    const ratio = edge / Math.max(source.width, source.height);
+    if (ratio >= 1) return source;
+    const w = Math.max(1, Math.round(source.width * ratio));
+    const h = Math.max(1, Math.round(source.height * ratio));
+    const out = source.ownerDocument ? source.ownerDocument.createElement('canvas')
+      : new source.constructor(w, h);
+    try {
+      out.width = w; out.height = h;
+      const ctx = out.getContext('2d', { alpha: false });
+      if (!ctx) throw new Error('canvas');
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(source, 0, 0, w, h);
+      return out;
+    } catch (error) { release(out); throw error; }
+  }
+
+  // Canvas has already flattened the source into pixels. Drop JPEG APPn
+  // (EXIF, ICC, XMP, thumbnails, etc.) and COM blocks added by the encoder.
+  async function jpeg(canvas, quality, signal) {
+    const task = typeof canvas.toBlob === 'function'
+      ? new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', quality))
+      : canvas.convertToBlob({ type: 'image/jpeg', quality });
+    const blob = await pending(task, signal);
+    if (!blob || blob.type !== 'image/jpeg') throw new Error('jpeg');
+    const data = new Uint8Array(await pending(blob.arrayBuffer(), signal));
+    const parts = [];
+    let keep = 0, p = 2, color = false;
+    if (data[0] !== 255 || data[1] !== 216 ||
+        data[data.length - 2] !== 255 || data[data.length - 1] !== 217) throw new Error('jpeg');
+    while (p + 3 < data.length) {
+      const start = p;
+      if (data[p] !== 255) break;
+      while (data[p] === 255) p++;
+      const marker = data[p++], length = data[p] * 256 + data[p + 1];
+      if (length < 2 || p + length > data.length - 2) break;
+      if (marker === 0xda && color) {
+        if (keep === 0) return blob;
+        parts.push(blob.slice(keep));
+        return new Blob(parts, { type: 'image/jpeg' });
+      }
+      if ([0xc0, 0xc1, 0xc2].includes(marker)) {
+        color = data[p + 2] === 8 && data[p + 7] === 3 &&
+          data[p + 3] * 256 + data[p + 4] === canvas.height &&
+          data[p + 5] * 256 + data[p + 6] === canvas.width;
+      }
+      p += length;
+      if ((marker >= 0xe0 && marker <= 0xef) || marker === 0xfe) {
+        if (start > keep) parts.push(blob.slice(keep, start));
+        keep = p;
+      }
+    }
+    throw new Error('jpeg');
+  }
+
+  async function compress(page, target, signal, report) {
+    check(signal);
+    const maxEdge = target >= 145000 ? MAX_EDGE : target >= 55000 ? 2200 : 1600;
+    const source = await pending(page.render(maxEdge), signal, release);
+    let image = source;
+    try {
+      check(signal);
+      if (!source || !Number.isInteger(source.width) || !Number.isInteger(source.height)
+          || source.width < 1 || source.height < 1) throw new Error('canvas');
+      const ctx = source.getContext('2d');
+      if (!ctx) throw new Error('canvas');
+      // Give transparent pixels a paper-white background before JPEG encoding.
+      ctx.save();
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'destination-over';
+      ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, source.width, source.height);
+      ctx.restore();
+      report(.16);
+      let edge = Math.min(maxEdge, Math.max(source.width, source.height)), quality = .92;
+      const floor = Math.min(MIN_EDGE, edge);
+      const fourThree = source.width * 4 === source.height * 3 || source.width * 3 === source.height * 4;
+      for (let k = 0; ; k++) {
+        check(signal);
+        if (fourThree) edge -= edge % 4;
+        if (Math.max(image.width, image.height) !== edge) {
+          if (image !== source) release(image);
+          image = smaller(source, edge);
+        }
+        const blob = await jpeg(image, quality, signal);
+        report(.32 + Math.min(k, 7) * .08);
+        const minimum = edge <= floor && quality <= .42;
+        if (blob.size <= target || minimum)
+          return { blob, width: image.width, height: image.height, quality, edge, minimum };
+        // Reuse this decoded original. A slight excess often needs only
+        // one quality change, bigger excesses benefit from fewer pixels.
+        const ratio = Math.max(0, target / blob.size);
+        if (k >= 7 || target <= 0) { edge = floor; quality = .42; }
+        else if (quality === .92 && ratio > .85) quality = ratio > .97 ? .91 : .86;
+        else if (ratio > (quality > .85 ? .64 : .72) && quality > .64) {
+          quality = quality > .8 ? .78 : .63;
+        } else if (edge > floor) {
+          const scale = Math.sqrt(ratio * (quality > .85 ? 1.55 : .96));
+          edge = Math.max(floor, Math.floor(edge * Math.min(.94, scale)));
+          quality = Math.min(quality, .78);
+        } else quality = quality > .65 && ratio > .55 ? .6 : .42;
+      }
+    } finally {
+      if (image !== source) release(image);
+      release(source);
+    }
+  }
+
+  // ASCII and fixed-width numerical fields give an exact overhead for N
+  // pages, independent of orientation, JPEG lengths and image dimensions.
+  function pdf(pages, paper) {
+    const parts = [], refs = [0];
+    let offset = 0;
+    const put = data => { parts.push(data); offset += typeof data === 'string' ? data.length : data.size; };
+    const num = n => n.toFixed(5).padStart(11, ' ');
+    const obj = (...data) => {
+      const index = refs.length;
+      refs.push(offset);
+      put(index + ' 0 obj\n'); data.forEach(put); put('\nendobj\n');
+    };
+    put('%PDF-1.4\n');
+    put(new Blob([new Uint8Array([37, 226, 227, 207, 211, 10])]));
+    obj('<< /Type /Catalog /Pages 2 0 R >>');
+    const kids = pages.map((_, i) => (3 * i + 3) + ' 0 R').join(' ');
+    obj('<< /Type /Pages /Count ' + pages.length + ' /Kids [' + kids + '] >>');
+    pages.forEach(({ width, height, blob }, i) => {
+      let [w, h] = paper === 'fit' ? [width * .75, height * .75] : sizes[paper];
+      if (paper !== 'fit' && width > height) [w, h] = [h, w];
+      const scale = Math.min(w / width, h / height);
+      const iw = width * scale, ih = height * scale;
+      const matrix = [num(iw), '0', '0', num(ih), num((w - iw) / 2), num((h - ih) / 2)].join(' ');
+      const draw = 'q\n' + matrix + ' cm\n/Photo Do\nQ\n';
+      const id = 3 * i + 3;
+      obj('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + num(w) + ' ' + num(h) + '] ' +
+          '/Resources << /XObject << /Photo ' + (id + 2) + ' 0 R >> >> /Contents ' + (id + 1) + ' 0 R >>');
+      obj('<< /Length ' + draw.length + ' >>\nstream\n' + draw + 'endstream');
+      obj('<< /Type /XObject /Subtype /Image /Width ' + String(width).padStart(4, ' ') +
+          ' /Height ' + String(height).padStart(4, ' ') + ' /ColorSpace /DeviceRGB ' +
+          '/BitsPerComponent 8 /Filter /DCTDecode /Length ' + String(blob.size).padStart(10, ' ') +
+          ' >>\nstream\n', blob, '\nendstream');
+    });
+    const start = String(offset);
+    put('xref\n0 ' + refs.length + '\n0000000000 65535 f \n');
+    for (const ref of refs.slice(1)) put(String(ref).padStart(10, '0') + ' 00000 n \n');
+    put('trailer\n<< /Size ' + refs.length + ' /Root 1 0 R >>' +
+        ' '.repeat(10 - start.length) + '\nstartxref\n' + start + '\n%%EOF\n');
+    return new Blob(parts, { type: 'application/pdf' });
+  }
+
+  async function generate(pages, { paper = 'A4', limit = 0, signal, progress } = {}, raw = false) {
+    check(signal);
+    if (!Array.isArray(pages) || !pages.length || pages.length > MAX_PAGES ||
+        Array.from(pages).some(page => !page || typeof page.render !== 'function')) throw new Error('pages');
+    if (!['A4', 'Letter', 'fit'].includes(paper)) throw new Error('paper');
+    if (!Number.isSafeInteger(limit) || limit < 0) throw new Error('limit');
+    const input = pages.slice(), n = input.length, images = [];
+    let previous = -1;
+    function emit(value) {
+      check(signal);
+      if (value > previous && progress) progress(value);
+      previous = value; check(signal);
+    }
+    emit(0);
+    const empty = { width: 1, height: 1, blob: new Blob() };
+    const capacity = limit ? limit - (raw ? 0 : pdf(Array(n).fill(empty), paper).size) : Infinity;
+    if (capacity <= 0) throw new Error('limit');
+    let used = 0, minimumBytes = 0;
+    for (let i = 0; i < n; i++) {
+      const target = Math.floor((capacity - used) / (n - i));
+      const image = await compress(input[i], target, signal, f => emit(.96 * (i + f) / n));
+      images.push(image);
+      used += image.blob.size;
+      if (image.minimum) minimumBytes += image.blob.size;
+      if (minimumBytes > capacity) throw new Error('limit');
+      emit(.96 * (i + 1) / n);
+    }
+    // A late high-detail photo may need more than its share even at the
+    // floor. Only then revisit earlier large pages, in original order in PDF.
+    if (used > capacity) {
+      const indices = images.map((_, i) => i).filter(i => !images[i].minimum)
+        .sort((a, b) => images[b].blob.size - images[a].blob.size);
+      for (const [step, i] of indices.entries()) {
+        const target = images[i].blob.size - (used - capacity);
+        const retry = await compress(input[i], target, signal, f => emit(.96 + .03 * (step + f) / indices.length));
+        if (retry.blob.size < images[i].blob.size) {
+          used += retry.blob.size - images[i].blob.size;
+          images[i] = retry;
+        }
+        if (used <= capacity) break;
+      }
+      if (used > capacity) throw new Error('limit');
+    }
+    emit(.995);
+    const blob = raw ? images[0].blob : pdf(images, paper);
+    if (limit && blob.size > limit) throw new Error('limit');
+    emit(1);
+    if (raw) {
+      const { width, height, quality, edge } = images[0];
+      return { blob, width, height, quality, edge, pages: 1 };
+    }
+    return { blob, quality: Math.min(...images.map(x => x.quality)),
+      edge: Math.min(...images.map(x => x.edge)), pages: n };
+  }
+  const api = Object.freeze({
+    make: (pages, opts) => generate(pages, opts),
+    jpg: (page, opts) => generate([page], opts, true)
+  });
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  if (typeof window !== 'undefined') window.PocketCore = api;
+})();
+</script><script>const copy={"en": {"apps": "All apps", "badge": "Free · On your device", "title": "Fit your photos to a file size limit", "intro": "Combine photos into a single PDF or compress the selected photo as a JPG.", "add": "Choose photos", "drop": "Drop photos here or choose files", "accept": "JPG, PNG, WebP and HEIC if supported · Up to 20 photos, 20 MB each", "sample": "Try a two-page example", "privacy": "Photos stay on your device. Nothing is uploaded. Save your file before closing.", "list": "Pages", "selected": "Page {n} selected", "earlier": "Move earlier", "later": "Move later", "rotate": "Rotate", "remove": "Remove", "undo": "Undo", "color": "Original colors", "gray": "Grayscale", "paper": "Paper size", "fit": "Match photo ratio", "output": "Export settings", "type": "Format", "all": "All pages", "one": "Selected photo only", "limit": "File size limit", "custom": "Custom", "none": "No limit", "crop": "Crop", "original": "Full photo", "portrait": "Centered 3:4", "pdf": "Create PDF", "jpg": "Create JPG", "save": "Save file", "preview": "Open preview", "cancel": "Stop", "working": "Processing…", "success": "File ready", "quality": "Zoom in to check clarity. Confirm the required format and dimensions with the recipient.", "small": "Heavy compression. Zoom in to check the text or raise the size limit.", "sizeError": "This limit is too low. Increase it or use fewer pages.", "bad": "Some photos could not be read, were unsupported or exceeded 20 MB. Other valid photos were kept. Try saving the affected photos as JPGs.", "tooMany": "Up to 20 photos at a time. Split them into smaller batches.", "range": "Enter a whole number from 20 to 50,000 KB.", "failed": "Processing failed. Try smaller photos or fewer pages.", "offline": "Download offline version", "more": "How local processing works", "note": "Each page is an image with no searchable text. Export re-encodes the photos. Check the crop and clarity. 1 KB = 1,000 bytes. No cloud storage, sign-in or watermark.", "source": "Original"}, "zh": {"apps": "应用专区", "badge": "免费 · 本机处理", "title": "把照片做成符合大小限制的文件", "intro": "把多张照片合并为一份 PDF，或将选中的照片压缩成 JPG。", "add": "选择照片", "drop": "拖放到这里或选择照片", "accept": "JPG、PNG、WebP 和浏览器支持的 HEIC · 最多 20 张，每张不超过 20 MB", "sample": "体验两页示例", "privacy": "照片只在本机处理，不上传。关闭页面前请保存文件。", "list": "页面", "selected": "已选第 {n} 页", "earlier": "前移", "later": "后移", "rotate": "旋转", "remove": "移除", "undo": "撤销", "color": "原色", "gray": "灰度", "paper": "纸张大小", "fit": "依图片比例", "output": "导出设置", "type": "格式", "all": "全部页面", "one": "仅选中照片", "limit": "文件大小上限", "custom": "自定义", "none": "不限", "crop": "裁剪", "original": "完整照片", "portrait": "3:4 居中", "pdf": "生成 PDF", "jpg": "生成 JPG", "save": "保存文件", "preview": "打开预览", "cancel": "停止", "working": "正在处理…", "success": "已生成", "quality": "请放大检查清晰度，并核对接收方的格式和尺寸要求。", "small": "压缩幅度较大，请放大检查文字或提高文件大小上限。", "sizeError": "无法满足这个上限，请提高限制或减少页数。", "bad": "部分照片无法读取、格式不支持或超过 20 MB。已保留其余有效照片，可尝试将出错的照片另存为 JPG。", "tooMany": "每次最多 20 张，请分批添加。", "range": "请填写 20 至 50000 之间的整数，单位为 KB。", "failed": "处理失败，请缩小照片或减少页数。", "offline": "下载离线版", "more": "本机处理说明", "note": "每页是一张图片，不含可搜索的文字。导出时会重新编码，请仔细检查裁剪和清晰度。1 KB = 1,000 字节。无需登录，不使用云端存储，不加水印。", "source": "原图"}, "es": {"apps": "Aplicaciones", "badge": "Gratis · Procesamiento local", "title": "Ajusta tus fotos al límite de tamaño", "intro": "Combina varias fotos en un PDF o comprime la foto seleccionada en formato JPG.", "add": "Elegir fotos", "drop": "Arrastra las fotos aquí o elige archivos", "accept": "JPG, PNG, WebP y HEIC si es compatible · Hasta 20 fotos de 20 MB cada una", "sample": "Probar un ejemplo de dos páginas", "privacy": "Las fotos se procesan en tu dispositivo y no se suben. Guarda el archivo antes de cerrar.", "list": "Páginas", "selected": "Página {n} seleccionada", "earlier": "Adelantar", "later": "Atrasar", "rotate": "Girar", "remove": "Quitar", "undo": "Deshacer", "color": "Color original", "gray": "Escala de grises", "paper": "Tamaño de papel", "fit": "Proporción de la foto", "output": "Ajustes de exportación", "type": "Formato", "all": "Todas las páginas", "one": "Solo la foto elegida", "limit": "Tamaño máximo", "custom": "Personalizado", "none": "Sin límite", "crop": "Recorte", "original": "Foto completa", "portrait": "Centrado 3:4", "pdf": "Crear PDF", "jpg": "Crear JPG", "save": "Guardar archivo", "preview": "Vista previa", "cancel": "Detener", "working": "Procesando…", "success": "Archivo listo", "quality": "Amplía la vista para comprobar la nitidez. Revisa el formato y las dimensiones que exige el destinatario.", "small": "Compresión alta. Amplía la vista para comprobar el texto o aumenta el límite.", "sizeError": "No se puede alcanzar ese tamaño. Aumenta el límite o usa menos páginas.", "bad": "Algunas fotos no se pudieron leer, tienen un formato incompatible o superan los 20 MB. Se conservaron las demás. Prueba a guardar las afectadas como JPG.", "tooMany": "Hasta 20 fotos por vez. Añádelas en grupos más pequeños.", "range": "Introduce un número entero de 20 a 50 000 KB.", "failed": "Error al procesar. Prueba con fotos más pequeñas o menos páginas.", "offline": "Descargar versión sin conexión", "more": "Cómo funciona el procesamiento local", "note": "Cada página es una imagen sin texto que se pueda buscar. La exportación vuelve a codificar las fotos. Comprueba el recorte y la nitidez. 1 KB = 1 000 bytes. Sin almacenamiento en la nube, registro ni marcas de agua.", "source": "Original"}, "fr": {"apps": "Applications", "badge": "Gratuit · Traitement local", "title": "Adaptez vos photos à la taille maximale", "intro": "Réunissez plusieurs photos dans un PDF ou compressez la photo sélectionnée au format JPG.", "add": "Choisir des photos", "drop": "Déposez vos photos ici ou choisissez des fichiers", "accept": "JPG, PNG, WebP et HEIC si compatible · 20 photos maximum, 20 Mo par photo", "sample": "Essayer avec deux pages", "privacy": "Les photos restent sur votre appareil. Aucun envoi en ligne. Enregistrez le fichier avant de fermer la page.", "list": "Pages", "selected": "Page {n} sélectionnée", "earlier": "Avancer", "later": "Reculer", "rotate": "Pivoter", "remove": "Retirer", "undo": "Annuler", "color": "Couleurs d’origine", "gray": "Niveaux de gris", "paper": "Format du papier", "fit": "Proportions de la photo", "output": "Réglages d’export", "type": "Format", "all": "Toutes les pages", "one": "Photo sélectionnée", "limit": "Taille maximale", "custom": "Sur mesure", "none": "Sans limite", "crop": "Recadrage", "original": "Photo entière", "portrait": "Centré 3:4", "pdf": "Créer le PDF", "jpg": "Créer le JPG", "save": "Enregistrer", "preview": "Ouvrir l’aperçu", "cancel": "Arrêter", "working": "Traitement…", "success": "Fichier prêt", "quality": "Zoomez pour vérifier la netteté. Vérifiez le format et les dimensions demandés par le destinataire.", "small": "Forte compression. Zoomez pour vérifier la lisibilité ou augmentez la taille maximale.", "sizeError": "Cette limite est trop basse. Augmentez-la ou réduisez le nombre de pages.", "bad": "Certaines photos sont illisibles, incompatibles ou dépassent 20 Mo. Les autres ont été conservées. Essayez d’enregistrer les photos concernées en JPG.", "tooMany": "20 photos maximum à la fois. Ajoutez-les en plusieurs lots.", "range": "Saisissez un nombre entier de 20 à 50 000 KB.", "failed": "Échec du traitement. Réduisez la taille des photos ou le nombre de pages.", "offline": "Télécharger la version hors ligne", "more": "À propos du traitement local", "note": "Chaque page est une image sans texte consultable par recherche. Les photos sont réencodées à l’export. Vérifiez le cadrage et la netteté. 1 KB = 1 000 octets. Aucun stockage en ligne, compte ou filigrane.", "source": "Original"}, "de": {"apps": "Alle Apps", "badge": "Kostenlos · Lokal auf deinem Gerät", "title": "Passe deine Fotos an die Dateigröße an", "intro": "Fasse Fotos in einer PDF zusammen oder komprimiere das gewählte Foto als JPG.", "add": "Fotos wählen", "drop": "Fotos hier ablegen oder auswählen", "accept": "JPG, PNG, WebP und HEIC bei Unterstützung · Bis zu 20 Fotos mit je max. 20 MB", "sample": "Zwei Beispielseiten testen", "privacy": "Die Fotos bleiben auf deinem Gerät. Es wird nichts hochgeladen. Speichere die Datei vor dem Schließen.", "list": "Seiten", "selected": "Seite {n} ausgewählt", "earlier": "Nach vorn", "later": "Nach hinten", "rotate": "Drehen", "remove": "Entfernen", "undo": "Rückgängig", "color": "Originalfarben", "gray": "Graustufen", "paper": "Papierformat", "fit": "Fotoformat", "output": "Exporteinstellungen", "type": "Format", "all": "Alle Seiten", "one": "Nur gewähltes Foto", "limit": "Maximale Dateigröße", "custom": "Eigener Wert", "none": "Kein Limit", "crop": "Zuschnitt", "original": "Ganzes Foto", "portrait": "Mittig 3:4", "pdf": "PDF erstellen", "jpg": "JPG erstellen", "save": "Datei speichern", "preview": "Vorschau öffnen", "cancel": "Stoppen", "working": "In Arbeit…", "success": "Datei bereit", "quality": "Zoome hinein und prüfe die Schärfe. Vergleiche Format und Abmessungen mit den Vorgaben des Empfängers.", "small": "Starke Komprimierung. Prüfe die Lesbarkeit beim Vergrößern oder erhöhe das Limit.", "sizeError": "Das Limit ist zu niedrig. Erhöhe es oder verwende weniger Seiten.", "bad": "Einige Fotos sind unlesbar, nicht unterstützt oder größer als 20 MB. Die übrigen bleiben erhalten. Speichere die betroffenen Fotos versuchsweise als JPG.", "tooMany": "Bis zu 20 Fotos auf einmal. Füge sie in kleineren Gruppen hinzu.", "range": "Gib eine ganze Zahl zwischen 20 und 50.000 KB ein.", "failed": "Verarbeitung fehlgeschlagen. Versuche es mit kleineren Fotos oder weniger Seiten.", "offline": "Offlineversion laden", "more": "Zur lokalen Verarbeitung", "note": "Jede Seite ist ein Bild ohne durchsuchbaren Text. Beim Export werden die Fotos neu kodiert. Prüfe Zuschnitt und Schärfe. 1 KB = 1.000 Byte. Kein Cloudspeicher, keine Anmeldung, kein Wasserzeichen.", "source": "Original"}, "ja": {"apps": "アプリ一覧", "badge": "無料 · 端末内で処理", "title": "容量の上限に合わせて写真を変換", "intro": "複数の写真を1つのPDFにまとめるか、選択中の写真をJPGに圧縮します。", "add": "写真を選択", "drop": "写真をここにドロップするか、選択してください", "accept": "JPG、PNG、WebP、対応環境ではHEICも可 · 最大20枚、1枚20 MBまで", "sample": "2ページのサンプルを試す", "privacy": "写真は端末内だけで処理し、アップロードしません。閉じる前にファイルを保存してください。", "list": "ページ", "selected": "{n}ページ目を選択中", "earlier": "前へ移動", "later": "後ろへ移動", "rotate": "回転", "remove": "削除", "undo": "元に戻す", "color": "元の色", "gray": "グレースケール", "paper": "用紙サイズ", "fit": "写真の縦横比", "output": "書き出し設定", "type": "形式", "all": "全ページ", "one": "選択中の写真のみ", "limit": "ファイルサイズ上限", "custom": "カスタム", "none": "制限なし", "crop": "切り抜き", "original": "写真全体", "portrait": "中央 3:4", "pdf": "PDFを作成", "jpg": "JPGを作成", "save": "ファイルを保存", "preview": "プレビューを開く", "cancel": "停止", "working": "処理中…", "success": "作成しました", "quality": "拡大して鮮明さを確認し、提出先が指定する形式と寸法に合っているかご確認ください。", "small": "圧縮率が高くなっています。拡大して文字を確認するか、容量の上限を上げてください。", "sizeError": "指定した容量に収まりません。上限を上げるか、ページ数を減らしてください。", "bad": "読み込めない写真、非対応形式の写真、または20 MBを超える写真があります。他の有効な写真は残っています。該当の写真をJPGで保存し直してください。", "tooMany": "一度に追加できるのは20枚までです。分けて追加してください。", "range": "20～50,000 KBの範囲で整数を入力してください。", "failed": "処理できませんでした。写真を小さくするか、ページ数を減らしてください。", "offline": "オフライン版をダウンロード", "more": "端末内の処理について", "note": "各ページは画像のため、文字を検索できません。書き出し時に再エンコードされます。切り抜き範囲と鮮明さを確認してください。1 KB = 1,000バイト。クラウド保存、ログイン、透かしはありません。", "source": "元の写真"}, "ko": {"apps": "앱 목록", "badge": "무료 · 기기에서 처리", "title": "용량 제한에 맞춰 사진 변환하기", "intro": "여러 사진을 하나의 PDF로 합치거나 선택한 사진을 JPG로 압축하세요.", "add": "사진 선택", "drop": "여기에 사진을 놓거나 파일을 선택하세요", "accept": "JPG, PNG, WebP 및 지원되는 경우 HEIC · 최대 20장, 장당 20 MB 이하", "sample": "두 페이지 예시 사용하기", "privacy": "사진은 기기에서만 처리하며 업로드하지 않습니다. 닫기 전에 파일을 저장하세요.", "list": "페이지", "selected": "{n}페이지 선택됨", "earlier": "앞으로 이동", "later": "뒤로 이동", "rotate": "회전", "remove": "제거", "undo": "실행 취소", "color": "원본 색상", "gray": "회색조", "paper": "용지 크기", "fit": "사진 비율 유지", "output": "내보내기 설정", "type": "형식", "all": "모든 페이지", "one": "선택한 사진만", "limit": "최대 파일 크기", "custom": "직접 설정", "none": "제한 없음", "crop": "자르기", "original": "사진 전체", "portrait": "중앙 3:4", "pdf": "PDF 만들기", "jpg": "JPG 만들기", "save": "파일 저장", "preview": "미리보기", "cancel": "중지", "working": "처리 중…", "success": "파일 생성 완료", "quality": "확대해서 선명도를 확인하고 제출처에서 요구하는 형식과 크기에 맞는지 확인하세요.", "small": "압축률이 높습니다. 확대해서 글자가 잘 보이는지 확인하거나 용량 제한을 높이세요.", "sizeError": "지정한 용량에 맞출 수 없습니다. 용량 제한을 높이거나 페이지 수를 줄이세요.", "bad": "일부 사진은 읽을 수 없거나 지원하지 않는 형식이거나 20 MB를 초과합니다. 나머지 사진은 유지됩니다. 해당 사진을 JPG로 다시 저장해 보세요.", "tooMany": "한 번에 최대 20장까지 추가할 수 있습니다. 나눠서 추가하세요.", "range": "20~50,000 KB 범위의 정수를 입력하세요.", "failed": "처리하지 못했습니다. 사진 크기나 페이지 수를 줄여 보세요.", "offline": "오프라인 버전 다운로드", "more": "기기 내 처리 안내", "note": "각 페이지는 이미지로 저장되므로 텍스트를 검색할 수 없습니다. 내보낼 때 사진을 다시 인코딩하므로 잘린 부분과 선명도를 확인하세요. 1 KB = 1,000바이트입니다. 클라우드 저장, 로그인, 워터마크가 없습니다.", "source": "원본"}};</script><script>(() => {
+ 'use strict';
+ const $=s=>document.getElementById(s), all=s=>Array.from(document.querySelectorAll(s));
+ const url=new URL(location.href), mode=()=>document.querySelector('[name="format"]:checked').value;
+ let lang=[url.searchParams.get('lang'),url.hash.slice(1),...(navigator.languages||[navigator.language])].map(x=>String(x).toLowerCase().split(/[-_]/)[0]).find(x=>Object.hasOwn(copy,x))||'en';
+ let t=copy[lang], pages=[],current=0,undo=null,example=false,busy=false,controller=null,lastURL='',previewID=0;
+ const kb=n=>new Intl.NumberFormat(lang,{maximumFractionDigits:2}).format(Math.ceil(n/10)/100)+' KB';
+ const temporary=()=>document.createElement('canvas');
+ const message=(where,k)=>{$(where).hidden=!k;$(where).textContent=t[k]||'';$(where).dataset.msg=k||''};
+ const jpg=(canvas,q)=>new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(Error('jpg')),'image/jpeg',q));
+ async function readImage(file){
+   if(file.size>20000000||!file.size||!/^image\/(jpeg|png|webp|heic|heif)$/i.test(file.type)&&!(file.type===''&&/\.(heic|heif|jpe?g|png|webp)$/i.test(file.name)))throw Error('image');
+   const h=new Uint8Array(await file.slice(0,32).arrayBuffer());
+   const magic=String.fromCharCode(...h);
+   if(!(h[0]===255&&h[1]===216&&h[2]===255||magic.startsWith('\x89PNG\r\n\x1a\n')||magic.startsWith('RIFF')&&magic.slice(8,12)==='WEBP'||magic.slice(4,8)==='ftyp'))throw Error('format');
+   if(typeof createImageBitmap==='function'){
+     try{return await createImageBitmap(file,{imageOrientation:'from-image'})}catch{}
+   }
+   const img=new Image(),src=URL.createObjectURL(file);
+   try {await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=src});return img}
+   finally{URL.revokeObjectURL(src)}
+ }
+ function geom(page){
+   let w=page.rot%2?page.h:page.w,h=page.rot%2?page.w:page.h;
+   if(page.crop){const unit=Math.floor(Math.min(w/3,h/4));w=unit*3;h=unit*4}
+   return [w,h];
+ }
+ async function render(page,maxEdge){
+   const source=await readImage(page.file);
+   try{
+     const w=page.w=source.width,h=page.h=source.height;
+     if(!w||!h||w*h>70000000||Math.max(w,h)>32000)throw Error('image');
+     let [a,b]=geom(page);if(!a||!b)throw Error('size');
+     const s=Math.min(1,maxEdge/Math.max(a,b));
+     const c=temporary();
+     c.width=page.crop?3*Math.max(1,Math.floor(b*s/4)):Math.max(1,Math.round(s*a));
+     c.height=page.crop?4*Math.max(1,Math.floor(b*s/4)):Math.max(1,Math.round(s*b));
+     const ctx=c.getContext('2d',{alpha:false});
+     ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);
+     ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+     ctx.translate(c.width/2,c.height/2);ctx.rotate(page.rot*Math.PI/2);
+     const sx=c.width/a,sy=c.height/b,dx=w*(page.rot%2?sy:sx),dy=h*(page.rot%2?sx:sy);
+     ctx.drawImage(source,-dx/2,-dy/2,dx,dy);
+     if(page.gray){
+       const v=ctx.getImageData(0,0,c.width,c.height),px=v.data;
+       for(let i=0;i<px.length;i+=4){const y=Math.round(px[i]*.299+px[i+1]*.587+px[i+2]*.114);px[i]=px[i+1]=px[i+2]=y}
+       ctx.putImageData(v,0,0);
+     }
+     return c;
+   }finally{source.close?.()}
+ }
+ function clear(){
+   if(lastURL){URL.revokeObjectURL(lastURL);lastURL=''}
+   $('save').removeAttribute('href');$('preview').removeAttribute('href');
+   $('result').hidden=true;message('problem','');
+ }
+ function sync(){
+   document.documentElement.lang=lang;$('lang').value=lang;document.title='AstroPocket PDF · '+t.title;
+   all('[data-i]').forEach(e=>e.textContent=t[e.dataset.i]);
+   $('tone').setAttribute('aria-label',t.color);$('crop').setAttribute('aria-label',t.crop);
+   $('back').href='https://www.astrochannel.one/apps.html?lang='+lang;
+   $('offline').hidden=location.protocol==='file:';
+   message('importError',$('importError').dataset.msg);
+   try{if(location.protocol!=='file:'){url.searchParams.set('lang',lang);history.replaceState(null,'',url)}}catch{}
+ }
+ function settings(){
+   const pdf=mode()==='pdf', p=pages[current];
+   $('paperRow').hidden=!pdf;$('customRow').hidden=$('limit').value!=='custom';
+   $('estimate').hidden=!p;
+   if(p)$('estimate').textContent=t.source+' · '+(pdf?t.list+' '+pages.length:'JPG')+' · '+kb((pdf?pages:[p]).reduce((a,b)=>a+b.file.size,0));
+   $('make').textContent=busy?t.working:t[mode()]; $('crop').disabled=busy||!p||Math.min(p.w,p.h)<4;$('make').disabled=busy||!p;
+   $('sample').disabled=busy;$('left').disabled=busy||!current;$('right').disabled=busy||current>=pages.length-1;
+   $('append').disabled=busy||pages.length===20;
+ }
+ function setBusy(val,cancellable=false){
+   busy=val;
+   all('button,select,input').forEach(x=>x.disabled=val&&x.id!=='cancel');
+   $('busy').hidden=!(val&&cancellable);settings();
+ }
+ function show(reset=true){
+   if(reset)clear();
+   const p=pages[current], token=++previewID, view=$('view');
+   $('pages').hidden=!p;$('drop').hidden=!!p;$('count').textContent=pages.length+' / 20';
+   $('outsideUndo').hidden=!!p||!undo;$('undo').hidden=!undo;settings();
+   const thumbs=$('thumbs');thumbs.replaceChildren();view.replaceChildren();
+   if(!p)return;
+   pages.forEach((item,i)=>{
+     const tile=document.createElement('button'),image=document.createElement('img'),num=document.createElement('span');
+     num.textContent=i+1;image.src=item.thumb;image.alt='';
+     tile.setAttribute('aria-pressed',String(current===i));tile.setAttribute('aria-label',t.list+' '+(i+1));
+     tile.onclick=()=>{if(busy||current===i)return;current=i;show(mode()==='jpg');thumbs.children[i].focus({preventScroll:true})};
+     tile.append(image,num);thumbs.append(tile);
+   });
+   const s=thumbs.children[current];thumbs.scrollLeft=Math.max(0,s.offsetLeft-thumbs.offsetLeft-thumbs.clientWidth/2+s.offsetWidth/2);
+   $('tone').value=p.gray?'gray':'color';$('crop').value=p.crop?'portrait':'original';
+   $('crop').disabled=busy||Math.min(p.w,p.h)<4;
+   $('position').textContent=t.selected.replace('{n}',current+1);
+   $('dim').textContent=geom(p).join(' × ')+' px';
+   render(p,1050).then(canvas=>{
+     if(token!==previewID){canvas.width=1;return}
+     view.replaceChildren(canvas);
+   }).catch(()=>{if(token===previewID)message('importError','bad')});
+ }
+ function saved(){return {list:pages.map(o=>({...o})),current,example}}
+ async function add(files,isDemo=false){
+   if(!files.length||busy)return;
+   const replace=example&&!isDemo;
+   if(files.length+(replace?0:pages.length)>20){message('importError','tooMany');return}
+   const fresh=[];let error=false;
+   setBusy(true);message('importError','');clear();
+   try{
+     for(const file of files){
+       try{
+         const item={file,rot:0,crop:false,gray:false};
+         const icon=await render(item,160);
+         item.thumb=icon.toDataURL('image/jpeg',.86);icon.width=1;fresh.push(item);
+       }catch{error=true}
+     }
+     if(fresh.length){
+       if(replace)pages=[];
+       undo=null;example=isDemo;current=pages.length;pages.push(...fresh);
+     }
+     if(error)message('importError','bad');
+   }finally{setBusy(false);show()}
+ }
+ function edit(fn){
+   if(busy||!pages.length)return;
+   undo=saved();fn(pages[current]);
+   const item=pages[current];
+   if(item){
+     const state=[item.rot,item.gray,item.crop].join();
+     render(item,160).then(canvas=>{
+       if([item.rot,item.gray,item.crop].join()!==state)return;
+       item.thumb=canvas.toDataURL('image/jpeg',.86);canvas.width=1;
+       const pos=pages.indexOf(item);if(pos>=0&&$('thumbs').children[pos])$('thumbs').children[pos].firstChild.src=item.thumb;
+     }).catch(()=>message('importError','bad'));
+   }
+   show();
+ }
+ function swap(n){if(pages[current+n])edit(()=>{const b=current+n;[pages[current],pages[b]]=[pages[b],pages[current]];current=b})}
+ $('append').onclick=$('add').onclick=()=>$('photos').click();
+ $('photos').onchange=e=>{const files=[...e.target.files];e.target.value='';add(files)};
+ const target=$('workspace');
+ ['dragenter','dragover','dragleave','drop'].forEach(key=>document.addEventListener(key,e=>{
+   e.preventDefault();
+   target.classList.toggle('over',key==='dragenter'||key==='dragover');
+   if(key==='drop'&&!busy)add([...e.dataTransfer.files]);
+ }));
+ $('delete').onclick=()=>edit(()=>{pages.splice(current,1);current=Math.max(0,Math.min(pages.length-1,current))});
+ $('spin').onclick=()=>edit(p=>p.rot=(p.rot+1)%4);
+ $('left').onclick=()=>swap(-1);$('right').onclick=()=>swap(1);
+ $('tone').onchange=()=>edit(p=>p.gray=$('tone').value==='gray');
+ $('crop').onchange=()=>edit(p=>p.crop=$('crop').value==='portrait');
+ $('undo').onclick=$('undo2').onclick=()=>{if(!undo||busy)return;pages=undo.list;current=undo.current;example=undo.example;undo=null;show()};
+ let pdfLimit='2000',jpgLimit='200';
+ all('[name=format]').forEach(r=>r.onchange=()=>{if(mode()==='jpg'){pdfLimit=$('limit').value;$('limit').value=jpgLimit}else{jpgLimit=$('limit').value;$('limit').value=pdfLimit}clear();settings()});
+ for(const id of ['limit','paper','custom'])$(id).oninput=()=>{clear();settings()};
+ $('lang').onchange=()=>{lang=$('lang').value;t=copy[lang];sync();show()};
+ function sampleImage(i){
+   const c=temporary();c.width=1224;c.height=1584;
+   const v=c.getContext('2d');
+   v.fillStyle='#fff';v.fillRect(0,0,c.width,c.height);
+   v.fillStyle=i?'#086652':'#384eca';v.fillRect(0,0,1224,40);
+   v.font='600 38px Arial';v.fillText('ASTROBRIDGE    /    SAMPLE    0'+(i+1),94,154);
+   v.font='bold 94px Arial';v.fillStyle='#102449';v.fillText(i?'Packing list':'Field notes',94,320);
+   if(i){
+     ['Notebook','Pencil','Camera','Lens cap','Map','Water','Flashlight'].forEach((s,n)=>{
+        const y=460+n*116;v.fillStyle='#eff7f3';v.fillRect(94,y,1028,94);
+        v.strokeStyle='#168567';v.lineWidth=5;v.strokeRect(129,y+27,40,40);
+        if(n<4){v.beginPath();v.moveTo(131,y+39);v.lineTo(148,y+56);v.lineTo(181,y+21);v.stroke()}
+        v.fillStyle='#132f42';v.font='42px Arial';v.fillText(s,217,y+63);
+     });
+   }else{
+     const grad=v.createLinearGradient(0,406,0,926);grad.addColorStop(0,'#7ba5fa');grad.addColorStop(1,'#d2effb');
+     v.fillStyle=grad;v.fillRect(94,406,1032,520);v.fillStyle='#ffe18a';v.beginPath();v.arc(820,560,90,0,2*Math.PI);v.fill();
+     for(let n=0;n<3;n++){v.fillStyle=['#6171be','#294f97','#0a4564'][n];v.beginPath();v.moveTo(94,926);for(let x=94;x<=1126;x++)v.lineTo(x,672+74*n+90*Math.sin(x/197+2.3*n));v.lineTo(1126,926);v.fill()}
+     v.fillStyle='#112848';v.font='bold 48px Arial';v.fillText('Lake trail',94,1038);
+     v.font='38px Arial';v.fillText('07:30    Start at the north gate',94,1144);v.fillText('09:15    Follow the path along the shore',94,1234);
+   }
+   v.fillStyle='#556785';v.font='38px Arial';v.fillText('AstroPocket PDF',94,1460);v.fillText((i+1)+' / 2',1028,1460);return jpg(c,.9);
+ }
+ $('sample').onclick=async()=>{if(busy)return;setBusy(true);try{const a=await sampleImage(0),b=await sampleImage(1);setBusy(false);await add([a,b],true)}catch{setBusy(false);message('importError','failed')}};
+ $('cancel').onclick=()=>controller?.abort();
+ $('make').onclick=async()=>{
+   if(!pages.length||busy)return;
+   clear();
+   const custom=$('limit').value==='custom', val=custom?Number($('custom').value):+$('limit').value;
+   if(custom&&(!Number.isInteger(val)||val<20||val>50000)){message('problem','range');return}
+   const pdf=mode()==='pdf';
+   controller=new AbortController();$('progress').value=0;setBusy(true,true);
+   try{
+     const opts={limit:val*1000,paper:$('paper').value,signal:controller.signal,progress:r=>{$('progress').value=r}};
+     const makePage=p=>({render:edge=>render(p,edge)});
+     const r=pdf?await PocketCore.make(pages.map(makePage),opts):await PocketCore.jpg(makePage(pages[current]),opts);
+     if(controller.signal.aborted)return;
+     if(val&&r.blob.size>opts.limit)throw Error('limit');
+     lastURL=URL.createObjectURL(r.blob);
+     $('save').href=$('preview').href=lastURL;$('save').download='AstroPocket.'+mode();
+     $('finalSize').textContent=(pdf?'PDF':'JPG')+' · '+kb(r.blob.size)+(pdf?' · '+t.list+' '+r.pages:r.width?' · '+r.width+' × '+r.height+' px':'');
+     $('advice').textContent=r.quality<.62||r.edge<1000?t.small:t.quality;
+     $('result').hidden=false;
+   }catch(e){if(e.name!=='AbortError')message('problem',e.message==='limit'?'sizeError':'failed')}
+   finally{controller=null;setBusy(false);if(!$('result').hidden){$('save').focus({preventScroll:true});$('result').scrollIntoView?.({block:'nearest'})}}
+ };
+ sync();show();
+})();
+</script>
+</body></html>

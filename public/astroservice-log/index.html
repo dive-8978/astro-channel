@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f3f6fa">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>AstroService Log · Offline maintenance log for Android</title>
+<meta name="description" content="Log equipment downtime, find service history and hand over open jobs on Android. Try a sample shift and see what changes when a ticket closes.">
+<link rel="canonical" href="https://www.astrochannel.one/astroservice-log/index.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.astrochannel.one/astroservice-log/index.html">
+<meta property="og:title" content="AstroService Log · What’s left for the next shift?">
+<meta property="og:description" content="Try closing one maintenance ticket and see which jobs stay on the handover.">
+<meta property="og:image" content="https://www.astrochannel.one/astroservice-log/icon.png">
+<meta property="og:image:alt" content="AstroService Log app icon">
+<link rel="icon" href="icon.png">
+<script>
+function language(){return /^(#en|#zh)$/.test(location.hash)?location.hash.slice(1):/^zh/i.test(navigator.language)?'zh':'en'}
+document.documentElement.lang=language()==='zh'?'zh-Hans':'en';
+</script>
+<style>
+:root{--ink:#112444;--blue:#2157d7;--gold:#ffbe49;--paper:#f3f6fa;--slate:#50627e;--line:#d7e1ee;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html[lang=en] [lang=zh-Hans],html[lang=zh-Hans] [lang=en],[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+button{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible,a:focus-visible{outline:3px solid #ed9129;outline-offset:4px}
+h1,h2,h3,p,figure,ul{margin:0}
+h1,h2,h3{line-height:1.12;letter-spacing:-.035em}
+.wrap{width:min(1140px,calc(100% - 72px));margin:auto}
+header{border-bottom:1px solid var(--line)}
+.flex,.brand,nav,.tabs,.action,.key,.stat,.line,.summary,.caption,.control,.badge,.label{display:flex;align-items:center}
+.flex,.line,.summary,.caption,.control{justify-content:space-between;gap:14px}
+header .wrap{min-height:78px}
+.brand{gap:11px;font-size:20px;font-weight:750;letter-spacing:-.035em;white-space:nowrap}
+.brand b{color:var(--blue)}
+.brand img{width:40px;height:40px;border-radius:10px}
+nav{gap:26px;color:var(--slate);font-size:14px;font-weight:600}
+.tabs{padding:4px;gap:3px;background:white;border:1px solid var(--line);border-radius:40px}
+.tabs button{font-weight:650;min-height:33px;min-width:45px;font-size:13px;padding-inline:10px;border-radius:30px}
+.tabs [aria-pressed=true]{color:white;background:var(--ink)}
+.hero,.inside{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(30px,5vw,74px);align-items:center;padding-block:55px}
+.key{color:var(--blue);gap:10px;text-transform:uppercase;font:650 12px/1.4 var(--mono);letter-spacing:.09em}
+.key:before{content:"";display:block;width:25px;height:3px;background:#eea42d;border-radius:3px}
+h1{margin-block:20px;font-size:clamp(50px,5.1vw,72px);line-height:1.03;letter-spacing:-.046em}
+em{color:var(--blue);font-style:normal}
+:lang(zh-Hans) h1{line-height:1.15;font-size:clamp(40px,4.5vw,62px)}
+.intro{font-size:clamp(17px,1.45vw,20px);color:var(--slate);text-wrap:pretty;max-width:470px}
+.cta{margin:21px 0 0}
+.action{justify-content:center;gap:12px;font-size:16px;font-weight:680;background:var(--blue);color:white;border-radius:13px;padding:16px 22px}
+.action:hover{background:#1646b7}
+.action[aria-pressed=true]{background:var(--ink)}
+.action svg,.feature svg,.reset svg{flex:none;width:21px;height:21px;stroke:currentColor;stroke-width:1.85;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.note{font-size:14px;color:var(--slate);margin-top:13px;max-width:450px}
+.offer{border-top:1px solid var(--line);margin-top:22px;padding-top:18px;max-width:477px}
+.stores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.store{display:flex;flex-direction:column;align-items:flex-start;gap:3px;border:1px solid var(--line);border-radius:13px;padding:12px 16px;background:white}
+.store small{display:flex;align-items:center;justify-content:space-between;width:100%;font-weight:600;font-size:13px;line-height:1.4;color:var(--slate)}
+.store svg{width:16px;height:16px;flex:none;color:var(--blue);stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.store b{color:var(--blue);font-size:17px;font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums}
+.store:hover{border-color:var(--blue);background:#fafcff;text-decoration:none}
+.store:hover b{text-decoration:underline;text-underline-offset:3px}
+.offer .note{font-size:13px;margin-top:9px}
+footer nav{flex-wrap:wrap}
+@media(max-width:840px){
+ .stores{gap:8px}
+ .store{padding:11px 10px}
+ .store small{font-size:12px}
+ .store b{font-size:15px}
+}
+@media(max-width:355px){
+ .store small{font-size:11px}
+ .store b{font-size:14px}
+ .store svg{width:13px;height:13px}
+}
+.log{position:relative;background:var(--ink);color:white;border-radius:26px;padding:26px;isolation:isolate;overflow:hidden;box-shadow:0 18px 35px #172e5715}
+.log:before,.show:before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(circle,#c7e0ff35 1px,transparent 1.2px);background-size:16px 16px;mask-image:linear-gradient(150deg,#0002,#000)}
+.badge{color:var(--ink);background:var(--gold);border-radius:6px;padding:5px 9px;font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.055em}
+.log .label{font:600 12px/1.5 var(--mono);letter-spacing:.06em;color:#bccdea}
+.summary{border-bottom:1px solid #405679;padding-block:14px;gap:0}
+.stat{flex:1;display:block;min-width:0}
+.stat+.stat{padding-left:22px;border-left:1px solid #405679}
+.stat h3{font-size:14px;font-weight:550;letter-spacing:0;color:#c3d3ee}
+.stat b{font-size:37px;line-height:1.4;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat small{font-size:14px;font-weight:600;letter-spacing:0}
+.stat:last-child b{color:var(--gold)}
+.caption{font-size:13px;color:#c4d3ed;padding:15px 0 11px}
+.caption b{font-size:15px;color:#fff}
+ul{list-style:none;padding:0}
+.ticket{border-radius:12px;padding:13px 15px;background:white;color:var(--ink)}
+.ticket+.ticket{margin-top:9px}
+.line{gap:9px}
+.line strong{color:var(--blue);font:700 15px/1.45 var(--mono)}
+.line .issue{font-size:15px;font-weight:650;flex:1}
+.line .mins{font-size:14px;font-weight:650;white-space:nowrap}
+.ticket .task{display:flex;align-items:center;gap:9px;font-size:14px;color:var(--slate);margin-top:4px}
+.task i{font-style:normal;background:#e7eeff;color:#2751b2;padding:3px 7px;border-radius:5px;font-size:12px;font-weight:650;flex:none}
+#cv{background:#fff8eb;box-shadow:inset 0 0 0 2px #ffc352}
+#cv i{background:#ffe6b5;color:#80410a}
+.archive{margin-top:12px;font-size:13px;color:#d8e5fa;line-height:1.6}
+.archive b{color:white}
+.archive p+p{margin-top:6px}
+.result{margin-top:14px;font-size:14px;color:var(--ink);background:#e5eeff;border-radius:11px;padding:12px 14px;font-weight:550}
+.result.done{background:#ffe8bc}
+.control{margin-top:10px;font-size:13px;color:#c6d6ed}
+.reset{text-decoration:underline;text-underline-offset:3px;color:white;font-weight:640;padding-block:5px}
+.reset:disabled{color:#aebed7;text-decoration:none;cursor:default}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;border-top:1px solid var(--line);padding:34px 0 48px}
+.feature svg{color:var(--blue);width:29px;height:29px}
+.feature h3{font-size:20px;margin:9px 0}
+.feature p{font-size:15px;color:var(--slate)}
+.details{background:white}
+.inside{grid-template-columns:.96fr 1.04fr}
+h2{font-size:clamp(34px,3.7vw,50px);margin:18px 0}
+:lang(zh-Hans) h2{line-height:1.22}
+.steps{margin:24px 0 20px;width:max-content;max-width:100%;background:var(--paper);border-radius:13px}
+.steps button{min-height:42px;border-radius:10px;font-size:15px;padding:0 20px}
+.steps [aria-pressed=true]{background:var(--blue)}
+.explain{padding:18px 20px;border-radius:12px;background:var(--paper);font-size:15px;color:var(--slate)}
+.show{display:flex;flex-direction:column;align-items:center;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(130deg,#264e9d,#112444);padding:28px 8px 20px;border-radius:24px;color:#fff}
+.show svg{position:absolute;width:130%;top:40%;z-index:-1;opacity:.5}
+.phone{width:min(228px,75%);background:#0a1b38;padding:7px;border-radius:33px;box-shadow:0 0 0 1px #839fcb,0 0 0 3px #0f2345,0 12px 22px #071e4366}
+.phone img{display:block;width:100%;height:auto;border-radius:26px}
+figcaption{margin-top:18px;font-size:13px;color:#dbebff;text-align:center}
+footer{padding:23px 0;font-size:13px;color:var(--slate)}
+footer nav{font-size:13px;gap:18px}
+@media(max-width:960px){
+ .wrap{width:calc(100% - 42px)}
+ .hero,.inside{gap:24px}
+ .log{padding:18px}
+ .ticket{padding:12px}
+ .stat+.stat{padding-left:14px}
+ .stat b{font-size:32px}
+ .stat small,.ticket .task,.line .mins{font-size:13px}
+ .line strong,.line .issue{font-size:14px}
+ .feature h3{font-size:18px}
+ .features{gap:24px}
+ h1{font-size:clamp(39px,5.3vw,51px)}
+ :lang(zh-Hans) h1{font-size:clamp(34px,4.65vw,45px)}
+}
+@media(max-width:755px){
+ .wrap{width:min(535px,calc(100% - 36px))}
+ header .wrap{min-height:64px}
+ header nav>a{display:none}
+ .hero,.inside{display:flex;flex-direction:column;align-items:stretch;padding-block:28px 34px;gap:20px}
+ .brand{font-size:18px;gap:8px}.brand img{width:34px;height:34px}
+ .tabs button{min-width:38px;min-height:31px;padding-inline:8px}
+ h1,:lang(zh-Hans) h1{font-size:clamp(37px,9vw,53px);margin-block:14px}
+ .intro{font-size:16px}
+ .cta{margin-top:17px}
+ .offer{margin-top:18px;padding-top:15px;max-width:none}
+ .offer .note{font-size:12px}
+ .action{width:100%;font-size:15px;padding:14px}
+ .note{font-size:13px;margin-top:9px}
+ .features{grid-template-columns:1fr;gap:22px;padding:26px 0 34px}
+ .feature{display:grid;grid-template-columns:31px 1fr;gap:6px 10px}
+ .feature svg{grid-row:1/3}
+ .feature h3{margin:0}
+ .steps button{min-height:44px;padding:0 18px}
+ .steps{margin:17px 0}
+ .explain{padding:14px}
+ .log{border-radius:20px}
+ footer .wrap{align-items:start;flex-direction:column-reverse}
+}
+@media(max-width:390px){
+ .wrap{width:calc(100% - 28px)}
+ .brand{font-size:16px;gap:6px}.brand img{width:30px;height:30px}
+ .tabs button{min-width:32px;padding-inline:6px;font-size:12px}
+ .log{padding:13px}
+ .ticket{padding:11px 10px}
+ .stat b{font-size:27px}
+ .stat small,.stat h3,.caption,.ticket .task,.control,.archive{font-size:12px}
+ .caption b,.result,.line strong,.line .issue,.line .mins{font-size:13px}
+ .line{gap:6px;flex-wrap:wrap}
+ .task i,.log .label,.badge,.key{font-size:11px}
+ .steps button{padding:0 14px;font-size:14px}
+ h1,:lang(zh-Hans) h1{font-size:34px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap flex">
+ <div class="brand"><img src="icon.png" alt=""><span>AstroService <b>Log</b></span></div>
+ <nav>
+  <a href="/apps.html?lang=en" data-apps><span lang="en">All apps</span><span lang="zh-Hans">应用专区</span></a>
+  <a href="#screens" id="jump"><span lang="en">App screens</span><span lang="zh-Hans">应用界面</span></a>
+  <a href="https://www.astrochannel.one/astroservice-log/support.html#en" data-doc="support"><span lang="en">Support</span><span lang="zh-Hans">产品支持</span></a>
+  <div class="tabs" role="group" aria-label="Language / 语言"><button data-view="en" aria-label="English" aria-pressed="true">EN</button><button data-view="zh" aria-label="简体中文" aria-pressed="false">中文</button></div>
+ </nav>
+</div></header>
+<main>
+<section class="wrap hero">
+ <div>
+  <div class="key"><span lang="en">Interactive demo · Fictional data</span><span lang="zh-Hans">互动演示 · 全部为虚构数据</span></div>
+  <h1><span lang="en">What’s left for<br>the <em>next shift?</em></span><span lang="zh-Hans">下一班，<br><em>要跟进什么？</em></span></h1>
+  <p class="intro"><span lang="en">Log equipment issues and downtime offline on Android. Even when you filter the log, the handover includes every open job and every job waiting for parts.</span><span lang="zh-Hans">在安卓手机上离线记录设备故障和停机时间。即使筛选了日志，交接单仍会列出所有处理中和等待配件的工单。</span></p>
+  <div class="cta">
+   <button class="action" aria-pressed="false" aria-controls="demo" id="toggle">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="m7 12 4 4 6-8"/></svg>
+    <span id="buttonLabel">Close CV-07 in demo</span>
+   </button>
+   <p class="note"><span lang="en">Close a 12-minute ticket and see how the handover changes.</span><span lang="zh-Hans">关闭这张停机 12 分钟的工单，看看交接单有什么变化。</span></p>
+  </div>
+  <div class="offer">
+   <div class="stores">
+    <a class="store" href="https://play.google.com/store/apps/details?id=one.astrochannel.astroservicelog&amp;hl=en&amp;gl=US">
+     <small><span>Google Play · <span lang="en">US</span><span lang="zh-Hans">美国</span></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></small>
+     <b><span lang="en">Buy</span><span lang="zh-Hans">购买</span> · US$4.99</b>
+    </a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=one.astrochannel.astroservicelog&amp;hl=zh-HK&amp;gl=HK">
+     <small><span>Google Play · <span lang="en">HK</span><span lang="zh-Hans">香港</span></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></small>
+     <b><span lang="en">Buy</span><span lang="zh-Hans">购买</span> · HK$39.90</b>
+    </a>
+   </div>
+   <p class="note"><span lang="en">One-time purchase. Google Play shows the final price at checkout.</span><span lang="zh-Hans">一次买断，无订阅。实际价格以 Google Play 结账页为准。</span></p>
+  </div>
+ </div>
+ <div class="log" id="demo">
+  <div class="flex"><span class="badge"><span lang="en">Fictional sample</span><span lang="zh-Hans">虚构示例</span></span><span class="label"><span lang="en">DOWNTIME</span><span lang="zh-Hans">累计停机时间</span></span></div>
+  <div class="summary">
+   <div class="stat"><h3><span lang="en">Full shift log</span><span lang="zh-Hans">完整日志</span></h3><b>4 <small><span lang="en">tickets</span><span lang="zh-Hans">张</span></small> · 42 <small><span lang="en">min</span><span lang="zh-Hans">分钟</span></small></b></div>
+   <div class="stat"><h3><span lang="en">Handover</span><span lang="zh-Hans">交接单</span></h3><b><span id="active">3</span> <small><span lang="en">tickets</span><span lang="zh-Hans">张</span></small> · <span id="minutes">37</span> <small><span lang="en">min</span><span lang="zh-Hans">分钟</span></small></b></div>
+  </div>
+  <div class="caption"><b><span lang="en">Next actions</span><span lang="zh-Hans">下一班待办</span></b><span lang="en">By follow-up date</span><span lang="zh-Hans">按跟进日期排序</span></div>
+  <ul>
+   <li class="ticket"><div class="line"><strong>MX-204</strong><span class="issue"><span lang="en">Intermittent vibration</span><span lang="zh-Hans">间歇性振动</span></span><span class="mins">25 <span lang="en">min</span><span lang="zh-Hans">分钟</span></span></div><div class="task"><i><span lang="en">Overdue</span><span lang="zh-Hans">已逾期</span></i><span lang="en">Review the prior service record</span><span lang="zh-Hans">查阅上一次维修记录</span></div></li>
+   <li class="ticket" id="cv"><div class="line"><strong>CV-07</strong><span class="issue"><span lang="en">Roller noise</span><span lang="zh-Hans">滚轮异响</span></span><span class="mins">12 <span lang="en">min</span><span lang="zh-Hans">分钟</span></span></div><div class="task"><i><span lang="en">Due today</span><span lang="zh-Hans">今日跟进</span></i><span lang="en">Confirm delivery date · BR-6202</span><span lang="zh-Hans">确认到货时间 · BR-6202</span></div></li>
+   <li class="ticket"><div class="line"><strong>P-11</strong><span class="issue"><span lang="en">Inspection follow-up</span><span lang="zh-Hans">检查后跟进</span></span><span class="mins">0 <span lang="en">min</span><span lang="zh-Hans">分钟</span></span></div><div class="task"><i><span lang="en">In 3 days</span><span lang="zh-Hans">3 天后</span></i><span lang="en">Collect sign-off</span><span lang="zh-Hans">收集签字确认</span></div></li>
+  </ul>
+  <div class="archive">
+   <b><span lang="en">Closed · in log only</span><span lang="zh-Hans">已关闭 · 仅保留在日志中</span></b>
+   <p>MX-204　<span lang="en">Service label worn · 5 min</span><span lang="zh-Hans">维修标签磨损 · 5 分钟</span></p>
+   <p id="closed" hidden>CV-07　<span lang="en">Roller noise · 12 min</span><span lang="zh-Hans">滚轮异响 · 12 分钟</span></p>
+  </div>
+  <p id="result" class="result" role="status"></p>
+  <div class="control"><span><span lang="en">Local demo only. No data saved.</span><span lang="zh-Hans">仅在本页演示，不保存数据。</span></span><button id="reset"><span lang="en">Reset</span><span lang="zh-Hans">重置示例</span></button></div>
+ </div>
+</section>
+<section class="wrap features">
+ <div class="feature">
+  <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="5" y="4" width="19" height="20" rx="4"/><path d="M3 9h4M3 14h4M3 19h4m6-9h6m-6 5h6m-6 5h3"/></svg>
+  <h3><span lang="en">One history per asset</span><span lang="zh-Hans">按设备追溯历史</span></h3>
+  <p><span lang="en">MX-204 has two tickets. Its 25-minute job and earlier 5-minute ticket add up to 30 minutes in the asset history.</span><span lang="zh-Hans">MX-204 有两张工单。振动问题记录了 25 分钟，之前的标签工单记录了 5 分钟。设备历史共计 30 分钟。</span></p>
+ </div>
+ <div class="feature">
+  <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11"/><path d="M14 7v7l5 3"/></svg>
+  <h3><span lang="en">Add only new minutes</span><span lang="zh-Hans">每次只填新增分钟</span></h3>
+  <p><span lang="en">Append a note at each change. Closing a ticket clears its next action and follow-up date. Earlier entries stay in its timeline.</span><span lang="zh-Hans">每次追加进展，填入本次新增的停机时间。关闭工单会清除当前待办和跟进日期，历史记录仍可查看。</span></p>
+ </div>
+ <div class="feature">
+  <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="4" y="11" width="20" height="14" rx="4"/><path d="M9 11V8a5 5 0 0 1 10 0v3m-5 6v3"/></svg>
+  <h3><span lang="en">Records stay on your phone</span><span lang="zh-Hans">数据保存在本机</span></h3>
+  <p><span lang="en">No account, ads or cloud sync. Review the text before sharing. Keep reports you need before uninstalling. Reports can’t restore a log.</span><span lang="zh-Hans">无需账号，无广告或云同步。分享前先核对纯文本报告，卸载前另存所需内容。报告无法恢复日志。</span></p>
+ </div>
+</section>
+<section class="details" id="screens" tabindex="-1">
+ <div class="wrap inside">
+  <div>
+   <div class="key"><span lang="en">Inside the Android app</span><span lang="zh-Hans">安卓应用实际界面</span></div>
+   <h2><span lang="en">See how downtime adds up.</span><span lang="zh-Hans">一张工单，累计多少分钟？</span></h2>
+   <p class="intro"><span lang="en">Start with an asset ID, issue and note. Add a next action for open jobs. Preview the ticket report or the whole handover as plain text.</span><span lang="zh-Hans">从设备编号、问题和记录开始。为未关闭工单填写下一步，随时预览工单报告或整份交接清单的纯文本内容。</span></p>
+   <div class="tabs steps" role="group" aria-label="Android screens / 安卓界面">
+    <button data-shot="0" aria-pressed="true"><span lang="en">Shift log</span><span lang="zh-Hans">交接日志</span></button>
+    <button data-shot="1" aria-pressed="false"><span lang="en">Timeline</span><span lang="zh-Hans">维修时间线</span></button>
+   </div>
+   <div class="explain" aria-live="polite">
+    <p id="desc0"><span lang="en">The log shows 3 active tickets and 42 minutes across all four tickets. The closed label ticket still counts toward downtime.</span><span lang="zh-Hans">首页显示 3 张待办，全部 4 张工单累计停机 42 分钟，已关闭的标签工单也计入总时长。</span></p>
+    <p id="desc1" hidden><span lang="en">For MX-204, the first entry recorded 18 minutes. A later update added 7. This ticket now totals 25 minutes.</span><span lang="zh-Hans">MX-204 的首条记录为 18 分钟，后来又新增 7 分钟，这张工单累计 25 分钟。</span></p>
+   </div>
+   <p class="note"><span lang="en">Each log holds 1,000 tickets and 5,000 entries in total. Dates help sort work without sending reminders. The app records work and does not diagnose faults or operate equipment.</span><span lang="zh-Hans">每本日志最多 1,000 张工单、合计 5,000 条记录。跟进日期用于排序，不发送通知。应用仅做记录，不诊断故障或控制设备。</span></p>
+  </div>
+  <figure class="show">
+   <svg viewBox="0 0 680 170" aria-hidden="true" stroke="#91b6ff" stroke-width="2" fill="none"><path d="M0 100H92l28-42 32 88 38-122 30 76H480l24-49 31 92 29-120 25 77H680"/><path d="M0 115H680" stroke-dasharray="5 7"/></svg>
+   <div class="phone"><img width="1080" height="2400" loading="lazy" decoding="async" data-platform="en0" src="shift-en.png" alt="Shift log showing the three open tasks"><img width="1080" height="2400" loading="lazy" decoding="async" data-platform="en1" src="timeline-en.png" alt="MX-204 service timeline with 18 minutes and 7 more recorded" hidden><img width="1080" height="2400" loading="lazy" decoding="async" data-platform="zh0" src="shift-zh.png" alt="交接日志中的三张待办工单" hidden><img width="1080" height="2400" loading="lazy" decoding="async" data-platform="zh1" src="timeline-zh.png" alt="MX-204 维修时间线，先后记录了 18 分钟和 7 分钟" hidden></div>
+   <figcaption><span lang="en">Android screenshot · Original fictional sample</span><span lang="zh-Hans">安卓应用截图 · 初始虚构示例</span></figcaption>
+  </figure>
+ </div>
+</section>
+</main>
+<footer><div class="wrap flex"><span>© 2026 AstroBridge Technology Limited</span><nav>
+ <a href="/apps.html?lang=en" data-apps><span lang="en">All apps</span><span lang="zh-Hans">应用专区</span></a>
+ <a href="https://www.astrochannel.one/astroservice-log/support.html#en" data-doc="support"><span lang="en">Support</span><span lang="zh-Hans">产品支持</span></a>
+ <a href="https://www.astrochannel.one/astroservice-log/privacy.html#en" data-doc="privacy"><span lang="en">Privacy policy</span><span lang="zh-Hans">隐私政策</span></a>
+</nav></div></footer>
+<script>
+const $=id=>document.getElementById(id),all=q=>[...document.querySelectorAll(q)];
+let closed=false,screenID=0;
+function render(){
+ const lang=language(),zh=lang==='zh',t=(en,cn)=>zh?cn:en;
+ document.documentElement.lang=t('en','zh-Hans');
+ document.title='AstroService Log · '+t('Offline maintenance log for Android','安卓离线维修工单与交接日志');
+ all('[data-view]').forEach(e=>e.setAttribute('aria-pressed',String(lang===e.dataset.view)));
+ all('[data-doc]').forEach(e=>e.hash=lang);
+ all('[data-apps]').forEach(e=>e.setAttribute('href','/apps.html?lang='+lang));
+ all('[data-shot]').forEach(e=>e.setAttribute('aria-pressed',String(screenID===+e.dataset.shot)));
+ all('[data-platform]').forEach(e=>e.hidden=e.dataset.platform!==lang+screenID);
+ $('desc0').hidden=screenID!==0;$('desc1').hidden=screenID!==1;
+ $('cv').hidden=closed;$('closed').hidden=!closed;
+ $('active').textContent=closed?'2':'3';$('minutes').textContent=closed?'25':'37';
+ $('toggle').setAttribute('aria-pressed',String(closed));
+ $('buttonLabel').textContent=closed?t('Undo demo closure','撤销关闭'):t('Close CV-07 in demo','试着关闭 CV-07');
+ $('reset').disabled=!closed;
+ $('result').classList.toggle('done',closed);
+ $('result').textContent=closed?t('2 tickets · 25 min. CV-07 left the handover. Its 12 minutes stay in the full log.','交接单剩 2 张、25 分钟。CV-07 已移出交接单，12 分钟仍计入完整日志。'):t('3 tickets · 37 min. The earlier 5-minute ticket is already closed.','交接单有 3 张、37 分钟。之前的标签工单已关闭，5 分钟只计入完整日志。');
+}
+$('toggle').onclick=()=>{closed=!closed;render()};
+$('reset').onclick=()=>{closed=false;render();$('toggle').focus({preventScroll:true})};
+$('jump').onclick=e=>{e.preventDefault();$('screens').focus({preventScroll:true});$('screens').scrollIntoView()};
+all('[data-view]').forEach(e=>e.onclick=()=>{location.hash=e.dataset.view;render()});
+all('[data-shot]').forEach(e=>e.onclick=()=>{screenID=+e.dataset.shot;render()});
+window.addEventListener('hashchange',render);render();
+</script>
+</body>
+</html>

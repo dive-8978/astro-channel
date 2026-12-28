@@ -14,9 +14,7 @@ body{margin:0;color:#f2f4ff;background:radial-gradient(ellipse 60% 66% at 17% 34
 a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 a:focus-visible{outline:3px solid #fff;outline-offset:4px}
 svg{display:block;flex:none}h1,h2,p{margin:0}
-#zh{position:absolute;inset:0 auto auto 0}
-.cn,#zh:target~* .en{display:none!important}#zh:target~* .cn{display:inline!important}
-#zh:target~* .cn.flex{display:inline-flex!important}
+#en,#zh{position:absolute;inset:0 auto auto 0}
 .space{position:fixed;inset:0;pointer-events:none;opacity:.6;overflow:hidden;z-index:0}
 .space svg{width:100%;height:100%}
 .shell{max-width:1156px;padding:0 42px 20px;margin:auto;position:relative}
@@ -42,7 +40,25 @@ article.bay{--accent:var(--mint);--wash:#1b4855;background:linear-gradient(153de
 h2{font-size:clamp(25px,3.3vw,37px);font-weight:750;letter-spacing:-.035em;line-height:1.2;margin:7px 0}
 h2 em{font-style:normal;color:var(--accent)}
 .body p{font-size:16px;color:#ced4ea;text-wrap:pretty;max-width:42ch;line-height:1.5;margin-bottom:24px}
-.actions{margin-top:auto;gap:8px}
+.actions{margin-top:auto;gap:6px;flex-direction:column;align-items:stretch}
+.play-options{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.16fr);gap:10px}
+.play-options .launch{padding:0 10px}
+.play-store{display:flex;align-items:center;justify-content:center;position:relative;z-index:2;min-height:50px;padding:8px;gap:6px;color:var(--accent);border:1px solid var(--accent);border-radius:16px;font-size:15px;font-weight:680;text-align:center;line-height:1.3}
+.play-store:hover{background:#ffffff12}
+.play-store svg{transform:rotate(-45deg)}
+.back{display:inline-flex;min-height:44px;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--mint);margin:-12px 0 4px}
+.back:hover{text-decoration:underline;text-underline-offset:4px}
+.back svg{transform:rotate(180deg)}
+.actions .links{justify-content:center;gap:25px}
+@media(max-width:870px){
+ .play-options{gap:8px}
+ .play-options .launch,.play-store{padding-inline:5px;gap:4px;font-size:14px}
+ .play-store{border-radius:14px;min-height:44px}
+ .play-options .launch svg{width:16px;height:16px}
+ .play-store svg{display:none}
+}
+@media(max-width:360px){.play-store{font-size:13px}}
+@media(max-width:305px){.play-options{grid-template-columns:1fr}}
 .launch{color:#111429;background:var(--accent);font-weight:730;font-size:16px;min-height:50px;justify-content:center;gap:12px;border-radius:16px;padding:0 21px;transition:filter .16s}
 .launch::after{content:"";position:absolute;inset:0;z-index:1}
 .launch:focus-visible{outline-offset:3px}
@@ -82,8 +98,10 @@ footer .stars{gap:7px}
 }
 @media(prefers-reduced-motion:reduce){.art>svg,.launch{transition:none}article:has(.launch:hover) .art>svg{transform:none}}
 .a11y{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.cn,#zh:target~* .en{display:none!important}#zh:target~* .cn{display:inline!important}
+#zh:target~* .cn.flex{display:inline-flex!important}
 </style></head><body>
-<span id="zh"></span>
+<span id="en"></span><span id="zh"></span>
 <div class="space" aria-hidden="true"><svg width="100%" height="100%">
 <defs>
  <pattern id="field" width="354" height="288" patternUnits="userSpaceOnUse">
@@ -107,6 +125,8 @@ footer .stars{gap:7px}
 <main>
  <div class="lead">
   <div>
+   <a class="back en" href="/apps.html?lang=en#games"><svg width="17" height="17" aria-hidden="true"><use href="#arrow"/></svg>All apps</a>
+   <a class="back cn flex" lang="zh-Hans" href="/apps.html?lang=zh#games"><svg width="17" height="17" aria-hidden="true"><use href="#arrow"/></svg>返回应用专区</a>
    <h1><span class="en">Choose your mission</span><span class="cn" lang="zh-Hans">选一个太空任务</span></h1>
    <p><span class="en">Play free in your browser. No sign-up, ads or purchases.</span><span class="cn" lang="zh-Hans">打开就能免费玩，无需注册，没有广告和内购。</span></p>
   </div>
@@ -223,7 +243,11 @@ footer .stars{gap:7px}
   <h2>AstroBeam <em>Relay</em></h2>
   <p><span class="en">Turn the mirrors to light every star and send the beam to the satellite.</span><span class="cn" lang="zh-Hans">转动反射镜，让光束点亮所有星星，最后抵达卫星。</span></p>
   <div class="actions">
-   <a class="launch" href="../astrobeam-relay/play.html"><span class="a11y">AstroBeam Relay · </span><span class="en">Play now</span><span class="cn" lang="zh-Hans">立即玩</span><svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+   <div class="play-options">
+    <a class="launch en" href="../astrobeam-relay/play.html#en"><span class="a11y">AstroBeam Relay · </span>Play now<svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="launch cn flex" lang="zh-Hans" href="../astrobeam-relay/play.html#zh"><span class="a11y">AstroBeam Relay · </span>立即玩<svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="play-store" href="https://play.google.com/store/apps/details?id=one.astrochannel.astrobeamrelay" rel="noreferrer noopener"><span class="a11y">AstroBeam Relay · </span><span class="en">Google Play · Free</span><span class="cn" lang="zh-Hans">Google Play · 免费</span><svg width="16" height="16" aria-hidden="true"><use href="#arrow"/></svg></a>
+   </div>
    <div class="links">
     <a class="en" href="../astrobeam-relay/support.html">Support<span class="a11y"> · AstroBeam Relay</span></a><a class="en" href="../astrobeam-relay/privacy.html">Privacy<span class="a11y"> · AstroBeam Relay</span></a>
     <a class="cn flex" lang="zh-Hans" href="../astrobeam-relay/support.html#zh">帮助<span class="a11y"> · AstroBeam Relay</span></a><a class="cn flex" lang="zh-Hans" href="../astrobeam-relay/privacy.html#zh">隐私<span class="a11y"> · AstroBeam Relay</span></a>
@@ -352,7 +376,11 @@ footer .stars{gap:7px}
   <h2>Astro<em>Bay</em><span class="cn" lang="zh-Hans"> · 星港配载</span></h2>
   <p><span class="en">Match modules to their slots. Balance both cargo bays before departure.</span><span class="cn" lang="zh-Hans">按图标装入组件，算准重量，让两侧货舱平衡启航。</span></p>
   <div class="actions">
-   <a class="launch" href="../astrobay/play.html"><span class="a11y">AstroBay · </span><span class="en">Play now</span><span class="cn" lang="zh-Hans">立即玩</span><svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+   <div class="play-options">
+    <a class="launch en" href="../astrobay/play.html#en"><span class="a11y">AstroBay · </span>Play now<svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="launch cn flex" lang="zh-Hans" href="../astrobay/play.html#zh"><span class="a11y">AstroBay · </span>立即玩<svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="play-store" href="https://play.google.com/store/apps/details?id=one.astrochannel.astrobay" rel="noreferrer noopener"><span class="a11y">AstroBay · </span><span class="en">Google Play · Free</span><span class="cn" lang="zh-Hans">Google Play · 免费</span><svg width="16" height="16" aria-hidden="true"><use href="#arrow"/></svg></a>
+   </div>
    <div class="links">
     <a class="en" href="../astrobay/support.html">Support<span class="a11y"> · AstroBay</span></a><a class="en" href="../astrobay/privacy.html">Privacy<span class="a11y"> · AstroBay</span></a>
     <a class="cn flex" lang="zh-Hans" href="../astrobay/support.html#zh">帮助<span class="a11y"> · AstroBay</span></a><a class="cn flex" lang="zh-Hans" href="../astrobay/privacy.html#zh">隐私<span class="a11y"> · AstroBay</span></a>
