@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fcf9f2">
+<meta name="description" content="Compare two pack sizes on the shelf. Find the mix that covers your shopping list for the lowest total, then follow your spending as you shop.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5eScTo/eAOwziL+UIUSVn+2m9YaY3aumeqUu2o8SMjY='; style-src 'sha256-Stxctr9uqmUmcfCJLga/FCTaT6Tg8y+JgLG0j5EYABY='; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20width%3D%221024%22%20height%3D%221024%22%20viewBox%3D%220%200%20640%20640%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22paper%22%20x2%3D%22.3%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23EAFFA9%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23B8ED64%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bag%22%20x2%3D%22.5%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2312795B%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230B4239%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22fruit%22%20x2%3D%22.6%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23FF9467%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FA5032%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bread%22%20x2%3D%22.8%22%20y2%3D%22.5%22%3E%3Cstop%20stop-color%3D%22%23FFDF87%22%2F%3E%3Cstop%20offset%3D%22.75%22%20stop-color%3D%22%23F7AC43%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23E38C25%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22640%22%20fill%3D%22url%28%23paper%29%22%2F%3E%3Cg%20transform%3D%22translate%28320%20329%29%20scale%281.12%29%20translate%28-320%20-250%29%22%3E%3Cg%20transform%3D%22rotate%28-6%20320%20260%29%22%3E%0A%3Cpath%20d%3D%22M124%20219Q110%20185%20158%20184H486Q526%20184%20514%20220L481%20337H155Z%22%20fill%3D%22%23072F2A%22%2F%3E%0A%3Cpath%20d%3D%22M289%20251C274%20157%20287%2067%20335%2036C360%2067%20372%20153%20323%20245%22%20fill%3D%22%2374BE51%22%2F%3E%0A%3Cpath%20d%3D%22M302%20230C299%20137%20355%2053%20446%2052C443%20129%20401%20200%20302%20230%22%20fill%3D%22%23229961%22%2F%3E%0A%3Cpath%20d%3D%22M356%20168C369%20124%20432%2072%20494%2092C464%20144%20420%20166%20356%20168%22%20fill%3D%22%23A3DB57%22%2F%3E%0A%3Cg%20transform%3D%22rotate%28-21%20212%20188%29%22%3E%3Crect%20x%3D%22159%22%20y%3D%2214%22%20width%3D%22109%22%20height%3D%22319%22%20rx%3D%2254.5%22%20fill%3D%22url%28%23bread%29%22%2F%3E%0A%20%3Cpath%20d%3D%22M159%2080Q208%2084%20228%2050Q183%2049%20159%2065ZM159%20137Q216%20134%20235%2099Q177%20103%20159%20121ZM159%20196Q214%20192%20235%20156Q185%20158%20159%20179%22%20fill%3D%22%23FFE9B5%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%22413%22%20cy%3D%22212%22%20r%3D%2286%22%20fill%3D%22url%28%23fruit%29%22%2F%3E%0A%3Cpath%20d%3D%22M406%20143Q426%2091%20482%20119Q463%20153%20406%20143M411%20145Q364%20147%20352%20113Q391%20101%20411%20145%22%20fill%3D%22%2312503D%22%2F%3E%0A%3Cpath%20d%3D%22M444%20163Q459%20166%20462%20182%22%20stroke%3D%22%23FFD1AD%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%0A%3Cpath%20d%3D%22M127%20231H512L477%20408Q469%20455%20425%20455H217Q170%20455%20163%20414Z%22%20fill%3D%22url%28%23bag%29%22%2F%3E%0A%3Cpath%20d%3D%22M130%20244H510L505%20274H135Z%22%20fill%3D%22%23082F28%22%2F%3E%0A%3Crect%20x%3D%22103%22%20y%3D%22199%22%20width%3D%22434%22%20height%3D%2257%22%20rx%3D%2228.5%22%20fill%3D%22%2312775B%22%2F%3E%0A%3Cpath%20d%3D%22M254%20346L300%20390L391%20304%22%20fill%3D%22none%22%20stroke%3D%22%23DCF993%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%2240%22%2F%3E%0A%3C%2Fg%3E%3Cpath%20fill%3D%22%230A5845%22%20transform%3D%22translate%28539%20101%29%20scale%281%29%22%20d%3D%22M0%20-34%20Q4%20-4%2034%200%20Q4%204%200%2034%20Q-4%204%20-34%200%20Q-4%20-4%200%20-34Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="canonical" href="https://www.astrochannel.one/astrobasket/support.html">
+<title>Shopping with AstroBasket · AstroBasket</title>
+<style>:root{color-scheme:light;--paper:#fcf9f2;--ink:#103d34;--text:#425951;--leaf:#09684d;--lime:#d8f688;--coral:#ff825b;--line:#d8e2d7}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);margin:0;overflow-wrap:anywhere}
+:lang(ko){word-break:keep-all}
+a{text-underline-offset:.22em;color:var(--leaf)}
+a:hover{text-decoration-thickness:2px}
+button,select{background:white;font:inherit;color:var(--ink);border-radius:12px;border:1px solid #b1c7b8;cursor:pointer;min-height:44px;padding:6px 12px}
+button{font-weight:630;font-variant-numeric:tabular-nums}
+button:hover{background:#edf3e8}
+button[aria-pressed=true]{color:white;background:var(--leaf);border-color:var(--leaf)}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:4px}
+nav,main,footer{width:min(1000px,calc(100% - 64px));margin:auto}
+nav,.brand,footer,.receipt>div,.cross{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{padding:20px 0}
+.brand{text-decoration:none;color:var(--ink);font-size:1.4rem;letter-spacing:-.045em}
+.brand img{border-radius:12px}
+h1,h2,h3,p{margin:0}
+p{margin-top:7px;line-height:1.65;color:var(--text)}
+h1,h2,h3,summary{line-height:1.25;font-weight:720;text-wrap:balance;letter-spacing:-.022em}
+h1{font-size:clamp(2rem,4.5vw,3.15rem);letter-spacing:-.04em;line-height:1.12;margin:12px 0}
+h2{font-size:1.35rem}
+h3,summary{font-size:1.07rem}
+:lang(zh),:lang(ja){letter-spacing:normal}
+.hero{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 27%;background:radial-gradient(circle at 82% 65%,#19634f,transparent 36%),var(--ink);color:#fffef6;border-radius:30px;padding:clamp(26px,4vw,44px);gap:12px}
+.hero span{color:var(--lime);font-size:.9rem;font-weight:650}
+.hero p{font-size:1.07rem;line-height:1.55;max-width:37rem;color:#f5fbf0}
+.hero::after{content:"";aspect-ratio:640/520;width:100%;background:url("data:image/svg+xml,%3Csvg%20width%3D%22640%22%20height%3D%22520%22%20viewBox%3D%220%200%20640%20520%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22paper%22%20x2%3D%22.3%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23EAFFA9%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23B8ED64%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bag%22%20x2%3D%22.5%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2312795B%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230B4239%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22fruit%22%20x2%3D%22.6%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23FF9467%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FA5032%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bread%22%20x2%3D%22.8%22%20y2%3D%22.5%22%3E%3Cstop%20stop-color%3D%22%23FFDF87%22%2F%3E%3Cstop%20offset%3D%22.75%22%20stop-color%3D%22%23F7AC43%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23E38C25%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%3Cellipse%20cx%3D%22312%22%20cy%3D%22463%22%20rx%3D%22200%22%20ry%3D%2221%22%20fill%3D%22%23052F29%22%20opacity%3D%22.38%22%2F%3E%3Cg%20transform%3D%22rotate%28-6%20320%20260%29%22%3E%0A%3Cpath%20d%3D%22M124%20219Q110%20185%20158%20184H486Q526%20184%20514%20220L481%20337H155Z%22%20fill%3D%22%23072F2A%22%2F%3E%0A%3Cpath%20d%3D%22M289%20251C274%20157%20287%2067%20335%2036C360%2067%20372%20153%20323%20245%22%20fill%3D%22%2374BE51%22%2F%3E%0A%3Cpath%20d%3D%22M302%20230C299%20137%20355%2053%20446%2052C443%20129%20401%20200%20302%20230%22%20fill%3D%22%23229961%22%2F%3E%0A%3Cpath%20d%3D%22M356%20168C369%20124%20432%2072%20494%2092C464%20144%20420%20166%20356%20168%22%20fill%3D%22%23A3DB57%22%2F%3E%0A%3Cg%20transform%3D%22rotate%28-21%20212%20188%29%22%3E%3Crect%20x%3D%22159%22%20y%3D%2214%22%20width%3D%22109%22%20height%3D%22319%22%20rx%3D%2254.5%22%20fill%3D%22url%28%23bread%29%22%2F%3E%0A%20%3Cpath%20d%3D%22M159%2080Q208%2084%20228%2050Q183%2049%20159%2065ZM159%20137Q216%20134%20235%2099Q177%20103%20159%20121ZM159%20196Q214%20192%20235%20156Q185%20158%20159%20179%22%20fill%3D%22%23FFE9B5%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%22413%22%20cy%3D%22212%22%20r%3D%2286%22%20fill%3D%22url%28%23fruit%29%22%2F%3E%0A%3Cpath%20d%3D%22M406%20143Q426%2091%20482%20119Q463%20153%20406%20143M411%20145Q364%20147%20352%20113Q391%20101%20411%20145%22%20fill%3D%22%2312503D%22%2F%3E%0A%3Cpath%20d%3D%22M444%20163Q459%20166%20462%20182%22%20stroke%3D%22%23FFD1AD%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%0A%3Cpath%20d%3D%22M127%20231H512L477%20408Q469%20455%20425%20455H217Q170%20455%20163%20414Z%22%20fill%3D%22%23F7F5D8%22%2F%3E%0A%3Cpath%20d%3D%22M130%20244H510L505%20274H135Z%22%20fill%3D%22%23DFDCAA%22%2F%3E%0A%3Crect%20x%3D%22103%22%20y%3D%22199%22%20width%3D%22434%22%20height%3D%2257%22%20rx%3D%2228.5%22%20fill%3D%22%23DBF782%22%2F%3E%0A%3Cpath%20d%3D%22M254%20346L300%20390L391%20304%22%20fill%3D%22none%22%20stroke%3D%22%2312775B%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%2240%22%2F%3E%0A%3C%2Fg%3E%3Cpath%20fill%3D%22%23F7FEBC%22%20transform%3D%22translate%2876%20167%29%20scale%281%29%22%20d%3D%22M0%20-34%20Q4%20-4%2034%200%20Q4%204%200%2034%20Q-4%204%20-34%200%20Q-4%20-4%200%20-34Z%22%2F%3E%3Cpath%20fill%3D%22%23FFCD8B%22%20transform%3D%22translate%28527%2062%29%20scale%280.6764705882352942%29%22%20d%3D%22M0%20-34%20Q4%20-4%2034%200%20Q4%204%200%2034%20Q-4%204%20-34%200%20Q-4%20-4%200%20-34Z%22%2F%3E%3Cpath%20fill%3D%22%23DAFA7B%22%20transform%3D%22translate%28556%20367%29%20scale%281.3529411764705883%29%22%20d%3D%22M0%20-34%20Q4%20-4%2034%200%20Q4%204%200%2034%20Q-4%204%20-34%200%20Q-4%20-4%200%20-34Z%22%2F%3E%3Ccircle%20cx%3D%22126%22%20cy%3D%22372%22%20r%3D%2210%22%20fill%3D%22%23FF9C70%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat}
+.deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,31%);align-items:start;gap:24px;margin-top:24px}
+section,aside{background:white;border:1px solid var(--line);padding:clamp(22px,3vw,32px);border-radius:24px;min-width:0}
+section+section{margin-top:20px}
+.demo h3{font-weight:610;font-size:1rem}
+.packs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.packs>div{background:#f2f6ef;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:9px;padding:12px 14px;font-variant-numeric:tabular-nums}
+.packs b{background:#ffae8e;border-radius:50%;flex:0 0 30px;height:30px;display:grid;place-items:center}
+.packs>div+div b{background:var(--lime)}
+.packs strong{margin-left:auto;font-size:1.1rem}
+.targets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 19px}
+.receipt{padding-top:16px;border-top:1px dashed #a8bdae}
+.receipt span{color:var(--text);font-size:.94rem}
+.receipt strong{font-variant-numeric:tabular-nums;font-size:1.82rem;letter-spacing:-.04em;line-height:1.08}
+.receipt b{font-size:1.14rem;line-height:1.4}
+ol{list-style:none;margin:0;padding:0;counter-reset:step}
+li{position:relative;counter-increment:step;padding-left:47px;margin-top:26px}
+li::before{display:grid;place-items:center;position:absolute;left:0;top:-4px;content:counter(step);width:32px;height:32px;border-radius:50%;background:var(--lime);font-weight:700}
+.policy+.policy{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.policy h2{font-size:1.18rem}
+aside{padding:24px;background:#edf4dc;border-color:#dbe6c2}
+aside p,aside a{font-size:.96rem}
+aside h2{font-size:1.15rem}
+aside a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:620}
+aside a{max-width:100%}
+.cross{width:100%;border-top:1px solid #c3d6b6;text-decoration:none;line-height:1.3;padding-top:12px;margin-top:12px}
+.cross:hover{text-decoration:underline}
+.cross span{font-size:1.24rem}
+.faq{padding-bottom:12px}
+details:first-of-type{margin-top:7px}
+details+details{border-top:1px solid var(--line)}
+summary{position:relative;list-style:none;padding:19px 32px 19px 0;min-height:48px;cursor:pointer;font-weight:620}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:3px;top:14px;font-size:1.42rem;color:var(--leaf);font-weight:490}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 18px}
+footer{font-size:.89rem;flex-wrap:wrap;color:var(--text);padding:24px 0 42px}
+@media(max-width:880px){nav,main,footer{width:calc(100% - 40px)}.deck{gap:16px;margin-top:16px}.targets button{padding:5px}.packs>div{padding:10px;gap:6px}.packs strong{flex-basis:100%}.packs b{height:26px;flex-basis:26px}}
+@media(max-width:770px){.deck{grid-template-columns:minmax(0,1fr)}.packs strong{flex-basis:auto}.packs>div{padding:12px;gap:10px}.hero{border-radius:24px}section+section{margin-top:16px}}
+@media(max-width:540px){nav,main,footer{width:calc(100% - 28px)}nav{padding:14px 0;gap:6px}.brand{font-size:1.12rem;gap:7px}.brand img{width:36px;height:36px;border-radius:10px}select{max-width:110px;font-size:.94rem;padding:6px}.hero{display:block;position:relative;padding:21px;background:var(--ink)}.hero::after{position:absolute;right:12px;top:10px;width:64px}.hero span{display:flex;align-items:center;min-height:40px;line-height:1.4;margin-right:49px;font-size:.82rem}.hero p{font-size:1rem}.hero h1{font-size:1.83rem;margin:9px 0}.deck{margin-top:14px;gap:14px}section,aside{padding:20px;border-radius:20px}h2{font-size:1.24rem}.packs{gap:8px;margin:16px 0}.packs>div{padding:11px;gap:5px 9px}.packs strong{flex-basis:100%;font-size:1.28rem}.targets{grid-template-columns:repeat(2,minmax(0,1fr))}li{padding-left:35px}li::before{top:-2px;width:26px;height:26px;font-size:.91rem}footer{gap:5px;padding:18px 0 26px}}
+@media(max-width:350px){.brand{font-size:.97rem}.brand img{width:31px;height:31px}.packs>div{padding:9px;gap:6px}.packs{font-size:.93rem}select{max-width:99px}.receipt b{font-size:1rem}.receipt strong{font-size:1.55rem}}
+@media print{.hero{display:block;background:none;color:var(--ink);padding:10px 0}.hero::after,select,footer,.cross,.targets button[aria-pressed=false]{display:none}.hero p,.hero span{color:var(--ink)}.deck{display:block}aside{margin-top:12px}.policy,li,details,.demo{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><nav>
+<a href="https://www.astrochannel.one/astrobasket/support.html" data-link="https://www.astrochannel.one/astrobasket/support.html" class="brand"><img width="44" height="44" alt="" src="data:image/svg+xml,%3Csvg%20width%3D%221024%22%20height%3D%221024%22%20viewBox%3D%220%200%20640%20640%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22paper%22%20x2%3D%22.3%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23EAFFA9%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23B8ED64%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bag%22%20x2%3D%22.5%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2312795B%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230B4239%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22fruit%22%20x2%3D%22.6%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23FF9467%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FA5032%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bread%22%20x2%3D%22.8%22%20y2%3D%22.5%22%3E%3Cstop%20stop-color%3D%22%23FFDF87%22%2F%3E%3Cstop%20offset%3D%22.75%22%20stop-color%3D%22%23F7AC43%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23E38C25%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22640%22%20fill%3D%22url%28%23paper%29%22%2F%3E%3Cg%20transform%3D%22translate%28320%20329%29%20scale%281.12%29%20translate%28-320%20-250%29%22%3E%3Cg%20transform%3D%22rotate%28-6%20320%20260%29%22%3E%0A%3Cpath%20d%3D%22M124%20219Q110%20185%20158%20184H486Q526%20184%20514%20220L481%20337H155Z%22%20fill%3D%22%23072F2A%22%2F%3E%0A%3Cpath%20d%3D%22M289%20251C274%20157%20287%2067%20335%2036C360%2067%20372%20153%20323%20245%22%20fill%3D%22%2374BE51%22%2F%3E%0A%3Cpath%20d%3D%22M302%20230C299%20137%20355%2053%20446%2052C443%20129%20401%20200%20302%20230%22%20fill%3D%22%23229961%22%2F%3E%0A%3Cpath%20d%3D%22M356%20168C369%20124%20432%2072%20494%2092C464%20144%20420%20166%20356%20168%22%20fill%3D%22%23A3DB57%22%2F%3E%0A%3Cg%20transform%3D%22rotate%28-21%20212%20188%29%22%3E%3Crect%20x%3D%22159%22%20y%3D%2214%22%20width%3D%22109%22%20height%3D%22319%22%20rx%3D%2254.5%22%20fill%3D%22url%28%23bread%29%22%2F%3E%0A%20%3Cpath%20d%3D%22M159%2080Q208%2084%20228%2050Q183%2049%20159%2065ZM159%20137Q216%20134%20235%2099Q177%20103%20159%20121ZM159%20196Q214%20192%20235%20156Q185%20158%20159%20179%22%20fill%3D%22%23FFE9B5%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%22413%22%20cy%3D%22212%22%20r%3D%2286%22%20fill%3D%22url%28%23fruit%29%22%2F%3E%0A%3Cpath%20d%3D%22M406%20143Q426%2091%20482%20119Q463%20153%20406%20143M411%20145Q364%20147%20352%20113Q391%20101%20411%20145%22%20fill%3D%22%2312503D%22%2F%3E%0A%3Cpath%20d%3D%22M444%20163Q459%20166%20462%20182%22%20stroke%3D%22%23FFD1AD%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%0A%3Cpath%20d%3D%22M127%20231H512L477%20408Q469%20455%20425%20455H217Q170%20455%20163%20414Z%22%20fill%3D%22url%28%23bag%29%22%2F%3E%0A%3Cpath%20d%3D%22M130%20244H510L505%20274H135Z%22%20fill%3D%22%23082F28%22%2F%3E%0A%3Crect%20x%3D%22103%22%20y%3D%22199%22%20width%3D%22434%22%20height%3D%2257%22%20rx%3D%2228.5%22%20fill%3D%22%2312775B%22%2F%3E%0A%3Cpath%20d%3D%22M254%20346L300%20390L391%20304%22%20fill%3D%22none%22%20stroke%3D%22%23DCF993%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%2240%22%2F%3E%0A%3C%2Fg%3E%3Cpath%20fill%3D%22%230A5845%22%20transform%3D%22translate%28539%20101%29%20scale%281%29%22%20d%3D%22M0%20-34%20Q4%20-4%2034%200%20Q4%204%200%2034%20Q-4%204%20-34%200%20Q-4%20-4%200%20-34Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"><b>AstroBasket</b></a>
+<select aria-label="Language" hidden>
+<option value="en" lang="en">English</option>
+<option value="zh" lang="zh-Hans">简体中文</option>
+<option value="es" lang="es">Español</option>
+<option value="fr" lang="fr">Français</option>
+<option value="de" lang="de">Deutsch</option>
+<option value="ja" lang="ja">日本語</option>
+<option value="ko" lang="ko">한국어</option>
+</select></nav></header><main>
+<article data-key="en" lang="en" data-label="Language">
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>Shopping with AstroBasket</h1><p>Compare two pack sizes on the shelf. Find the mix that covers your shopping list for the lowest total, then follow your spending as you shop.</p></div></div>
+<div class="deck"><div>
+<section class="demo"><h2>Oats · Example</h2>
+<div class="packs"><div><b>A</b>400 g <strong>2.40</strong></div><div><b>B</b>1 kg <strong>5.00</strong></div></div>
+<h3>How much do you need?</h3><div class="targets" role="group" aria-label="How much do you need?">
+<button type="button" data-mix="2 × A" data-price="4.80" aria-pressed="false" hidden disabled>800 g</button>
+<button type="button" data-mix="1 × B" data-price="5.00" aria-pressed="false" hidden disabled>1000 g</button>
+<button type="button" data-mix="1 × A + 1 × B" data-price="7.40" aria-pressed="true" disabled>1400 g</button>
+<button type="button" data-mix="2 × A + 1 × B" data-price="9.80" aria-pressed="false" hidden disabled>1800 g</button>
+</div><div class="receipt" role="status" aria-live="polite" aria-atomic="true"><span>Lowest total</span>
+<div><b>1 × A + 1 × B</b><strong>7.40</strong></div></div></section>
+<section><h2>From shelf to cart</h2><ol>
+<li><h3>Start with a name</h3><p>Add a grocery item. Tap its name to enter a note or the total price for that line. You can leave the price blank. An empty list also offers a sample to try.</p></li>
+<li><h3>Compare two packs</h3><p>Choose weight, volume or pieces. Set the amount you need, then enter each pack’s size, unit and full price. With the oats above, the 1 kg bag costs less per gram. For 1,400 g, buying one of each costs 7.40.</p></li>
+<li><h3>Check your cart</h3><p>Add the combination to your list. Tick items as you put them in your cart. Set a limit to see how much of it the checked, priced items use.</p></li>
+<li><h3>Shop again</h3><p>Your list saves on this device. Share a text copy or uncheck all items to reuse the list. Update prices when they change.</p></li>
+</ol></section><section class="faq"><h2>Common questions</h2>
+<details><summary>Why is my subtotal lower than the receipt?</summary><p>Only amounts you enter count. Check for missing prices and unticked items. Use one currency throughout. Taxes and discounts are not added automatically.</p></details>
+<details><summary>What if two combinations cost the same?</summary><p>AstroBasket prefers less surplus, then fewer packs. It assumes both pack sizes are in stock and each additional pack costs the same.</p></details>
+<details><summary>Why can’t I compare these packs?</summary><p>Use the same type of measurement for both packs and your target. Enter positive values without thousands separators. Use up to two decimal places for prices and three for weight or volume. Pieces must be whole numbers. If either pack alone would require more than 9,999 packs, reduce the target.</p></details>
+<details><summary>Can two people edit the same list?</summary><p>Sharing sends a snapshot. Later edits stay on your phone. Review the text before you send it and keep a copy before deleting the app or switching phones.</p></details>
+</section>
+</div>
+<aside><h2>Contact AstroBridge</h2><p>Tell us your app version, operating system and what went wrong. Use sample prices and leave out personal details.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/privacy.html?lang=en" class="cross"><b>Privacy policy</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="zh" lang="zh-Hans" data-label="语言" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>用 AstroBasket 逛超市</h1><p>站在货架前，输入想买的数量和两种包装的售价。看看怎样搭配更省钱，再把结果加入清单。</p></div></div>
+<div class="deck"><div>
+<section class="demo"><h2>燕麦 · 示例</h2>
+<div class="packs"><div><b>A</b>400 g <strong>2.40</strong></div><div><b>B</b>1 kg <strong>5.00</strong></div></div>
+<h3>想买多少燕麦？</h3><div class="targets" role="group" aria-label="想买多少燕麦？">
+<button type="button" data-mix="2 × A" data-price="4.80" aria-pressed="false" hidden disabled>800 g</button>
+<button type="button" data-mix="1 × B" data-price="5.00" aria-pressed="false" hidden disabled>1000 g</button>
+<button type="button" data-mix="1 × A + 1 × B" data-price="7.40" aria-pressed="true" disabled>1400 g</button>
+<button type="button" data-mix="2 × A + 1 × B" data-price="9.80" aria-pressed="false" hidden disabled>1800 g</button>
+</div><div class="receipt" role="status" aria-live="polite" aria-atomic="true"><span>最低总价</span>
+<div><b>1 × A + 1 × B</b><strong>7.40</strong></div></div></section>
+<section><h2>从货架到购物车</h2><ol>
+<li><h3>先记下要买什么</h3><p>输入商品名即可添加。点名称可以填写备注和这一整项的总价，暂时不知道价格就先留空。空清单也可以载入示例。</p></li>
+<li><h3>比较两种包装</h3><p>选择重量、容量或件数，填写所需数量，再输入两种包装的规格、单位和每包售价。上面的燕麦按克算是大袋便宜，要买 1400 克则一大一小最省钱，合计 7.40。</p></li>
+<li><h3>边买边算</h3><p>将搭配加入清单，放进购物车时打勾。设置预算就能看到勾选且填过价的商品用了多少钱。</p></li>
+<li><h3>下次继续用</h3><p>清单自动保存在本机。可以分享一份文字副本，也可以取消全部勾选，下次购物时再更新价格。</p></li>
+</ol></section><section class="faq"><h2>常见问题</h2>
+<details><summary>为什么小计和收银条不同？</summary><p>检查有没有漏填价格或忘记勾选的商品。所有金额请用同一种货币填写。税费和折扣需要自行计入。</p></details>
+<details><summary>两种搭配总价一样时怎么选？</summary><p>先选剩余量小的，再选包数少的。计算假设两种规格都有足够库存，同一规格每包价格相同。</p></details>
+<details><summary>为什么无法比价？</summary><p>需求和两种包装须使用同类单位。请输入大于零的数值，不加千位分隔符。价格最多两位小数，重量和容量最多三位，件数须为整数。任一规格单独购买需要超过 9999 包时，请减小需求量。</p></details>
+<details><summary>可以和家人同时编辑清单吗？</summary><p>分享的是当时的文字副本，后续更改只保存在这台手机上。发送前请核对内容。换手机或删除应用前，请先自行保留需要的清单。</p></details>
+</section>
+</div>
+<aside><h2>联系 AstroBridge</h2><p>请说明应用版本、手机系统和遇到的问题。可以用虚构价格举例，请勿附上个人资料。</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/privacy.html?lang=zh" class="cross"><b>隐私政策</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="es" lang="es" data-label="Idioma" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>De compras con AstroBasket</h1><p>Compara dos formatos en el supermercado. Elige la combinación más económica para la cantidad que necesitas y controla el gasto al llenar el carro.</p></div></div>
+<div class="deck"><div>
+<section class="demo"><h2>Avena · Ejemplo</h2>
+<div class="packs"><div><b>A</b>400 g <strong>2,40</strong></div><div><b>B</b>1 kg <strong>5,00</strong></div></div>
+<h3>¿Cuánta avena necesitas?</h3><div class="targets" role="group" aria-label="¿Cuánta avena necesitas?">
+<button type="button" data-mix="2 × A" data-price="4,80" aria-pressed="false" hidden disabled>800 g</button>
+<button type="button" data-mix="1 × B" data-price="5,00" aria-pressed="false" hidden disabled>1000 g</button>
+<button type="button" data-mix="1 × A + 1 × B" data-price="7,40" aria-pressed="true" disabled>1400 g</button>
+<button type="button" data-mix="2 × A + 1 × B" data-price="9,80" aria-pressed="false" hidden disabled>1800 g</button>
+</div><div class="receipt" role="status" aria-live="polite" aria-atomic="true"><span>Total más bajo</span>
+<div><b>1 × A + 1 × B</b><strong>7,40</strong></div></div></section>
+<section><h2>Del estante al carro</h2><ol>
+<li><h3>Apunta el producto</h3><p>Escribe el nombre para añadirlo. Tócalo para introducir una nota o el precio total de esa línea. Puedes dejar el precio en blanco. Si la lista está vacía, puedes probar un ejemplo.</p></li>
+<li><h3>Compara dos formatos</h3><p>Elige peso, volumen o unidades. Indica la cantidad que necesitas y el tamaño, la unidad y el precio de cada envase. La bolsa de avena de 1 kg sale mejor por gramo. Para 1400 g, una bolsa de cada tamaño suma 7,40.</p></li>
+<li><h3>Revisa el carro</h3><p>Añade la combinación a la lista. Marca los productos al meterlos en el carro. Fija un límite y comprueba cuánto suman los artículos marcados con precio.</p></li>
+<li><h3>Reutiliza la lista</h3><p>Se guarda en tu móvil. Puedes compartir una copia de texto o desmarcar todos los productos y actualizar los precios en tu próxima compra.</p></li>
+</ol></section><section class="faq"><h2>Preguntas frecuentes</h2>
+<details><summary>¿Por qué el subtotal no coincide con el tique?</summary><p>Revisa si hay artículos sin precio o sin marcar. Usa una sola moneda. Los impuestos y descuentos no se aplican automáticamente.</p></details>
+<details><summary>¿Y si dos combinaciones cuestan lo mismo?</summary><p>Se elige primero la que deja menos sobrante y después la que requiere menos envases. El cálculo presupone existencias suficientes y un precio fijo por envase de cada tamaño.</p></details>
+<details><summary>¿Por qué no puedo hacer la comparación?</summary><p>Usa el mismo tipo de medida para ambos formatos y la cantidad deseada. Escribe números positivos sin separador de miles, con hasta dos decimales para precios y tres para peso o volumen. Usa unidades enteras. Reduce la cantidad si con un solo formato se necesitarían más de 9999 envases.</p></details>
+<details><summary>¿Podemos editar la misma lista entre dos personas?</summary><p>Compartes una copia de la lista en ese momento. Los cambios posteriores se quedan en tu móvil. Revisa el texto antes de enviarlo. Guarda una copia antes de eliminar la app o cambiar de móvil.</p></details>
+</section>
+</div>
+<aside><h2>Contacta con AstroBridge</h2><p>Indica la versión de la app, el sistema operativo y el problema. Usa precios de ejemplo y omite los datos personales.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/privacy.html?lang=es" class="cross"><b>Política de privacidad</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="fr" lang="fr" data-label="Langue" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>Les courses avec AstroBasket</h1><p>Comparez deux formats en rayon. Trouvez la combinaison la moins chère pour la quantité voulue et suivez vos dépenses au fil des courses.</p></div></div>
+<div class="deck"><div>
+<section class="demo"><h2>Avoine · Exemple</h2>
+<div class="packs"><div><b>A</b>400 g <strong>2,40</strong></div><div><b>B</b>1 kg <strong>5,00</strong></div></div>
+<h3>Quelle quantité vous faut-il ?</h3><div class="targets" role="group" aria-label="Quelle quantité vous faut-il ?">
+<button type="button" data-mix="2 × A" data-price="4,80" aria-pressed="false" hidden disabled>800 g</button>
+<button type="button" data-mix="1 × B" data-price="5,00" aria-pressed="false" hidden disabled>1000 g</button>
+<button type="button" data-mix="1 × A + 1 × B" data-price="7,40" aria-pressed="true" disabled>1400 g</button>
+<button type="button" data-mix="2 × A + 1 × B" data-price="9,80" aria-pressed="false" hidden disabled>1800 g</button>
+</div><div class="receipt" role="status" aria-live="polite" aria-atomic="true"><span>Total le plus bas</span>
+<div><b>1 × A + 1 × B</b><strong>7,40</strong></div></div></section>
+<section><h2>Du rayon au panier</h2><ol>
+<li><h3>Notez un produit</h3><p>Saisissez son nom, puis touchez-le pour ajouter une note ou le prix total de la ligne. Le prix est facultatif. Si la liste est vide, vous pouvez essayer un exemple.</p></li>
+<li><h3>Comparez deux formats</h3><p>Choisissez le poids, le volume ou le nombre de pièces. Indiquez votre besoin, puis la quantité, l’unité et le prix de chaque paquet. L’avoine coûte moins cher au gramme en paquet de 1 kg. Pour 1 400 g, un paquet de chaque format revient à 7,40.</p></li>
+<li><h3>Faites le point</h3><p>Ajoutez la combinaison à la liste et cochez les produits au fur et à mesure. Fixez un budget pour voir la part consommée par les produits cochés dont le prix est renseigné.</p></li>
+<li><h3>Gardez votre liste</h3><p>Elle s’enregistre sur le téléphone. Partagez une copie en texte ou décochez tous les articles pour les prochaines courses. Pensez à actualiser les prix.</p></li>
+</ol></section><section class="faq"><h2>Questions fréquentes</h2>
+<details><summary>Pourquoi le sous-total diffère-t-il du ticket ?</summary><p>Vérifiez les prix manquants et les articles à cocher. Gardez la même devise partout. Les taxes et les remises ne sont pas appliquées automatiquement.</p></details>
+<details><summary>Et si deux combinaisons ont le même prix ?</summary><p>AstroBasket privilégie le plus petit surplus, puis le moins de paquets. Le calcul suppose un stock suffisant et un prix fixe par paquet pour chaque format.</p></details>
+<details><summary>Pourquoi la comparaison ne fonctionne-t-elle pas ?</summary><p>Utilisez le même type de mesure pour les deux formats et la quantité voulue. Saisissez des nombres positifs sans séparateur de milliers. Limitez les prix à deux décimales et les poids ou volumes à trois. Les pièces se comptent en nombres entiers. Réduisez la quantité si l’un des formats nécessite à lui seul plus de 9 999 paquets.</p></details>
+<details><summary>Peut-on modifier la liste à deux ?</summary><p>Vous partagez une copie ponctuelle. Les modifications suivantes restent sur votre téléphone. Vérifiez le texte avant l’envoi et conservez une copie avant de changer d’appareil ou de supprimer l’app.</p></details>
+</section>
+</div>
+<aside><h2>Contacter AstroBridge</h2><p>Indiquez la version de l’app, le système et le problème rencontré. Utilisez des prix fictifs et évitez les données personnelles.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/privacy.html?lang=fr" class="cross"><b>Politique de confidentialité</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="de" lang="de" data-label="Sprache" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>Einkaufen mit AstroBasket</h1><p>Vergleiche zwei Packungsgrößen direkt am Regal. Finde die günstigste Kombination für deinen Bedarf und behalte die Ausgaben beim Einkaufen im Blick.</p></div></div>
+<div class="deck"><div>
+<section class="demo"><h2>Haferflocken · Beispiel</h2>
+<div class="packs"><div><b>A</b>400 g <strong>2,40</strong></div><div><b>B</b>1 kg <strong>5,00</strong></div></div>
+<h3>Wie viel brauchst du?</h3><div class="targets" role="group" aria-label="Wie viel brauchst du?">
+<button type="button" data-mix="2 × A" data-price="4,80" aria-pressed="false" hidden disabled>800 g</button>
+<button type="button" data-mix="1 × B" data-price="5,00" aria-pressed="false" hidden disabled>1000 g</button>
+<button type="button" data-mix="1 × A + 1 × B" data-price="7,40" aria-pressed="true" disabled>1400 g</button>
+<button type="button" data-mix="2 × A + 1 × B" data-price="9,80" aria-pressed="false" hidden disabled>1800 g</button>
+</div><div class="receipt" role="status" aria-live="polite" aria-atomic="true"><span>Günstigste Kombination</span>
+<div><b>1 × A + 1 × B</b><strong>7,40</strong></div></div></section>
+<section><h2>Vom Regal in den Wagen</h2><ol>
+<li><h3>Artikel eintragen</h3><p>Gib den Namen ein. Tippe darauf, um eine Notiz oder den Gesamtpreis für diesen Eintrag zu ergänzen. Du kannst den Preis offenlassen. Bei leerer Liste kannst du ein Beispiel ausprobieren.</p></li>
+<li><h3>Zwei Packungen vergleichen</h3><p>Wähle Gewicht, Volumen oder Stückzahl. Gib deinen Bedarf sowie Menge, Einheit und Preis pro Packung ein. Die Kilopackung Haferflocken ist pro Gramm günstiger. Für 1.400 g kostet je eine Packung beider Größen zusammen 7,40.</p></li>
+<li><h3>Wagen prüfen</h3><p>Übernimm die Kombination in deine Liste und hake ab, was im Wagen liegt. Lege ein Limit fest, um zu sehen, wie viel davon die abgehakten Artikel mit Preisangabe verbrauchen.</p></li>
+<li><h3>Liste erneut nutzen</h3><p>Deine Liste wird auf dem Gerät gespeichert. Teile eine Textkopie oder entferne alle Häkchen für den nächsten Einkauf. Passe die Preise bei Bedarf an.</p></li>
+</ol></section><section class="faq"><h2>Häufige Fragen</h2>
+<details><summary>Warum weicht die Zwischensumme vom Kassenbon ab?</summary><p>Prüfe, ob Preise oder Häkchen fehlen. Verwende dieselbe Währung für alle Beträge. Steuern und Rabatte werden nicht automatisch eingerechnet.</p></details>
+<details><summary>Was passiert bei gleichem Gesamtpreis?</summary><p>Zuerst gewinnt die Kombination mit dem geringeren Überschuss, dann die mit weniger Packungen. Die Berechnung setzt genügend Vorrat und einen festen Preis je Packungsgröße voraus.</p></details>
+<details><summary>Warum klappt der Vergleich nicht?</summary><p>Wähle für beide Packungen und den Bedarf dieselbe Messart. Gib positive Zahlen ohne Tausendertrennzeichen ein. Preise dürfen bis zu zwei Nachkommastellen haben, Gewichte und Volumen bis zu drei. Stückzahlen müssen ganzzahlig sein. Senke den Bedarf, falls du von einer Sorte allein mehr als 9.999 Packungen bräuchtest.</p></details>
+<details><summary>Können zwei Personen die Liste bearbeiten?</summary><p>Du teilst eine Momentaufnahme. Spätere Änderungen bleiben auf deinem Gerät. Prüfe den Text vor dem Senden und sichere eine Kopie, bevor du die App löschst oder das Gerät wechselst.</p></details>
+</section>
+</div>
+<aside><h2>Kontakt zu AstroBridge</h2><p>Nenne uns App-Version und Betriebssystem und beschreibe das Problem. Verwende Beispielpreise und lass persönliche Angaben weg.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/privacy.html?lang=de" class="cross"><b>Datenschutzerklärung</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="ja" lang="ja" data-label="言語" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>AstroBasket の使い方</h1><p>売り場で2種類のパックを比べて、必要な量を安く買える組み合わせを調べましょう。カゴに入れた商品の小計も確認できます。</p></div></div>
+<div class="deck"><div>
+<section class="demo"><h2>オートミールの例</h2>
+<div class="packs"><div><b>A</b>400 g <strong>2.40</strong></div><div><b>B</b>1 kg <strong>5.00</strong></div></div>
+<h3>どのくらい必要ですか？</h3><div class="targets" role="group" aria-label="どのくらい必要ですか？">
+<button type="button" data-mix="2 × A" data-price="4.80" aria-pressed="false" hidden disabled>800 g</button>
+<button type="button" data-mix="1 × B" data-price="5.00" aria-pressed="false" hidden disabled>1000 g</button>
+<button type="button" data-mix="1 × A + 1 × B" data-price="7.40" aria-pressed="true" disabled>1400 g</button>
+<button type="button" data-mix="2 × A + 1 × B" data-price="9.80" aria-pressed="false" hidden disabled>1800 g</button>
+</div><div class="receipt" role="status" aria-live="polite" aria-atomic="true"><span>最も安い合計金額</span>
+<div><b>1 × A + 1 × B</b><strong>7.40</strong></div></div></section>
+<section><h2>買い物の流れ</h2><ol>
+<li><h3>品名を追加</h3><p>品名を入力して追加します。品名をタップすると、メモとその行の合計金額を入力できます。価格は空欄でもかまいません。リストが空のときはサンプルも試せます。</p></li>
+<li><h3>2種類のパックを比較</h3><p>重さ、容量、個数から選び、必要な量と各パックの内容量、単位、価格を入力します。上の例では1 kg入りのほうがグラム単価は安く、1,400 gなら1袋ずつ買うと合計7.40です。</p></li>
+<li><h3>カゴの小計を確認</h3><p>組み合わせをリストに追加し、商品をカゴに入れるたびにチェックします。予算を設定すると、チェック済みで価格を入力した商品の小計と比べられます。</p></li>
+<li><h3>次の買い物でも活用</h3><p>リストは端末に自動保存されます。テキストで共有したり、チェックをすべて外して再利用したりできます。価格が変わったら更新してください。</p></li>
+</ol></section><section class="faq"><h2>よくある質問</h2>
+<details><summary>レシートと小計が違うのはなぜですか？</summary><p>価格の入力漏れやチェック漏れがないか確認してください。金額は同じ通貨で入力します。税金や割引は自動計算されません。</p></details>
+<details><summary>合計金額が同じ場合はどうなりますか？</summary><p>余りが少ない組み合わせを優先し、それも同じならパック数が少ないほうを選びます。在庫は十分にあり、同じ規格のパックは何個買っても同じ単価として計算します。</p></details>
+<details><summary>比較できないときはどうしますか？</summary><p>必要量と両方のパックで測定の種類をそろえ、桁区切りのない正の数を入力してください。価格は小数点以下2桁まで、重さと容量は3桁まで、個数は整数です。どちらか一方だけで9,999パックを超える場合は必要量を減らしてください。</p></details>
+<details><summary>2人で同じリストを編集できますか？</summary><p>共有できるのはその時点のコピーです。共有後の変更は端末に残ります。送信前に内容を確認し、機種変更やアプリの削除前に必要なコピーを残してください。</p></details>
+</section>
+</div>
+<aside><h2>AstroBridgeへのお問い合わせ</h2><p>アプリのバージョン、OS、問題の内容をお知らせください。価格は架空の例を使い、個人情報は記載しないでください。</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/privacy.html?lang=ja" class="cross"><b>プライバシーポリシー</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="ko" lang="ko" data-label="언어" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>AstroBasket으로 장보기</h1><p>매장에서 두 가지 포장을 비교하세요. 필요한 양을 가장 저렴하게 사는 조합을 찾고 물건을 담을 때마다 소계를 확인할 수 있어요.</p></div></div>
+<div class="deck"><div>
+<section class="demo"><h2>오트밀 예시</h2>
+<div class="packs"><div><b>A</b>400 g <strong>2.40</strong></div><div><b>B</b>1 kg <strong>5.00</strong></div></div>
+<h3>얼마나 필요한가요?</h3><div class="targets" role="group" aria-label="얼마나 필요한가요?">
+<button type="button" data-mix="2 × A" data-price="4.80" aria-pressed="false" hidden disabled>800 g</button>
+<button type="button" data-mix="1 × B" data-price="5.00" aria-pressed="false" hidden disabled>1000 g</button>
+<button type="button" data-mix="1 × A + 1 × B" data-price="7.40" aria-pressed="true" disabled>1400 g</button>
+<button type="button" data-mix="2 × A + 1 × B" data-price="9.80" aria-pressed="false" hidden disabled>1800 g</button>
+</div><div class="receipt" role="status" aria-live="polite" aria-atomic="true"><span>가장 낮은 총액</span>
+<div><b>1 × A + 1 × B</b><strong>7.40</strong></div></div></section>
+<section><h2>매대에서 장바구니까지</h2><ol>
+<li><h3>품목 추가하기</h3><p>상품명을 입력해 추가하세요. 이름을 누르면 메모나 해당 항목의 총액을 입력할 수 있습니다. 가격은 비워 둬도 됩니다. 빈 목록에서는 예시도 사용해 볼 수 있어요.</p></li>
+<li><h3>두 가지 포장 비교하기</h3><p>무게, 부피, 개수 중에서 선택하고 필요한 양을 입력하세요. 각 포장의 내용량, 단위, 가격을 적습니다. 위 예시에서는 1kg짜리의 g당 가격이 더 저렴해요. 1,400g을 사려면 한 봉지씩 사는 것이 가장 저렴하고 총액은 7.40입니다.</p></li>
+<li><h3>장바구니 확인하기</h3><p>조합을 목록에 추가하고 카트에 담은 물건을 체크하세요. 예산을 설정하면 체크한 상품 중 가격을 입력한 항목의 소계와 비교할 수 있어요.</p></li>
+<li><h3>다시 사용하기</h3><p>목록은 휴대폰에 자동 저장됩니다. 텍스트로 공유하거나 체크를 모두 해제한 뒤 다음 장보기 때 바뀐 가격만 수정하세요.</p></li>
+</ol></section><section class="faq"><h2>자주 묻는 질문</h2>
+<details><summary>소계와 영수증 금액이 다른 이유는 무엇인가요?</summary><p>가격이나 체크 표시가 빠진 품목이 있는지 확인하세요. 모든 금액은 같은 통화로 입력하세요. 세금과 할인은 자동으로 반영되지 않습니다.</p></details>
+<details><summary>총액이 같은 조합이 여러 개면 어떻게 되나요?</summary><p>남는 양이 적은 조합을 먼저 고르고 그다음에는 포장 수가 적은 조합을 고릅니다. 각 포장 가격이 일정하고 재고가 충분하다고 가정합니다.</p></details>
+<details><summary>가격을 비교할 수 없을 때는 어떻게 하나요?</summary><p>필요한 양과 두 포장의 측정 종류를 통일하고 천 단위 구분 기호 없이 양수를 입력하세요. 가격은 소수점 이하 두 자리까지, 무게와 부피는 세 자리까지 입력하며 개수는 정수만 가능합니다. 어느 한 종류만으로 9,999개를 초과해야 한다면 필요한 양을 줄여 주세요.</p></details>
+<details><summary>둘이서 같은 목록을 편집할 수 있나요?</summary><p>공유 시점의 사본만 전송됩니다. 이후 수정 사항은 내 휴대폰에만 남습니다. 보내기 전에 내용을 확인하고 앱을 삭제하거나 휴대폰을 바꾸기 전에 사본을 보관하세요.</p></details>
+</section>
+</div>
+<aside><h2>AstroBridge에 문의하기</h2><p>앱 버전과 운영체제, 발생한 문제를 알려 주세요. 예시 가격을 사용하고 개인정보는 제외해 주세요.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/privacy.html?lang=ko" class="cross"><b>개인정보 처리방침</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+</main><footer><span>© 2026 AstroBridge Technology Limited</span>
+<a href="https://www.astrochannel.one/astrobasket/privacy.html" data-link="https://www.astrochannel.one/astrobasket/privacy.html">Privacy policy</a></footer>
+<script>(()=>{
+  const picker=document.querySelector('select');
+  const panels=[...document.querySelectorAll('article[lang]')];
+  const supported=panels.map(p=>p.dataset.key);
+  function lang(){
+    const urlValue=new URL(location.href).searchParams.get('lang');
+    return [urlValue,...(navigator.languages || []),navigator.language]
+      .filter(Boolean).map(tag=>tag.toLowerCase().split(/[-_]/)[0])
+      .find(k=>supported.includes(k)) || 'en';
+  }
+  function render(key){
+    const selected=panels.find(p=>p.dataset.key===key);
+    if(!selected)return;
+    panels.forEach(p=>{p.hidden=p!==selected});
+    picker.value=key;
+    picker.setAttribute('aria-label',selected.dataset.label);
+    document.documentElement.lang=selected.lang;
+    document.title=selected.querySelector('h1').textContent+' · AstroBasket';
+    document.querySelector('meta[name="description"]').content=selected.querySelector('.hero p').textContent;
+    document.querySelectorAll('[data-link]').forEach(a=>a.setAttribute('href',a.dataset.link+'?lang='+key));
+    document.querySelector('footer a').textContent=selected.querySelector('.cross b').textContent;
+  }
+  document.querySelectorAll('.demo').forEach(demo=>{
+    const choices=[...demo.querySelectorAll('button')];
+    choices.forEach(b=>{
+      b.hidden=false;
+      b.disabled=false;
+      b.addEventListener('click',()=>{
+        for(const choice of choices) choice.setAttribute('aria-pressed',String(choice===b));
+        demo.querySelector('.receipt b').textContent=b.dataset.mix;
+        demo.querySelector('.receipt strong').textContent=b.dataset.price;
+      });
+    });
+  });
+  render(lang());
+  picker.hidden=false;
+  picker.addEventListener('change',()=>{
+    render(picker.value);
+    if(location.protocol==='https:'||location.protocol==='http:'){
+      const url=new URL(location.href);url.searchParams.set('lang',picker.value);
+      try{history.replaceState(null,'',url.href)}catch{}
+    }
+  });
+})();
+</script>
+</body></html>

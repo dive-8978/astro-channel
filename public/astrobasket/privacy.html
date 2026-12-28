@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fcf9f2">
+<meta name="description" content="AstroBasket keeps your shopping list on your phone. AstroBridge does not receive your list or your calculations.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5eScTo/eAOwziL+UIUSVn+2m9YaY3aumeqUu2o8SMjY='; style-src 'sha256-Stxctr9uqmUmcfCJLga/FCTaT6Tg8y+JgLG0j5EYABY='; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20width%3D%221024%22%20height%3D%221024%22%20viewBox%3D%220%200%20640%20640%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22paper%22%20x2%3D%22.3%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23EAFFA9%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23B8ED64%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bag%22%20x2%3D%22.5%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2312795B%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230B4239%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22fruit%22%20x2%3D%22.6%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23FF9467%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FA5032%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bread%22%20x2%3D%22.8%22%20y2%3D%22.5%22%3E%3Cstop%20stop-color%3D%22%23FFDF87%22%2F%3E%3Cstop%20offset%3D%22.75%22%20stop-color%3D%22%23F7AC43%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23E38C25%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22640%22%20fill%3D%22url%28%23paper%29%22%2F%3E%3Cg%20transform%3D%22translate%28320%20329%29%20scale%281.12%29%20translate%28-320%20-250%29%22%3E%3Cg%20transform%3D%22rotate%28-6%20320%20260%29%22%3E%0A%3Cpath%20d%3D%22M124%20219Q110%20185%20158%20184H486Q526%20184%20514%20220L481%20337H155Z%22%20fill%3D%22%23072F2A%22%2F%3E%0A%3Cpath%20d%3D%22M289%20251C274%20157%20287%2067%20335%2036C360%2067%20372%20153%20323%20245%22%20fill%3D%22%2374BE51%22%2F%3E%0A%3Cpath%20d%3D%22M302%20230C299%20137%20355%2053%20446%2052C443%20129%20401%20200%20302%20230%22%20fill%3D%22%23229961%22%2F%3E%0A%3Cpath%20d%3D%22M356%20168C369%20124%20432%2072%20494%2092C464%20144%20420%20166%20356%20168%22%20fill%3D%22%23A3DB57%22%2F%3E%0A%3Cg%20transform%3D%22rotate%28-21%20212%20188%29%22%3E%3Crect%20x%3D%22159%22%20y%3D%2214%22%20width%3D%22109%22%20height%3D%22319%22%20rx%3D%2254.5%22%20fill%3D%22url%28%23bread%29%22%2F%3E%0A%20%3Cpath%20d%3D%22M159%2080Q208%2084%20228%2050Q183%2049%20159%2065ZM159%20137Q216%20134%20235%2099Q177%20103%20159%20121ZM159%20196Q214%20192%20235%20156Q185%20158%20159%20179%22%20fill%3D%22%23FFE9B5%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%22413%22%20cy%3D%22212%22%20r%3D%2286%22%20fill%3D%22url%28%23fruit%29%22%2F%3E%0A%3Cpath%20d%3D%22M406%20143Q426%2091%20482%20119Q463%20153%20406%20143M411%20145Q364%20147%20352%20113Q391%20101%20411%20145%22%20fill%3D%22%2312503D%22%2F%3E%0A%3Cpath%20d%3D%22M444%20163Q459%20166%20462%20182%22%20stroke%3D%22%23FFD1AD%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%0A%3Cpath%20d%3D%22M127%20231H512L477%20408Q469%20455%20425%20455H217Q170%20455%20163%20414Z%22%20fill%3D%22url%28%23bag%29%22%2F%3E%0A%3Cpath%20d%3D%22M130%20244H510L505%20274H135Z%22%20fill%3D%22%23082F28%22%2F%3E%0A%3Crect%20x%3D%22103%22%20y%3D%22199%22%20width%3D%22434%22%20height%3D%2257%22%20rx%3D%2228.5%22%20fill%3D%22%2312775B%22%2F%3E%0A%3Cpath%20d%3D%22M254%20346L300%20390L391%20304%22%20fill%3D%22none%22%20stroke%3D%22%23DCF993%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%2240%22%2F%3E%0A%3C%2Fg%3E%3Cpath%20fill%3D%22%230A5845%22%20transform%3D%22translate%28539%20101%29%20scale%281%29%22%20d%3D%22M0%20-34%20Q4%20-4%2034%200%20Q4%204%200%2034%20Q-4%204%20-34%200%20Q-4%20-4%200%20-34Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="canonical" href="https://www.astrochannel.one/astrobasket/privacy.html">
+<title>Privacy policy · AstroBasket</title>
+<style>:root{color-scheme:light;--paper:#fcf9f2;--ink:#103d34;--text:#425951;--leaf:#09684d;--lime:#d8f688;--coral:#ff825b;--line:#d8e2d7}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);margin:0;overflow-wrap:anywhere}
+:lang(ko){word-break:keep-all}
+a{text-underline-offset:.22em;color:var(--leaf)}
+a:hover{text-decoration-thickness:2px}
+button,select{background:white;font:inherit;color:var(--ink);border-radius:12px;border:1px solid #b1c7b8;cursor:pointer;min-height:44px;padding:6px 12px}
+button{font-weight:630;font-variant-numeric:tabular-nums}
+button:hover{background:#edf3e8}
+button[aria-pressed=true]{color:white;background:var(--leaf);border-color:var(--leaf)}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:4px}
+nav,main,footer{width:min(1000px,calc(100% - 64px));margin:auto}
+nav,.brand,footer,.receipt>div,.cross{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{padding:20px 0}
+.brand{text-decoration:none;color:var(--ink);font-size:1.4rem;letter-spacing:-.045em}
+.brand img{border-radius:12px}
+h1,h2,h3,p{margin:0}
+p{margin-top:7px;line-height:1.65;color:var(--text)}
+h1,h2,h3,summary{line-height:1.25;font-weight:720;text-wrap:balance;letter-spacing:-.022em}
+h1{font-size:clamp(2rem,4.5vw,3.15rem);letter-spacing:-.04em;line-height:1.12;margin:12px 0}
+h2{font-size:1.35rem}
+h3,summary{font-size:1.07rem}
+:lang(zh),:lang(ja){letter-spacing:normal}
+.hero{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 27%;background:radial-gradient(circle at 82% 65%,#19634f,transparent 36%),var(--ink);color:#fffef6;border-radius:30px;padding:clamp(26px,4vw,44px);gap:12px}
+.hero span{color:var(--lime);font-size:.9rem;font-weight:650}
+.hero p{font-size:1.07rem;line-height:1.55;max-width:37rem;color:#f5fbf0}
+.hero::after{content:"";aspect-ratio:640/520;width:100%;background:url("data:image/svg+xml,%3Csvg%20width%3D%22640%22%20height%3D%22520%22%20viewBox%3D%220%200%20640%20520%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22paper%22%20x2%3D%22.3%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23EAFFA9%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23B8ED64%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bag%22%20x2%3D%22.5%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2312795B%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230B4239%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22fruit%22%20x2%3D%22.6%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23FF9467%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FA5032%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bread%22%20x2%3D%22.8%22%20y2%3D%22.5%22%3E%3Cstop%20stop-color%3D%22%23FFDF87%22%2F%3E%3Cstop%20offset%3D%22.75%22%20stop-color%3D%22%23F7AC43%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23E38C25%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%3Cellipse%20cx%3D%22312%22%20cy%3D%22463%22%20rx%3D%22200%22%20ry%3D%2221%22%20fill%3D%22%23052F29%22%20opacity%3D%22.38%22%2F%3E%3Cg%20transform%3D%22rotate%28-6%20320%20260%29%22%3E%0A%3Cpath%20d%3D%22M124%20219Q110%20185%20158%20184H486Q526%20184%20514%20220L481%20337H155Z%22%20fill%3D%22%23072F2A%22%2F%3E%0A%3Cpath%20d%3D%22M289%20251C274%20157%20287%2067%20335%2036C360%2067%20372%20153%20323%20245%22%20fill%3D%22%2374BE51%22%2F%3E%0A%3Cpath%20d%3D%22M302%20230C299%20137%20355%2053%20446%2052C443%20129%20401%20200%20302%20230%22%20fill%3D%22%23229961%22%2F%3E%0A%3Cpath%20d%3D%22M356%20168C369%20124%20432%2072%20494%2092C464%20144%20420%20166%20356%20168%22%20fill%3D%22%23A3DB57%22%2F%3E%0A%3Cg%20transform%3D%22rotate%28-21%20212%20188%29%22%3E%3Crect%20x%3D%22159%22%20y%3D%2214%22%20width%3D%22109%22%20height%3D%22319%22%20rx%3D%2254.5%22%20fill%3D%22url%28%23bread%29%22%2F%3E%0A%20%3Cpath%20d%3D%22M159%2080Q208%2084%20228%2050Q183%2049%20159%2065ZM159%20137Q216%20134%20235%2099Q177%20103%20159%20121ZM159%20196Q214%20192%20235%20156Q185%20158%20159%20179%22%20fill%3D%22%23FFE9B5%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%22413%22%20cy%3D%22212%22%20r%3D%2286%22%20fill%3D%22url%28%23fruit%29%22%2F%3E%0A%3Cpath%20d%3D%22M406%20143Q426%2091%20482%20119Q463%20153%20406%20143M411%20145Q364%20147%20352%20113Q391%20101%20411%20145%22%20fill%3D%22%2312503D%22%2F%3E%0A%3Cpath%20d%3D%22M444%20163Q459%20166%20462%20182%22%20stroke%3D%22%23FFD1AD%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%0A%3Cpath%20d%3D%22M127%20231H512L477%20408Q469%20455%20425%20455H217Q170%20455%20163%20414Z%22%20fill%3D%22%23F7F5D8%22%2F%3E%0A%3Cpath%20d%3D%22M130%20244H510L505%20274H135Z%22%20fill%3D%22%23DFDCAA%22%2F%3E%0A%3Crect%20x%3D%22103%22%20y%3D%22199%22%20width%3D%22434%22%20height%3D%2257%22%20rx%3D%2228.5%22%20fill%3D%22%23DBF782%22%2F%3E%0A%3Cpath%20d%3D%22M254%20346L300%20390L391%20304%22%20fill%3D%22none%22%20stroke%3D%22%2312775B%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%2240%22%2F%3E%0A%3C%2Fg%3E%3Cpath%20fill%3D%22%23F7FEBC%22%20transform%3D%22translate%2876%20167%29%20scale%281%29%22%20d%3D%22M0%20-34%20Q4%20-4%2034%200%20Q4%204%200%2034%20Q-4%204%20-34%200%20Q-4%20-4%200%20-34Z%22%2F%3E%3Cpath%20fill%3D%22%23FFCD8B%22%20transform%3D%22translate%28527%2062%29%20scale%280.6764705882352942%29%22%20d%3D%22M0%20-34%20Q4%20-4%2034%200%20Q4%204%200%2034%20Q-4%204%20-34%200%20Q-4%20-4%200%20-34Z%22%2F%3E%3Cpath%20fill%3D%22%23DAFA7B%22%20transform%3D%22translate%28556%20367%29%20scale%281.3529411764705883%29%22%20d%3D%22M0%20-34%20Q4%20-4%2034%200%20Q4%204%200%2034%20Q-4%204%20-34%200%20Q-4%20-4%200%20-34Z%22%2F%3E%3Ccircle%20cx%3D%22126%22%20cy%3D%22372%22%20r%3D%2210%22%20fill%3D%22%23FF9C70%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat}
+.deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,31%);align-items:start;gap:24px;margin-top:24px}
+section,aside{background:white;border:1px solid var(--line);padding:clamp(22px,3vw,32px);border-radius:24px;min-width:0}
+section+section{margin-top:20px}
+.demo h3{font-weight:610;font-size:1rem}
+.packs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.packs>div{background:#f2f6ef;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:9px;padding:12px 14px;font-variant-numeric:tabular-nums}
+.packs b{background:#ffae8e;border-radius:50%;flex:0 0 30px;height:30px;display:grid;place-items:center}
+.packs>div+div b{background:var(--lime)}
+.packs strong{margin-left:auto;font-size:1.1rem}
+.targets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 19px}
+.receipt{padding-top:16px;border-top:1px dashed #a8bdae}
+.receipt span{color:var(--text);font-size:.94rem}
+.receipt strong{font-variant-numeric:tabular-nums;font-size:1.82rem;letter-spacing:-.04em;line-height:1.08}
+.receipt b{font-size:1.14rem;line-height:1.4}
+ol{list-style:none;margin:0;padding:0;counter-reset:step}
+li{position:relative;counter-increment:step;padding-left:47px;margin-top:26px}
+li::before{display:grid;place-items:center;position:absolute;left:0;top:-4px;content:counter(step);width:32px;height:32px;border-radius:50%;background:var(--lime);font-weight:700}
+.policy+.policy{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.policy h2{font-size:1.18rem}
+aside{padding:24px;background:#edf4dc;border-color:#dbe6c2}
+aside p,aside a{font-size:.96rem}
+aside h2{font-size:1.15rem}
+aside a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:620}
+aside a{max-width:100%}
+.cross{width:100%;border-top:1px solid #c3d6b6;text-decoration:none;line-height:1.3;padding-top:12px;margin-top:12px}
+.cross:hover{text-decoration:underline}
+.cross span{font-size:1.24rem}
+.faq{padding-bottom:12px}
+details:first-of-type{margin-top:7px}
+details+details{border-top:1px solid var(--line)}
+summary{position:relative;list-style:none;padding:19px 32px 19px 0;min-height:48px;cursor:pointer;font-weight:620}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:3px;top:14px;font-size:1.42rem;color:var(--leaf);font-weight:490}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 18px}
+footer{font-size:.89rem;flex-wrap:wrap;color:var(--text);padding:24px 0 42px}
+@media(max-width:880px){nav,main,footer{width:calc(100% - 40px)}.deck{gap:16px;margin-top:16px}.targets button{padding:5px}.packs>div{padding:10px;gap:6px}.packs strong{flex-basis:100%}.packs b{height:26px;flex-basis:26px}}
+@media(max-width:770px){.deck{grid-template-columns:minmax(0,1fr)}.packs strong{flex-basis:auto}.packs>div{padding:12px;gap:10px}.hero{border-radius:24px}section+section{margin-top:16px}}
+@media(max-width:540px){nav,main,footer{width:calc(100% - 28px)}nav{padding:14px 0;gap:6px}.brand{font-size:1.12rem;gap:7px}.brand img{width:36px;height:36px;border-radius:10px}select{max-width:110px;font-size:.94rem;padding:6px}.hero{display:block;position:relative;padding:21px;background:var(--ink)}.hero::after{position:absolute;right:12px;top:10px;width:64px}.hero span{display:flex;align-items:center;min-height:40px;line-height:1.4;margin-right:49px;font-size:.82rem}.hero p{font-size:1rem}.hero h1{font-size:1.83rem;margin:9px 0}.deck{margin-top:14px;gap:14px}section,aside{padding:20px;border-radius:20px}h2{font-size:1.24rem}.packs{gap:8px;margin:16px 0}.packs>div{padding:11px;gap:5px 9px}.packs strong{flex-basis:100%;font-size:1.28rem}.targets{grid-template-columns:repeat(2,minmax(0,1fr))}li{padding-left:35px}li::before{top:-2px;width:26px;height:26px;font-size:.91rem}footer{gap:5px;padding:18px 0 26px}}
+@media(max-width:350px){.brand{font-size:.97rem}.brand img{width:31px;height:31px}.packs>div{padding:9px;gap:6px}.packs{font-size:.93rem}select{max-width:99px}.receipt b{font-size:1rem}.receipt strong{font-size:1.55rem}}
+@media print{.hero{display:block;background:none;color:var(--ink);padding:10px 0}.hero::after,select,footer,.cross,.targets button[aria-pressed=false]{display:none}.hero p,.hero span{color:var(--ink)}.deck{display:block}aside{margin-top:12px}.policy,li,details,.demo{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><nav>
+<a href="https://www.astrochannel.one/astrobasket/support.html" data-link="https://www.astrochannel.one/astrobasket/support.html" class="brand"><img width="44" height="44" alt="" src="data:image/svg+xml,%3Csvg%20width%3D%221024%22%20height%3D%221024%22%20viewBox%3D%220%200%20640%20640%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22paper%22%20x2%3D%22.3%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23EAFFA9%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23B8ED64%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bag%22%20x2%3D%22.5%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2312795B%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230B4239%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22fruit%22%20x2%3D%22.6%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23FF9467%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FA5032%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22bread%22%20x2%3D%22.8%22%20y2%3D%22.5%22%3E%3Cstop%20stop-color%3D%22%23FFDF87%22%2F%3E%3Cstop%20offset%3D%22.75%22%20stop-color%3D%22%23F7AC43%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23E38C25%22%2F%3E%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22640%22%20fill%3D%22url%28%23paper%29%22%2F%3E%3Cg%20transform%3D%22translate%28320%20329%29%20scale%281.12%29%20translate%28-320%20-250%29%22%3E%3Cg%20transform%3D%22rotate%28-6%20320%20260%29%22%3E%0A%3Cpath%20d%3D%22M124%20219Q110%20185%20158%20184H486Q526%20184%20514%20220L481%20337H155Z%22%20fill%3D%22%23072F2A%22%2F%3E%0A%3Cpath%20d%3D%22M289%20251C274%20157%20287%2067%20335%2036C360%2067%20372%20153%20323%20245%22%20fill%3D%22%2374BE51%22%2F%3E%0A%3Cpath%20d%3D%22M302%20230C299%20137%20355%2053%20446%2052C443%20129%20401%20200%20302%20230%22%20fill%3D%22%23229961%22%2F%3E%0A%3Cpath%20d%3D%22M356%20168C369%20124%20432%2072%20494%2092C464%20144%20420%20166%20356%20168%22%20fill%3D%22%23A3DB57%22%2F%3E%0A%3Cg%20transform%3D%22rotate%28-21%20212%20188%29%22%3E%3Crect%20x%3D%22159%22%20y%3D%2214%22%20width%3D%22109%22%20height%3D%22319%22%20rx%3D%2254.5%22%20fill%3D%22url%28%23bread%29%22%2F%3E%0A%20%3Cpath%20d%3D%22M159%2080Q208%2084%20228%2050Q183%2049%20159%2065ZM159%20137Q216%20134%20235%2099Q177%20103%20159%20121ZM159%20196Q214%20192%20235%20156Q185%20158%20159%20179%22%20fill%3D%22%23FFE9B5%22%2F%3E%0A%3C%2Fg%3E%0A%3Ccircle%20cx%3D%22413%22%20cy%3D%22212%22%20r%3D%2286%22%20fill%3D%22url%28%23fruit%29%22%2F%3E%0A%3Cpath%20d%3D%22M406%20143Q426%2091%20482%20119Q463%20153%20406%20143M411%20145Q364%20147%20352%20113Q391%20101%20411%20145%22%20fill%3D%22%2312503D%22%2F%3E%0A%3Cpath%20d%3D%22M444%20163Q459%20166%20462%20182%22%20stroke%3D%22%23FFD1AD%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%0A%3Cpath%20d%3D%22M127%20231H512L477%20408Q469%20455%20425%20455H217Q170%20455%20163%20414Z%22%20fill%3D%22url%28%23bag%29%22%2F%3E%0A%3Cpath%20d%3D%22M130%20244H510L505%20274H135Z%22%20fill%3D%22%23082F28%22%2F%3E%0A%3Crect%20x%3D%22103%22%20y%3D%22199%22%20width%3D%22434%22%20height%3D%2257%22%20rx%3D%2228.5%22%20fill%3D%22%2312775B%22%2F%3E%0A%3Cpath%20d%3D%22M254%20346L300%20390L391%20304%22%20fill%3D%22none%22%20stroke%3D%22%23DCF993%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%2240%22%2F%3E%0A%3C%2Fg%3E%3Cpath%20fill%3D%22%230A5845%22%20transform%3D%22translate%28539%20101%29%20scale%281%29%22%20d%3D%22M0%20-34%20Q4%20-4%2034%200%20Q4%204%200%2034%20Q-4%204%20-34%200%20Q-4%20-4%200%20-34Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"><b>AstroBasket</b></a>
+<select aria-label="Language" hidden>
+<option value="en" lang="en">English</option>
+<option value="zh" lang="zh-Hans">简体中文</option>
+<option value="es" lang="es">Español</option>
+<option value="fr" lang="fr">Français</option>
+<option value="de" lang="de">Deutsch</option>
+<option value="ja" lang="ja">日本語</option>
+<option value="ko" lang="ko">한국어</option>
+</select></nav></header><main>
+<article data-key="en" lang="en" data-label="Language">
+<div class="hero"><div><span>iPhone &amp; Android · 28 December 2026</span><h1>Privacy policy</h1><p>AstroBasket keeps your shopping list on your phone. AstroBridge does not receive your list or your calculations.</p></div></div>
+<div class="deck"><div>
+<section>
+<div class="policy"><h2>What this policy covers</h2><p>AstroBridge Technology Limited provides AstroBasket for iPhone and Android. This policy covers the mobile app and support requests.</p></div>
+<div class="policy"><h2>On your device</h2><p>The app uses the item names, notes, prices, check marks, quantities and spending limit you enter to display your list and calculate estimates locally. It saves the list in app storage protected by your operating system. Protect access to your phone with a device lock. On Android, a language you select in the app is saved locally.</p></div>
+<div class="policy"><h2>Collection and tracking</h2><p>The app sends no personal data to AstroBridge. It has no accounts, advertising, trackers, analytics tools or in-app purchases. We do not sell your data.</p></div>
+<div class="policy"><h2>Retention and deletion</h2><p>Your list stays on this device between visits. Remove items in the app, or fully delete the app and its data to remove the local list. There is no AstroBridge cloud copy to restore. Copies already shared must be deleted separately.</p></div>
+<div class="policy"><h2>Sharing and links</h2><p>When you choose to share, the system share sheet handles a text copy. The app and recipients you choose can receive and keep it. Opening a web link involves your browser and the website. These services and your device’s operating system apply their own privacy settings and policies.</p></div>
+<div class="policy"><h2>Email support</h2><p>If you write to us, we receive your email address and message through our email provider to answer your request. Please omit private shopping details and passwords. To ask about a message or request its deletion, use the contact below.</p></div>
+</section>
+</div>
+<aside><h2>Contact AstroBridge</h2><p>Email us with a privacy question or a request about a support message.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/support.html?lang=en" class="cross"><b>Shopping with AstroBasket</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="zh" lang="zh-Hans" data-label="语言" hidden>
+<div class="hero"><div><span>iPhone &amp; Android · 2026 年 12 月 28 日</span><h1>隐私政策</h1><p>购物清单保存在你的手机上。AstroBridge 不会收到清单内容或比价结果。</p></div></div>
+<div class="deck"><div>
+<section>
+<div class="policy"><h2>适用范围</h2><p>AstroBridge Technology Limited 提供 iPhone 和安卓版本的 AstroBasket。本政策适用于手机应用和用户支持请求。</p></div>
+<div class="policy"><h2>本机处理</h2><p>应用在本机使用你填写的商品名、备注、价格、勾选状态、数量和预算来显示清单、估算开支。清单保存在操作系统保护的应用存储空间中。建议开启手机锁屏保护。安卓版会在本机保存在应用中选择的语言。</p></div>
+<div class="policy"><h2>数据收集与追踪</h2><p>应用不会向 AstroBridge 发送个人数据，无需账号，没有广告、跟踪工具、行为分析工具或应用内购买。我们不出售你的数据。</p></div>
+<div class="policy"><h2>保留和删除</h2><p>退出后，清单仍保留在本机。你可以在应用内删除商品，也可以彻底删除应用及其数据来移除本机清单。AstroBridge 没有可供恢复的云端副本。已分享的副本需要另行删除。</p></div>
+<div class="policy"><h2>分享与外部链接</h2><p>主动分享时，系统分享面板会处理一份文字副本。你选定的应用和收件人可以接收并保留副本。打开网页链接会使用浏览器并访问相应网站。这些服务及操作系统均按各自的隐私设置和政策处理数据。</p></div>
+<div class="policy"><h2>邮件支持</h2><p>如果你发送邮件，我们会通过邮件服务商收到你的邮箱地址和来信内容，用于回应请求。请勿提供私人购物明细或密码。如需查询或申请删除支持邮件，可通过下方邮箱联系我们。</p></div>
+</section>
+</div>
+<aside><h2>联系 AstroBridge</h2><p>如有隐私问题或需要处理已发送的支持邮件，请联系我们。</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/support.html?lang=zh" class="cross"><b>用 AstroBasket 逛超市</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="es" lang="es" data-label="Idioma" hidden>
+<div class="hero"><div><span>iPhone &amp; Android · 28 de diciembre de 2026</span><h1>Política de privacidad</h1><p>AstroBasket guarda la lista en tu móvil. AstroBridge no recibe la lista ni los cálculos.</p></div></div>
+<div class="deck"><div>
+<section>
+<div class="policy"><h2>Ámbito</h2><p>AstroBridge Technology Limited ofrece AstroBasket para iPhone y Android. Esta política cubre la app móvil y las consultas de soporte.</p></div>
+<div class="policy"><h2>En el dispositivo</h2><p>La app usa en el móvil los nombres, notas, precios, marcas, cantidades y límite de gasto que introduces para mostrar la lista y calcular importes. Guarda la lista en el espacio de la app que protege el sistema operativo. Te recomendamos bloquear la pantalla. En Android, el idioma que elijas en la app se guarda en tu dispositivo.</p></div>
+<div class="policy"><h2>Recogida de datos y seguimiento</h2><p>La app no envía datos personales a AstroBridge. No tiene cuentas, anuncios, herramientas de seguimiento o análisis ni compras integradas. No vendemos tus datos.</p></div>
+<div class="policy"><h2>Conservación y eliminación</h2><p>La lista permanece en tu dispositivo al salir. Puedes borrar productos en la app o eliminar por completo la app y sus datos para borrar la lista local. AstroBridge no dispone de una copia en la nube para restaurarla. Las copias compartidas se eliminan por separado.</p></div>
+<div class="policy"><h2>Contenido compartido y enlaces</h2><p>Si decides compartir, el menú del sistema procesa una copia de texto. La aplicación y los destinatarios que elijas pueden recibirla y conservarla. Abrir un enlace implica al navegador y al sitio web. Cada servicio y el sistema operativo aplican sus propias políticas y ajustes de privacidad.</p></div>
+<div class="policy"><h2>Soporte por correo</h2><p>Si nos escribes, recibimos tu dirección y mensaje a través del proveedor de correo para atender tu consulta. Omite los datos privados de la compra y las contraseñas. Para preguntar por un mensaje o solicitar su eliminación, escríbenos a la dirección indicada.</p></div>
+</section>
+</div>
+<aside><h2>Contacta con AstroBridge</h2><p>Escríbenos para consultas de privacidad o solicitudes sobre mensajes enviados a soporte.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/support.html?lang=es" class="cross"><b>De compras con AstroBasket</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="fr" lang="fr" data-label="Langue" hidden>
+<div class="hero"><div><span>iPhone &amp; Android · 28 décembre 2026</span><h1>Politique de confidentialité</h1><p>AstroBasket conserve votre liste sur votre téléphone. AstroBridge ne reçoit ni votre liste ni vos calculs.</p></div></div>
+<div class="deck"><div>
+<section>
+<div class="policy"><h2>Champ d’application</h2><p>AstroBridge Technology Limited propose AstroBasket sur iPhone et Android. Cette politique couvre l’app mobile et les demandes d’assistance.</p></div>
+<div class="policy"><h2>Sur votre téléphone</h2><p>L’app utilise localement les noms d’articles, notes, prix, cases cochées, quantités et budget saisis pour afficher la liste et calculer les montants. La liste est conservée dans l’espace de l’app protégé par le système d’exploitation. Activez le verrouillage de votre téléphone. Sur Android, la langue choisie dans l’app est enregistrée sur l’appareil.</p></div>
+<div class="policy"><h2>Collecte et suivi</h2><p>L’app ne transmet aucune donnée personnelle à AstroBridge. Elle ne comporte ni compte, ni publicité, ni outil de suivi ou d’analyse, ni achats intégrés. Nous ne vendons pas vos données.</p></div>
+<div class="policy"><h2>Conservation et suppression</h2><p>La liste reste sur l’appareil après fermeture. Supprimez des articles dans l’app ou supprimez entièrement l’app et ses données pour effacer la liste locale. AstroBridge ne dispose d’aucune copie en ligne à restaurer. Les copies déjà partagées sont à supprimer séparément.</p></div>
+<div class="policy"><h2>Partage et liens</h2><p>Si vous choisissez de partager, le menu du système traite une copie en texte. L’app et les destinataires choisis peuvent la recevoir et la conserver. Ouvrir un lien fait intervenir le navigateur et le site web. Ces services et le système d’exploitation appliquent leurs propres règles et réglages de confidentialité.</p></div>
+<div class="policy"><h2>Assistance par e-mail</h2><p>Si vous nous écrivez, nous recevons votre adresse et votre message via notre service de messagerie pour vous répondre. N’envoyez ni achats privés ni mots de passe. Pour toute question ou demande de suppression d’un message, contactez-nous à l’adresse indiquée.</p></div>
+</section>
+</div>
+<aside><h2>Contacter AstroBridge</h2><p>Écrivez-nous pour une question de confidentialité ou une demande relative à un message d’assistance.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/support.html?lang=fr" class="cross"><b>Les courses avec AstroBasket</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="de" lang="de" data-label="Sprache" hidden>
+<div class="hero"><div><span>iPhone &amp; Android · 28. Dezember 2026</span><h1>Datenschutzerklärung</h1><p>AstroBasket speichert die Einkaufsliste auf deinem Gerät. AstroBridge erhält weder die Liste noch deine Berechnungen.</p></div></div>
+<div class="deck"><div>
+<section>
+<div class="policy"><h2>Geltungsbereich</h2><p>AstroBridge Technology Limited bietet AstroBasket für iPhone und Android an. Diese Erklärung gilt für die mobile App und Anfragen an den Support.</p></div>
+<div class="policy"><h2>Auf deinem Gerät</h2><p>Die App verarbeitet Artikelnamen, Notizen, Preise, Häkchen, Mengen und Ausgabenlimit lokal, um die Liste anzuzeigen und Kosten zu berechnen. Die Liste liegt im App-Speicher, den das Betriebssystem schützt. Sichere dein Gerät mit einer Bildschirmsperre. Unter Android wird die in der App gewählte Sprache lokal gespeichert.</p></div>
+<div class="policy"><h2>Datenerhebung und Tracking</h2><p>Die App sendet keine personenbezogenen Daten an AstroBridge. Sie enthält keine Konten, Werbung, Tracking- oder Analysewerkzeuge und keine In-App-Käufe. Wir verkaufen deine Daten nicht.</p></div>
+<div class="policy"><h2>Speicherung und Löschung</h2><p>Die Liste bleibt beim Schließen auf deinem Gerät. Entferne einzelne Artikel in der App oder lösche die App samt Daten vollständig, um die lokale Liste zu entfernen. Es gibt keine wiederherstellbare Kopie in einer AstroBridge-Cloud. Bereits geteilte Kopien musst du gesondert löschen.</p></div>
+<div class="policy"><h2>Teilen und Links</h2><p>Wenn du die Liste teilst, verarbeitet das Teilen-Menü des Systems eine Textkopie. Die ausgewählte App und die Empfänger können sie erhalten und speichern. Beim Öffnen eines Links sind Browser und Website beteiligt. Für diese Dienste und das Betriebssystem gelten jeweils eigene Datenschutzeinstellungen und Richtlinien.</p></div>
+<div class="policy"><h2>Support per E-Mail</h2><p>Wenn du uns schreibst, erhalten wir über unseren E-Mail-Dienst deine Adresse und Nachricht, um deine Anfrage zu beantworten. Verzichte auf private Einkaufsdaten und Passwörter. Für Fragen zu einer Nachricht oder einen Löschwunsch nutze den angegebenen Kontakt.</p></div>
+</section>
+</div>
+<aside><h2>Kontakt zu AstroBridge</h2><p>Schreib uns bei Datenschutzfragen oder Anliegen zu einer Supportnachricht.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/support.html?lang=de" class="cross"><b>Einkaufen mit AstroBasket</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="ja" lang="ja" data-label="言語" hidden>
+<div class="hero"><div><span>iPhone &amp; Android · 2026年12月28日</span><h1>プライバシーポリシー</h1><p>AstroBasketの買い物リストは端末に保存されます。リストや計算結果がAstroBridgeに送信されることはありません。</p></div></div>
+<div class="deck"><div>
+<section>
+<div class="policy"><h2>対象範囲</h2><p>AstroBridge Technology Limitedが提供するiPhoneおよびAndroid向けのAstroBasketと、サポートへのお問い合わせが対象です。</p></div>
+<div class="policy"><h2>端末上での処理</h2><p>入力した品名、メモ、価格、チェック状況、数量、予算は、リストの表示と金額の計算のために端末上で処理されます。リストはOSが保護するアプリ専用領域に保存されます。画面ロックの利用をおすすめします。Android版ではアプリ内で選択した言語を端末に保存します。</p></div>
+<div class="policy"><h2>データ収集と追跡</h2><p>アプリからAstroBridgeに個人データは送信されません。アカウント、広告、追跡・解析ツール、アプリ内課金はありません。当社はデータを販売しません。</p></div>
+<div class="policy"><h2>保存と削除</h2><p>アプリを閉じてもリストは端末に残ります。個々の商品はアプリ内で削除できます。端末のリスト全体を削除するには、アプリとそのデータを完全に削除してください。AstroBridgeに復元用のクラウドコピーはありません。共有済みのコピーは別途削除する必要があります。</p></div>
+<div class="policy"><h2>共有と外部リンク</h2><p>共有を選択すると、OSの共有メニューがテキストのコピーを扱います。選択したアプリや受信者がその内容を受け取り、保存する場合があります。リンクを開くとブラウザとウェブサイトを利用します。これらのサービスやOSには、それぞれのプライバシー設定とポリシーが適用されます。</p></div>
+<div class="policy"><h2>メールサポート</h2><p>メールでお問い合わせいただくと、当社は回答のため、メールサービスを通じて送信元アドレスと本文を受け取ります。個人的な買い物の詳細やパスワードは送らないでください。メールに関するご質問や削除依頼は下記までお寄せください。</p></div>
+</section>
+</div>
+<aside><h2>AstroBridgeへのお問い合わせ</h2><p>プライバシーに関するご質問やサポートメールについてのご依頼は、こちらまでご連絡ください。</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/support.html?lang=ja" class="cross"><b>AstroBasket の使い方</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="ko" lang="ko" data-label="언어" hidden>
+<div class="hero"><div><span>iPhone &amp; Android · 2026년 12월 28일</span><h1>개인정보 처리방침</h1><p>AstroBasket은 장보기 목록을 휴대폰에 저장합니다. AstroBridge는 목록이나 계산 결과를 받지 않습니다.</p></div></div>
+<div class="deck"><div>
+<section>
+<div class="policy"><h2>적용 범위</h2><p>AstroBridge Technology Limited가 제공하는 iPhone 및 Android용 AstroBasket 모바일 앱과 고객 지원 문의에 적용됩니다.</p></div>
+<div class="policy"><h2>기기 내 처리</h2><p>앱은 입력한 상품명, 메모, 가격, 체크 여부, 수량, 예산을 기기에서 처리해 목록을 표시하고 금액을 계산합니다. 운영체제가 보호하는 앱 저장 공간에 목록을 저장합니다. 휴대폰 화면 잠금 사용을 권장합니다. Android에서는 앱에서 선택한 언어를 기기에 저장합니다.</p></div>
+<div class="policy"><h2>정보 수집 및 추적</h2><p>앱은 개인정보를 AstroBridge로 전송하지 않습니다. 계정, 광고, 추적 및 분석 도구, 앱 내 구매가 없습니다. 당사는 이용자의 정보를 판매하지 않습니다.</p></div>
+<div class="policy"><h2>보관 및 삭제</h2><p>앱을 닫아도 목록은 기기에 남습니다. 앱에서 품목을 개별적으로 삭제하거나 앱과 데이터를 완전히 삭제해 기기의 목록을 지울 수 있습니다. AstroBridge에는 복원할 수 있는 클라우드 사본이 없습니다. 이미 공유한 사본은 별도로 삭제해야 합니다.</p></div>
+<div class="policy"><h2>공유 및 외부 링크</h2><p>공유를 선택하면 시스템 공유 메뉴에서 텍스트 사본을 처리합니다. 선택한 앱과 수신자가 사본을 받아 보관할 수 있습니다. 링크를 열면 브라우저와 웹사이트를 이용하게 됩니다. 각각의 서비스와 운영체제에는 해당 개인정보 설정과 정책이 적용됩니다.</p></div>
+<div class="policy"><h2>이메일 지원</h2><p>문의하시면 답변을 위해 이메일 서비스 제공업체를 통해 발신 주소와 메시지를 받습니다. 개인적인 구매 내역이나 비밀번호는 보내지 마세요. 문의 메일에 대한 질문이나 삭제 요청은 아래 주소로 연락해 주세요.</p></div>
+</section>
+</div>
+<aside><h2>AstroBridge에 문의하기</h2><p>개인정보 관련 문의나 고객 지원 메일에 관한 요청은 이메일로 보내 주세요.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrobasket/support.html?lang=ko" class="cross"><b>AstroBasket으로 장보기</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+</main><footer><span>© 2026 AstroBridge Technology Limited</span>
+<a href="https://www.astrochannel.one/astrobasket/support.html" data-link="https://www.astrochannel.one/astrobasket/support.html">Shopping with AstroBasket</a></footer>
+<script>(()=>{
+  const picker=document.querySelector('select');
+  const panels=[...document.querySelectorAll('article[lang]')];
+  const supported=panels.map(p=>p.dataset.key);
+  function lang(){
+    const urlValue=new URL(location.href).searchParams.get('lang');
+    return [urlValue,...(navigator.languages || []),navigator.language]
+      .filter(Boolean).map(tag=>tag.toLowerCase().split(/[-_]/)[0])
+      .find(k=>supported.includes(k)) || 'en';
+  }
+  function render(key){
+    const selected=panels.find(p=>p.dataset.key===key);
+    if(!selected)return;
+    panels.forEach(p=>{p.hidden=p!==selected});
+    picker.value=key;
+    picker.setAttribute('aria-label',selected.dataset.label);
+    document.documentElement.lang=selected.lang;
+    document.title=selected.querySelector('h1').textContent+' · AstroBasket';
+    document.querySelector('meta[name="description"]').content=selected.querySelector('.hero p').textContent;
+    document.querySelectorAll('[data-link]').forEach(a=>a.setAttribute('href',a.dataset.link+'?lang='+key));
+    document.querySelector('footer a').textContent=selected.querySelector('.cross b').textContent;
+  }
+  document.querySelectorAll('.demo').forEach(demo=>{
+    const choices=[...demo.querySelectorAll('button')];
+    choices.forEach(b=>{
+      b.hidden=false;
+      b.disabled=false;
+      b.addEventListener('click',()=>{
+        for(const choice of choices) choice.setAttribute('aria-pressed',String(choice===b));
+        demo.querySelector('.receipt b').textContent=b.dataset.mix;
+        demo.querySelector('.receipt strong').textContent=b.dataset.price;
+      });
+    });
+  });
+  render(lang());
+  picker.hidden=false;
+  picker.addEventListener('change',()=>{
+    render(picker.value);
+    if(location.protocol==='https:'||location.protocol==='http:'){
+      const url=new URL(location.href);url.searchParams.set('lang',picker.value);
+      try{history.replaceState(null,'',url.href)}catch{}
+    }
+  });
+})();
+</script>
+</body></html>
