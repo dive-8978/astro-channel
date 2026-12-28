@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f9f7">
+<meta name="description" content="Make a sheet of QR labels or export a single label.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xn4SFTTxqf/6pRpbWs7c/cI0qtqI9VGCpkx1JUuHbY8='; style-src 'sha256-WQUxT3AnVQeYrW5OLc1knHIGs8xfLnY5WN1InpXmAvQ='; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20aria-hidden%3D%22true%22%3E%0A%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%23a9f6a7%22%2F%3E%0A%3Cg%20transform%3D%22rotate%28-10%2032%2032%29%22%3E%3Cpath%20d%3D%22M8%2018q0-4%204-4h26l18%2017v3L39%2050H12q-4%200-4-4z%22%20fill%3D%22%23123743%22%2F%3E%0A%3Ccircle%20cx%3D%2245%22%20cy%3D%2232%22%20r%3D%223%22%20fill%3D%22%23a9f6a7%22%2F%3E%0A%3Cpath%20d%3D%22M16%2022h8v8h-8zm12%200h8v8h-8zM16%2034h8v8h-8zM28%2034h4v4h4v4h-8z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="canonical" href="https://www.astrochannel.one/astrolabel/support.html">
+<title>App support · AstroLabel</title>
+<style>:root{color-scheme:light;--ink:#123743;--sub:#405e61;--blue:#096151;--line:#d4e3df;--surface:#fff;--mint:#a9f6a7;--green:#123743}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:linear-gradient(160deg,#e3f9e6,transparent 480px),#f6f9f7;min-height:100vh;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+body:lang(ko){word-break:keep-all}
+[hidden]{display:none!important}
+a{color:var(--blue);text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:6px}
+header{border-bottom:1px solid var(--line)}
+nav,main,footer{width:min(896px,calc(100% - 60px));margin:auto}
+nav,footer,.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{padding:15px 0}
+.brand{color:var(--ink);text-decoration:none;line-height:1.12;gap:10px}
+.brand b{font-size:19px;letter-spacing:-.04em}
+.brand small{display:block;font-size:12px;letter-spacing:0;font-weight:550;color:var(--sub);margin-bottom:4px}
+.brand svg{width:42px;height:42px;flex:none}
+select{color:var(--ink);background:var(--surface);border:1px solid #adc8bd;border-radius:12px;padding:8px 11px;min-height:44px;font:inherit}
+.hero{padding:48px 0 30px}
+.badge{display:inline-flex;color:var(--green);background:var(--mint);font-size:13px;line-height:1.2;letter-spacing:.015em;font-weight:650;padding:7px 11px;border-radius:10px;gap:8px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,summary{line-height:1.24;letter-spacing:-.024em;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.045em;margin:12px 0}
+h2{font-size:1.35rem}
+h3,summary{font-size:1.06rem;font-weight:680}
+p{color:var(--sub);line-height:1.65;margin-top:7px}
+.hero p{max-width:46rem;font-size:1.13rem}
+.deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,31%);gap:22px;align-items:start}
+section,aside{min-width:0;border:1px solid var(--line);border-radius:22px;background:var(--surface);padding:clamp(20px,3vw,30px);box-shadow:0 10px 25px #22376906}
+section+section{margin-top:20px}
+ol{list-style:none;padding:0;margin:0;counter-reset:step}
+li{counter-increment:step;position:relative;padding-left:48px;margin-top:26px}
+li::before{content:counter(step);background:#d3fbd0;color:#123743;position:absolute;top:-4px;left:0;display:grid;place-items:center;border-radius:13px;font-size:1.04rem;font-weight:690;width:34px;height:34px}
+details:first-of-type{margin-top:8px}
+details+details,.policy+.policy{border-top:1px solid var(--line)}
+summary{list-style:none;position:relative;padding:19px 34px 19px 0;cursor:pointer;min-height:48px;letter-spacing:-.015em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:3px;top:14px;color:var(--blue);font-size:1.42rem;font-weight:480}
+details[open] summary:after{content:"−"}
+details p{margin:-3px 0 18px}
+.faq{padding-bottom:12px}
+aside{padding:22px;background:linear-gradient(150deg,#fbfffc,#e2f7ec);border-color:#c4e4d8}
+aside h2{font-size:1.1rem}
+aside p,aside a{font-size:.95rem}
+aside a{display:inline-flex;min-height:44px;align-items:center;font-weight:620}
+aside .cross{display:flex;line-height:1.35;margin-top:10px;border-top:1px solid #c4e4d8;padding-top:14px;justify-content:space-between;gap:8px;text-decoration:none}
+.cross:hover{text-decoration:underline}
+.policy+.policy{margin-top:23px;padding-top:23px}
+.policy h2{font-size:1.17rem}
+footer{padding:24px 0 42px;color:var(--sub);font-size:.9rem;flex-wrap:wrap}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:760px){nav,main,footer{width:calc(100% - 36px)}.hero{padding:30px 0 22px}.deck{grid-template-columns:minmax(0,1fr);gap:16px}section+section{margin-top:16px}footer{padding:18px 0 24px;gap:6px 16px}aside{padding:20px}.brand b{font-size:17px}.brand svg{width:37px;height:37px}}
+@media(max-width:430px){select{padding:7px;font-size:15px;max-width:114px}nav{gap:6px}.brand{gap:7px}.brand b{font-size:16px}.hero p{font-size:1.03rem}li{padding-left:36px}li::before{width:27px;height:27px;font-size:.93rem;border-radius:10px;top:-2px}nav,main,footer{width:calc(100% - 28px)}}
+@media(max-width:348px){.brand small{font-size:11px}.brand b{font-size:14px}.brand svg{width:32px;height:32px}select{max-width:102px;font-size:14px}}
+@media print{nav select,footer,.cross{display:none!important}.deck{display:block}aside{margin-top:18px}details:not([open])>p{display:block}.hero{padding:18px 0}.policy,li,details{break-inside:avoid}section,aside{box-shadow:none}}
+</style>
+</head>
+<body>
+<header><nav>
+<a href="https://www.astrochannel.one/astrolabel/index.html" data-link="https://www.astrochannel.one/astrolabel/index.html" class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
+<rect width="64" height="64" rx="15" fill="#a9f6a7"/>
+<g transform="rotate(-10 32 32)"><path d="M8 18q0-4 4-4h26l18 17v3L39 50H12q-4 0-4-4z" fill="#123743"/>
+<circle cx="45" cy="32" r="3" fill="#a9f6a7"/>
+<path d="M16 22h8v8h-8zm12 0h8v8h-8zM16 34h8v8h-8zM28 34h4v4h4v4h-8z" fill="#fff"/></g></svg><b><small>AstroBridge</small>AstroLabel</b></a>
+<select aria-label="Language" hidden>
+<option value="en" lang="en">English</option>
+<option value="zh" lang="zh-Hans">简体中文</option>
+<option value="es" lang="es">Español</option>
+<option value="fr" lang="fr">Français</option>
+<option value="de" lang="de">Deutsch</option>
+<option value="ja" lang="ja">日本語</option>
+<option value="ko" lang="ko">한국어</option>
+</select></nav></header><main>
+<article data-key="en" lang="en" data-label="Language">
+<div class="hero"><span class="badge">iPhone &amp; Android</span>
+<h1>App support</h1><p>Make a sheet of QR labels or export a single label.</p></div>
+<div class="deck"><div>
+<section><h2>Make your first labels</h2><ol>
+<li><h3>Add an item</h3><p>Type Cable,CB-07,2 on one line. This creates two labels named Cable. Each QR code contains CB-07. You can also paste a list or import a UTF-8 CSV.</p></li>
+<li><h3>Choose the layout</h3><p>Pick 12 or 24 positions on A4 or US Letter. Skip positions already used at the start of the first sheet. For a 60 × 40 mm roll, each PDF page holds one label.</p></li>
+<li><h3>Preview and export</h3><p>Check the names and codes. Save a PDF for printing or select a label for PNG export. Save the list as a CSV before closing if you want to edit it later.</p></li>
+</ol></section><section class="faq"><h2>Common questions</h2>
+<details><summary>Why is a row marked as invalid?</summary><p>Use one item per line. Enter the name, code and copies, separated by commas. Put a name with a comma in double quotes. Use 1–200 copies per row, up to 300 labels per batch. Codes have a limit of 60 UTF-8 bytes.</p></details>
+<details><summary>Why do some CSV values begin with an apostrophe?</summary><p>The export may add an apostrophe to protect leading zeros or prevent spreadsheet formulas. Keep the original AstroLabel header when importing the CSV again.</p></details>
+<details><summary>How do I print at the right size?</summary><p>Open the PDF in a compatible viewer, select the matching paper size and print at actual size (100%). Test one page and scan a code before printing the batch. The app does not control the printer.</p></details>
+<details><summary>What can someone read from my label?</summary><p>Anyone who scans the QR code can read the code field. Printed names are visible. Use an item identifier and keep personal or confidential information out of labels.</p></details>
+</section>
+</div>
+<aside><h2>Contact AstroBridge</h2><p>Include the app version, operating system and a short description. Please do not attach personal files.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrolabel/privacy.html?lang=en" class="cross"><b>Privacy policy</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="zh" lang="zh-Hans" data-label="语言" hidden>
+<div class="hero"><span class="badge">iPhone &amp; Android</span>
+<h1>使用帮助</h1><p>制作整页二维码标签，或单独导出一张。</p></div>
+<div class="deck"><div>
+<section><h2>制作第一批标签</h2><ol>
+<li><h3>添加物品</h3><p>在一行里输入「数据线,CB-07,2」，就会生成两张名为“数据线”的标签。二维码内容为 CB-07。也可以粘贴表格或导入 UTF-8 编码的 CSV。</p></li>
+<li><h3>选择版式</h3><p>A4 和美式 Letter 纸可选每页 12 格或 24 格，首页可以从开头跳过已用的位置。选择 60 × 40 毫米卷纸时，每页 PDF 对应一张标签。</p></li>
+<li><h3>预览并导出</h3><p>核对品名和编码后，导出 PDF 用于打印，或选中一张标签导出 PNG。想要下次接着修改，请在关闭前将清单保存为 CSV。</p></li>
+</ol></section><section class="faq"><h2>常见问题</h2>
+<details><summary>为什么有些行提示错误？</summary><p>每行填写一项，用品名、编码、份数的顺序输入，字段之间用逗号分隔。品名含逗号时请用英文双引号括起来。每行可印 1 至 200 份，每批最多 300 张。每个编码最多 60 个 UTF-8 字节。</p></details>
+<details><summary>为什么有些 CSV 内容以单引号开头？</summary><p>为了保留开头的零、避免表格软件执行公式，导出时可能会加单引号。重新导入时请保留 AstroLabel 生成的原始表头。</p></details>
+<details><summary>怎样按实际尺寸打印？</summary><p>用兼容的 PDF 阅读器打开文件，选择匹配的纸张，按实际大小（100%）打印。建议先试打一页并扫码确认。应用不直接控制打印机。</p></details>
+<details><summary>扫码的人可以看到什么？</summary><p>任何人扫描二维码都能读到编码内容，标签上的品名也直接可见。建议只用物品编号，避免写入个人信息或机密资料。</p></details>
+</section>
+</div>
+<aside><h2>联系 AstroBridge</h2><p>请写明应用版本、系统版本和遇到的问题，无需附上个人文件。</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrolabel/privacy.html?lang=zh" class="cross"><b>隐私政策</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="es" lang="es" data-label="Idioma" hidden>
+<div class="hero"><span class="badge">iPhone &amp; Android</span>
+<h1>Ayuda de la aplicación</h1><p>Prepara una hoja de etiquetas QR o exporta una sola etiqueta.</p></div>
+<div class="deck"><div>
+<section><h2>Crea tus primeras etiquetas</h2><ol>
+<li><h3>Añade un artículo</h3><p>Escribe Cable,CB-07,2 en una línea. Obtendrás dos etiquetas con el nombre Cable y el código CB-07 en cada QR. También puedes pegar una lista o importar un CSV en UTF-8.</p></li>
+<li><h3>Elige el diseño</h3><p>Elige 12 o 24 posiciones en A4 o Carta. Omite los espacios ya usados al principio de la primera hoja. En el formato de rollo de 60 × 40 mm, cada página del PDF lleva una etiqueta.</p></li>
+<li><h3>Revisa y exporta</h3><p>Verifica los nombres y los códigos. Guarda un PDF para imprimir o selecciona una etiqueta para exportarla como PNG. Guarda el CSV antes de salir si quieres editar la lista más adelante.</p></li>
+</ol></section><section class="faq"><h2>Preguntas frecuentes</h2>
+<details><summary>¿Por qué aparece un error en una fila?</summary><p>Escribe un artículo por línea con el nombre, el código y las copias separados por comas. Pon los nombres con comas entre comillas dobles. Usa de 1 a 200 copias por fila y hasta 300 etiquetas por lote. Cada código admite hasta 60 bytes en UTF-8.</p></details>
+<details><summary>¿Por qué algunos valores del CSV empiezan con un apóstrofo?</summary><p>El archivo puede incluir apóstrofos para conservar los ceros iniciales o evitar que se ejecuten fórmulas. Mantén la cabecera original de AstroLabel al volver a importar el CSV.</p></details>
+<details><summary>¿Cómo imprimo a tamaño real?</summary><p>Abre el PDF en un visor compatible, elige el papel correcto e imprime a tamaño real (100 %). Prueba una página y escanea un código antes de imprimir el lote. La aplicación no controla la impresora.</p></details>
+<details><summary>¿Qué se puede leer en mis etiquetas?</summary><p>Quien escanee el QR puede leer el campo de código. El nombre impreso es visible. Utiliza identificadores de artículos y evita incluir datos personales o confidenciales.</p></details>
+</section>
+</div>
+<aside><h2>Contacta con AstroBridge</h2><p>Indica la versión de la aplicación, el sistema operativo y una breve descripción del problema. Evita adjuntar archivos personales.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrolabel/privacy.html?lang=es" class="cross"><b>Política de privacidad</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="fr" lang="fr" data-label="Langue" hidden>
+<div class="hero"><span class="badge">iPhone &amp; Android</span>
+<h1>Aide de l’application</h1><p>Préparez une planche d’étiquettes QR ou exportez une seule étiquette.</p></div>
+<div class="deck"><div>
+<section><h2>Créez vos premières étiquettes</h2><ol>
+<li><h3>Ajoutez un article</h3><p>Saisissez Câble,CB-07,2 sur une ligne. Vous obtenez deux étiquettes Câble dont chaque QR contient CB-07. Vous pouvez aussi coller une liste ou importer un CSV en UTF-8.</p></li>
+<li><h3>Choisissez la disposition</h3><p>Sélectionnez 12 ou 24 emplacements au format A4 ou Lettre US. Sautez les emplacements déjà utilisés au début de la première planche. Sur rouleau de 60 × 40 mm, chaque page PDF comporte une étiquette.</p></li>
+<li><h3>Vérifiez et exportez</h3><p>Vérifiez les noms et les codes. Enregistrez un PDF à imprimer ou sélectionnez une étiquette à exporter en PNG. Pour modifier la liste plus tard, enregistrez le CSV avant de quitter l’application.</p></li>
+</ol></section><section class="faq"><h2>Questions fréquentes</h2>
+<details><summary>Pourquoi une ligne est-elle signalée ?</summary><p>Saisissez un article par ligne et séparez le nom, le code et le nombre de copies par des virgules. Entourez les noms contenant une virgule de guillemets droits doubles. Comptez 1 à 200 copies par ligne et 300 étiquettes par lot au maximum. Chaque code est limité à 60 octets en UTF-8.</p></details>
+<details><summary>Pourquoi certaines valeurs du CSV commencent-elles par une apostrophe ?</summary><p>L’export peut ajouter une apostrophe pour conserver les zéros initiaux ou empêcher l’exécution de formules. Conservez l’en-tête d’origine d’AstroLabel lors de la réimportation du CSV.</p></details>
+<details><summary>Comment imprimer à la bonne taille ?</summary><p>Ouvrez le PDF dans un lecteur compatible, sélectionnez le papier correspondant et imprimez à taille réelle (100 %). Testez une page et scannez un code avant d’imprimer le lot. L’application ne pilote pas l’imprimante.</p></details>
+<details><summary>Que peut-on lire sur mon étiquette ?</summary><p>Le scan du QR révèle le contenu du champ de code. Le nom imprimé est visible. Utilisez un identifiant d’article et évitez toute donnée personnelle ou confidentielle.</p></details>
+</section>
+</div>
+<aside><h2>Contacter AstroBridge</h2><p>Indiquez la version de l’application et du système, puis décrivez brièvement le problème. Ne joignez aucun fichier personnel.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrolabel/privacy.html?lang=fr" class="cross"><b>Politique de confidentialité</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="de" lang="de" data-label="Sprache" hidden>
+<div class="hero"><span class="badge">iPhone &amp; Android</span>
+<h1>Hilfe zur App</h1><p>Gestalte einen Bogen mit QR-Etiketten oder exportiere ein einzelnes Etikett.</p></div>
+<div class="deck"><div>
+<section><h2>Deine ersten Etiketten</h2><ol>
+<li><h3>Artikel hinzufügen</h3><p>Gib Kabel,CB-07,2 in eine Zeile ein. Du erhältst zwei Etiketten mit dem Namen Kabel und dem Inhalt CB-07 in jedem QR-Code. Du kannst auch eine Liste einfügen oder eine CSV-Datei in UTF-8 importieren.</p></li>
+<li><h3>Layout auswählen</h3><p>Wähle 12 oder 24 Plätze auf A4 oder US Letter. Überspringe bereits benutzte Plätze am Anfang des ersten Bogens. Bei Rollen mit 60 × 40 mm enthält jede PDF-Seite ein Etikett.</p></li>
+<li><h3>Prüfen und exportieren</h3><p>Prüfe Namen und Codes. Speichere eine PDF-Datei zum Drucken oder wähle ein Etikett für den PNG-Export. Sichere die Liste vor dem Schließen als CSV, wenn du sie später bearbeiten möchtest.</p></li>
+</ol></section><section class="faq"><h2>Häufige Fragen</h2>
+<details><summary>Warum wird eine Zeile beanstandet?</summary><p>Erfasse pro Zeile einen Artikel. Trenne Name, Code und Anzahl durch Kommas. Setze Namen mit Kommas in doppelte Anführungszeichen. Zulässig sind 1 bis 200 Exemplare pro Zeile und bis zu 300 Etiketten insgesamt. Jeder Code darf in UTF-8 höchstens 60 Byte lang sein.</p></details>
+<details><summary>Warum beginnen manche CSV-Werte mit einem Apostroph?</summary><p>Der Export kann einen Apostroph hinzufügen, um führende Nullen zu bewahren oder Tabellenformeln zu verhindern. Behalte beim erneuten Import die ursprüngliche AstroLabel-Kopfzeile bei.</p></details>
+<details><summary>Wie drucke ich in Originalgröße?</summary><p>Öffne die PDF-Datei in einem geeigneten Programm. Wähle das passende Papierformat und drucke in Originalgröße (100 %). Drucke zuerst eine Testseite und scanne einen Code. Die App steuert den Drucker nicht direkt.</p></details>
+<details><summary>Was ist auf dem Etikett lesbar?</summary><p>Wer den QR-Code scannt, kann den Inhalt des Codefelds lesen. Der gedruckte Name ist sichtbar. Verwende eine Artikelkennung und vermeide persönliche oder vertrauliche Angaben.</p></details>
+</section>
+</div>
+<aside><h2>AstroBridge kontaktieren</h2><p>Nenne die App-Version und das Betriebssystem und beschreibe kurz das Problem. Schicke keine persönlichen Dateien mit.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrolabel/privacy.html?lang=de" class="cross"><b>Datenschutzerklärung</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="ja" lang="ja" data-label="言語" hidden>
+<div class="hero"><span class="badge">iPhone &amp; Android</span>
+<h1>使い方とサポート</h1><p>シート全体のQRコードラベルを作ることも、1枚だけ書き出すこともできます。</p></div>
+<div class="deck"><div>
+<section><h2>初めてのラベル作成</h2><ol>
+<li><h3>品目を追加する</h3><p>1行に「ケーブル,CB-07,2」と入力すると、品名が「ケーブル」、QRコードの内容が「CB-07」のラベルが2枚できます。一覧の貼り付けやUTF-8のCSVの読み込みも可能です。</p></li>
+<li><h3>配置を選ぶ</h3><p>A4または米国レターの12面か24面を選びます。最初のシートは先頭の使用済み部分を飛ばせます。60 × 40 mmのロール紙では、PDFの1ページがラベル1枚に対応します。</p></li>
+<li><h3>確認して書き出す</h3><p>品名とコードを確認します。印刷用のPDFを保存するか、ラベルを1枚選んでPNGに書き出します。後で編集するには、終了前に一覧をCSVで保存してください。</p></li>
+</ol></section><section class="faq"><h2>よくある質問</h2>
+<details><summary>行にエラーが表示されるのはなぜですか？</summary><p>1行に1品目ずつ、品名、コード、枚数を半角カンマで区切って入力します。カンマを含む品名は半角の二重引用符で囲みます。1行につき1～200枚、一度に合計300枚まで作成できます。コードの上限はUTF-8で60バイトです。</p></details>
+<details><summary>CSVの値の先頭にアポストロフィが付くのはなぜですか？</summary><p>先頭のゼロを残し、表計算ソフトでの数式実行を防ぐため、書き出し時にアポストロフィが付く場合があります。再読み込み時はAstroLabelの元の見出し行を残してください。</p></details>
+<details><summary>実際の大きさで印刷するには？</summary><p>対応するビューアでPDFを開き、用紙サイズを合わせ、実際のサイズ（100%）で印刷します。まず1ページを試し刷りし、コードを読み取ってください。アプリからプリンターを直接操作する機能はありません。</p></details>
+<details><summary>ラベルを見た人に何が分かりますか？</summary><p>QRコードを読み取るとコード欄の内容が分かります。印刷された品名も見えます。物品の識別番号を使い、個人情報や機密情報は含めないでください。</p></details>
+</section>
+</div>
+<aside><h2>AstroBridgeへのお問い合わせ</h2><p>アプリとOSのバージョン、問題の概要をお知らせください。個人ファイルは添付しないでください。</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrolabel/privacy.html?lang=ja" class="cross"><b>プライバシーポリシー</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="ko" lang="ko" data-label="언어" hidden>
+<div class="hero"><span class="badge">iPhone &amp; Android</span>
+<h1>앱 사용 도움말</h1><p>한 시트에 QR 라벨을 배치하거나 한 장만 따로 내보내세요.</p></div>
+<div class="deck"><div>
+<section><h2>첫 라벨 만들기</h2><ol>
+<li><h3>품목 추가</h3><p>한 줄에 케이블,CB-07,2를 입력하세요. 품명이 케이블이고 QR 코드 내용이 CB-07인 라벨 두 장이 만들어집니다. 목록을 붙여 넣거나 UTF-8 CSV 파일을 가져올 수도 있습니다.</p></li>
+<li><h3>배치 선택</h3><p>A4 또는 미국 레터 용지에서 12칸이나 24칸을 선택하세요. 첫 시트 앞부분의 이미 사용한 칸은 건너뛸 수 있습니다. 60 × 40 mm 롤 용지에서는 PDF 한 페이지가 라벨 한 장입니다.</p></li>
+<li><h3>확인 후 내보내기</h3><p>품명과 코드를 확인하세요. 인쇄용 PDF를 저장하거나 라벨 한 장을 선택해 PNG로 내보내세요. 나중에 수정하려면 앱을 닫기 전에 목록을 CSV로 저장하세요.</p></li>
+</ol></section><section class="faq"><h2>자주 묻는 질문</h2>
+<details><summary>행에 오류가 표시되는 이유는 무엇인가요?</summary><p>한 줄에 한 품목씩 품명, 코드, 매수를 쉼표로 구분해 입력하세요. 쉼표가 들어간 품명은 큰따옴표로 감싸세요. 한 행에 1~200장, 한 번에 최대 300장까지 만들 수 있습니다. 코드 한 개의 길이는 UTF-8 기준 최대 60바이트입니다.</p></details>
+<details><summary>CSV 값 앞에 작은따옴표가 붙는 이유는 무엇인가요?</summary><p>앞자리의 0을 보존하거나 스프레드시트 수식 실행을 막기 위해 내보낼 때 작은따옴표를 추가할 수 있습니다. 다시 가져올 때는 AstroLabel이 만든 원래 머리글을 유지하세요.</p></details>
+<details><summary>실제 크기로 인쇄하려면 어떻게 하나요?</summary><p>호환되는 뷰어에서 PDF를 열고 알맞은 용지를 선택한 다음 실제 크기(100%)로 인쇄하세요. 한 페이지를 먼저 뽑아 코드를 스캔해 보세요. 앱이 프린터를 직접 제어하지는 않습니다.</p></details>
+<details><summary>다른 사람이 내 라벨에서 무엇을 볼 수 있나요?</summary><p>누구나 QR 코드를 스캔해 코드 칸의 내용을 읽을 수 있습니다. 인쇄한 품명도 보입니다. 물품 식별 번호를 사용하고 개인정보나 기밀 정보는 넣지 마세요.</p></details>
+</section>
+</div>
+<aside><h2>AstroBridge에 문의</h2><p>앱과 운영체제 버전, 문제에 대한 간략한 설명을 알려 주세요. 개인 파일은 첨부하지 마세요.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrolabel/privacy.html?lang=ko" class="cross"><b>개인정보 처리방침</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+</main><footer><span>© 2026 AstroBridge Technology Limited</span>
+<a href="https://www.astrochannel.one/astrolabel/privacy.html" data-link="https://www.astrochannel.one/astrolabel/privacy.html">Privacy policy</a></footer>
+<script>(()=>{
+  const picker=document.querySelector('select');
+  const panels=[...document.querySelectorAll('article[lang]')];
+  const supported=panels.map(p=>p.dataset.key);
+  function lang(){
+    const urlValue=new URL(location.href).searchParams.get('lang');
+    return [urlValue,...(navigator.languages || []),navigator.language]
+      .filter(Boolean).map(tag=>tag.toLowerCase().split(/[-_]/)[0])
+      .find(k=>supported.includes(k)) || 'en';
+  }
+  function render(key){
+    const selected=panels.find(p=>p.dataset.key===key);
+    if(!selected)return;
+    panels.forEach(p=>{p.hidden=p!==selected});
+    picker.value=key;
+    picker.setAttribute('aria-label',selected.dataset.label);
+    document.documentElement.lang=selected.lang;
+    document.title=selected.querySelector('h1').textContent+' · AstroLabel';
+    document.querySelector('meta[name="description"]').content=selected.querySelector('.hero p').textContent;
+    document.querySelectorAll('[data-link]').forEach(a=>a.setAttribute('href',a.dataset.link+'?lang='+key));
+    document.querySelector('footer a').textContent=selected.querySelector('.cross b').textContent;
+  }
+  render(lang());
+  picker.hidden=false;
+  picker.addEventListener('change',()=>{
+    render(picker.value);
+    if(location.protocol==='https:'||location.protocol==='http:'){
+      const url=new URL(location.href);url.searchParams.set('lang',picker.value);
+      try{history.replaceState(null,'',url.href)}catch{}
+    }
+  });
+})();
+</script>
+</body></html>
