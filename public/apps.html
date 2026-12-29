@@ -33,6 +33,15 @@
 @media(max-width:380px){.buttons,.apps-catalog .app-grid .store-actions{grid-template-columns:minmax(0,1fr)}.focus strong{max-width:none}.focus .papers{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.apps-page *{transition:none!important}}
 
+
+.phone-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.apps-catalog .phone-card{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:18px;border-radius:18px;background:linear-gradient(140deg,#132c3b,#0c1c2c);border:1px solid var(--line);color:inherit;text-decoration:none;min-width:0}
+.phone-card img{flex:none;border-radius:13px}.phone-card div{flex:1;display:flex;flex-direction:column;min-width:0}
+.phone-card h3{font-size:19px;letter-spacing:-.015em;line-height:1.2;margin:0}.phone-card p{font-size:14px;line-height:1.48;color:#c3d7e2;margin:8px 0 16px}
+.phone-card span{margin-top:auto;color:var(--mint);font-size:14px;font-weight:650}.phone-card b{margin-inline-start:4px}
+.apps-catalog .phone-card:hover,.apps-catalog .phone-card:focus-visible{border-color:var(--mint);background:#123341}
+@media(max-width:950px){.phone-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.phone-list{grid-template-columns:minmax(0,1fr);gap:10px}.apps-catalog .phone-card{padding:15px;flex-direction:row}.phone-card p{margin:5px 0 9px}}
 </style>
 </head>
 <body class="apps-page">
@@ -74,6 +83,13 @@
 </svg>
 </a>
 </section>
+<section id="android-downloads" aria-labelledby="phone-title"><div class="headrow"><h2 id="phone-title" data-deck="phone">Free on Google Play</h2></div>
+<div class="phone-list">
+<a class="phone-card" href="https://play.google.com/store/apps/details?id=one.astrochannel.astrobeads" target="_blank" rel="noopener noreferrer"><img src="data:image/png;base64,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" width="54" height="54" alt=""><div><h3>AstroBeads</h3><p data-deck="phone1">Solve bead patterns and create your own designs.</p><span>Google Play <b aria-hidden="true">↗</b></span></div></a>
+<a class="phone-card" href="https://play.google.com/store/apps/details?id=one.astrochannel.astrobasket" target="_blank" rel="noopener noreferrer"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAyNCIgaGVpZ2h0PSIxMDI0IiB2aWV3Qm94PSIwIDAgNjQwIDY0MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz4KIDxsaW5lYXJHcmFkaWVudCBpZD0icGFwZXIiIHgyPSIuMyIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNFQUZGQTkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNCOEVENjQiLz48L2xpbmVhckdyYWRpZW50PgogPGxpbmVhckdyYWRpZW50IGlkPSJiYWciIHgyPSIuNSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMxMjc5NUIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwQjQyMzkiLz48L2xpbmVhckdyYWRpZW50PgogPGxpbmVhckdyYWRpZW50IGlkPSJmcnVpdCIgeDI9Ii42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI0ZGOTQ2NyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0ZBNTAzMiIvPjwvbGluZWFyR3JhZGllbnQ+CiA8bGluZWFyR3JhZGllbnQgaWQ9ImJyZWFkIiB4Mj0iLjgiIHkyPSIuNSI+PHN0b3Agc3RvcC1jb2xvcj0iI0ZGREY4NyIvPjxzdG9wIG9mZnNldD0iLjc1IiBzdG9wLWNvbG9yPSIjRjdBQzQzIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRTM4QzI1Ii8+PC9saW5lYXJHcmFkaWVudD4KPC9kZWZzPjxyZWN0IHdpZHRoPSI2NDAiIGhlaWdodD0iNjQwIiBmaWxsPSJ1cmwoI3BhcGVyKSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyMCAzMjkpIHNjYWxlKDEuMTIpIHRyYW5zbGF0ZSgtMzIwIC0yNTApIj48ZyB0cmFuc2Zvcm09InJvdGF0ZSgtNiAzMjAgMjYwKSI+CjxwYXRoIGQ9Ik0xMjQgMjE5UTExMCAxODUgMTU4IDE4NEg0ODZRNTI2IDE4NCA1MTQgMjIwTDQ4MSAzMzdIMTU1WiIgZmlsbD0iIzA3MkYyQSIvPgo8cGF0aCBkPSJNMjg5IDI1MUMyNzQgMTU3IDI4NyA2NyAzMzUgMzZDMzYwIDY3IDM3MiAxNTMgMzIzIDI0NSIgZmlsbD0iIzc0QkU1MSIvPgo8cGF0aCBkPSJNMzAyIDIzMEMyOTkgMTM3IDM1NSA1MyA0NDYgNTJDNDQzIDEyOSA0MDEgMjAwIDMwMiAyMzAiIGZpbGw9IiMyMjk5NjEiLz4KPHBhdGggZD0iTTM1NiAxNjhDMzY5IDEyNCA0MzIgNzIgNDk0IDkyQzQ2NCAxNDQgNDIwIDE2NiAzNTYgMTY4IiBmaWxsPSIjQTNEQjU3Ii8+CjxnIHRyYW5zZm9ybT0icm90YXRlKC0yMSAyMTIgMTg4KSI+PHJlY3QgeD0iMTU5IiB5PSIxNCIgd2lkdGg9IjEwOSIgaGVpZ2h0PSIzMTkiIHJ4PSI1NC41IiBmaWxsPSJ1cmwoI2JyZWFkKSIvPgogPHBhdGggZD0iTTE1OSA4MFEyMDggODQgMjI4IDUwUTE4MyA0OSAxNTkgNjVaTTE1OSAxMzdRMjE2IDEzNCAyMzUgOTlRMTc3IDEwMyAxNTkgMTIxWk0xNTkgMTk2UTIxNCAxOTIgMjM1IDE1NlExODUgMTU4IDE1OSAxNzkiIGZpbGw9IiNGRkU5QjUiLz4KPC9nPgo8Y2lyY2xlIGN4PSI0MTMiIGN5PSIyMTIiIHI9Ijg2IiBmaWxsPSJ1cmwoI2ZydWl0KSIvPgo8cGF0aCBkPSJNNDA2IDE0M1E0MjYgOTEgNDgyIDExOVE0NjMgMTUzIDQwNiAxNDNNNDExIDE0NVEzNjQgMTQ3IDM1MiAxMTNRMzkxIDEwMSA0MTEgMTQ1IiBmaWxsPSIjMTI1MDNEIi8+CjxwYXRoIGQ9Ik00NDQgMTYzUTQ1OSAxNjYgNDYyIDE4MiIgc3Ryb2tlPSIjRkZEMUFEIiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiLz4KPHBhdGggZD0iTTEyNyAyMzFINTEyTDQ3NyA0MDhRNDY5IDQ1NSA0MjUgNDU1SDIxN1ExNzAgNDU1IDE2MyA0MTRaIiBmaWxsPSJ1cmwoI2JhZykiLz4KPHBhdGggZD0iTTEzMCAyNDRINTEwTDUwNSAyNzRIMTM1WiIgZmlsbD0iIzA4MkYyOCIvPgo8cmVjdCB4PSIxMDMiIHk9IjE5OSIgd2lkdGg9IjQzNCIgaGVpZ2h0PSI1NyIgcng9IjI4LjUiIGZpbGw9IiMxMjc3NUIiLz4KPHBhdGggZD0iTTI1NCAzNDZMMzAwIDM5MEwzOTEgMzA0IiBmaWxsPSJub25lIiBzdHJva2U9IiNEQ0Y5OTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI0MCIvPgo8L2c+PHBhdGggZmlsbD0iIzBBNTg0NSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTM5IDEwMSkgc2NhbGUoMSkiIGQ9Ik0wIC0zNCBRNCAtNCAzNCAwIFE0IDQgMCAzNCBRLTQgNCAtMzQgMCBRLTQgLTQgMCAtMzRaIi8+PC9nPjwvc3ZnPg==" width="54" height="54" alt=""><div><h3>AstroBasket</h3><p data-deck="phone2">Compare pack prices and plan a grocery list.</p><span>Google Play <b aria-hidden="true">↗</b></span></div></a>
+<a class="phone-card" href="https://play.google.com/store/apps/details?id=one.astrochannel.astropocketpdf" target="_blank" rel="noopener noreferrer"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMC44OCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM2NTdmZmYiLz48c3RvcCBvZmZzZXQ9Ii41IiBzdG9wLWNvbG9yPSIjMzg1N2VmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjAyYmEyIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJ1cmwoI2JnKSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyIDMyKSBzY2FsZSgxLjAzNSkgdHJhbnNsYXRlKC0zMCAtMzApIj48cmVjdCB4PSIxNSIgeT0iMTMiIHdpZHRoPSIyNyIgaGVpZ2h0PSIzNCIgcng9IjQiIGZpbGw9IiM4NGUyZmMiIHRyYW5zZm9ybT0icm90YXRlKC0xNyAyOSAzMCkiLz48cGF0aCBkPSJNMjQgMTdoMTVsMTAgMTB2MjFxMCA0LTQgNEgyNHEtNCAwLTQtNFYyMXEwLTQgNC00WiIgZmlsbD0id2hpdGUiLz48cGF0aCBkPSJNMzkgMTd2N3EwIDMgMyAzaDciIGZpbGw9IiNiOGNhZmYiLz48cGF0aCBkPSJNMjcgMzNoMTVtLTE1IDdoMTAiIHN0cm9rZT0iIzM4NTVkZSIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48L3N2Zz4=" width="54" height="54" alt=""><div><h3>AstroPocket PDF</h3><p data-deck="phone3">Turn photos into a PDF on your phone.</p><span>Google Play <b aria-hidden="true">↗</b></span></div></a>
+<a class="phone-card" href="https://play.google.com/store/apps/details?id=one.astrochannel.astrolabel" target="_blank" rel="noopener noreferrer"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJtaW50IiB4Mj0iMC42IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2RhZmZkNCIvPjxzdG9wIG9mZnNldD0iLjU1IiBzdG9wLWNvbG9yPSIjYTlmNmE3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjhkZGEyIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InRlYWwiIHgxPSIwIiB5MT0iMCIgeDI9Ii40MiIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMxNTUyNjAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwOTJkMzgiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIGZpbGw9InVybCgjbWludCkiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMiwzMikgc2NhbGUoMS4wMikgdHJhbnNsYXRlKC0zMiwtMzIpIj48ZyB0cmFuc2Zvcm09InJvdGF0ZSgtMTAgMzIgMzIpIj48cGF0aCBkPSJNOCAxOHEwLTQgNC00aDI2bDE4IDE3djNMMzkgNTBIMTJxLTQgMC00LTR6IiBmaWxsPSJ1cmwoI3RlYWwpIi8+CjxjaXJjbGUgY3g9IjQ1IiBjeT0iMzIiIHI9IjMiIGZpbGw9IiNhZWY2YmMiLz4KPHBhdGggZD0iTTE2IDIyaDh2OGgtOHptMTIgMGg4djhoLTh6TTE2IDM0aDh2OGgtOHpNMjggMzRoNHY0aDR2NGgtOHoiIGZpbGw9IiNmZmYiLz48L2c+PC9nPjwvc3ZnPg==" width="54" height="54" alt=""><div><h3>AstroLabel</h3><p data-deck="phone4">Create QR labels from a list of items.</p><span>Google Play <b aria-hidden="true">↗</b></span></div></a>
+</div></section>
 <section id="tools"><div class="headrow"><h2 data-deck="tools">Work tools</h2></div><div class="tools">
 <article class="unit" id="app-astrolabel"><div class="row28"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
 <rect width="64" height="64" rx="15" fill="#a9f6a7"/>
@@ -372,6 +388,11 @@
     (()=>{
       const copy = {
  "en": {
+  "phone": "Free on Google Play",
+  "phone1": "Solve bead patterns and create your own designs.",
+  "phone2": "Compare pack prices and plan a grocery list.",
+  "phone3": "Turn photos into a PDF on your phone.",
+  "phone4": "Create QR labels from a list of items.",
   "title": "Apps & games",
   "lead": "Turn phone photos into a PDF, try a work tool or solve a space puzzle.",
   "featured": "Free · Browser tool",
@@ -413,6 +434,11 @@
   "bayLevels": "48 levels"
  },
  "zh": {
+  "phone": "Google Play 免费下载",
+  "phone1": "解开拼豆图案，也能设计自己的图纸。",
+  "phone2": "比较不同包装的价格，列好购物清单。",
+  "phone3": "在手机上把多张照片合成一份 PDF。",
+  "phone4": "从物品清单批量制作二维码标签。",
   "title": "应用与游戏",
   "lead": "把手机里的照片整理成 PDF，试用工作工具，或玩一局太空解谜。",
   "featured": "免费 · 浏览器工具",
@@ -454,6 +480,11 @@
   "bayLevels": "48 关"
  },
  "es": {
+  "phone": "Gratis en Google Play",
+  "phone1": "Resuelve puzles de cuentas y crea tus propios diseños.",
+  "phone2": "Compara precios por envase y prepara la lista de la compra.",
+  "phone3": "Une varias fotos en un PDF desde el móvil.",
+  "phone4": "Crea etiquetas QR a partir de una lista de artículos.",
   "title": "Aplicaciones y juegos",
   "lead": "Convierte las fotos del móvil en un PDF, prueba herramientas de trabajo o resuelve un puzle espacial.",
   "featured": "Gratis · En el navegador",
@@ -495,6 +526,11 @@
   "bayLevels": "48 niveles"
  },
  "fr": {
+  "phone": "Gratuit sur Google Play",
+  "phone1": "Résolvez des puzzles de perles et créez vos motifs.",
+  "phone2": "Comparez les prix par lot et préparez votre liste de courses.",
+  "phone3": "Regroupez vos photos dans un PDF sur votre téléphone.",
+  "phone4": "Créez des étiquettes QR à partir d’une liste d’articles.",
   "title": "Applis et jeux",
   "lead": "Créez un PDF avec vos photos, essayez nos outils de travail ou résolvez un casse-tête spatial.",
   "featured": "Gratuit · Dans le navigateur",
@@ -536,6 +572,11 @@
   "bayLevels": "48 niveaux"
  },
  "de": {
+  "phone": "Kostenlos bei Google Play",
+  "phone1": "Löse Perlenrätsel und entwirf eigene Muster.",
+  "phone2": "Vergleiche Packungspreise und erstelle eine Einkaufsliste.",
+  "phone3": "Fasse Fotos auf dem Handy zu einer PDF zusammen.",
+  "phone4": "Erstelle QR-Etiketten aus einer Artikelliste.",
   "title": "Apps und Spiele",
   "lead": "Handyfotos in ein PDF umwandeln, praktische Werkzeuge testen oder ein Weltraumrätsel lösen.",
   "featured": "Kostenlos · Im Browser",
@@ -577,6 +618,11 @@
   "bayLevels": "48 Level"
  },
  "ja": {
+  "phone": "Google Play で無料配信中",
+  "phone1": "ビーズのパズルを解いて、自分だけの図案も作れます。",
+  "phone2": "容量の異なる商品の価格を比較し、買い物リストを作れます。",
+  "phone3": "スマホの写真をひとつの PDF にまとめます。",
+  "phone4": "品目リストから QR コードラベルをまとめて作成。",
   "title": "アプリとゲーム",
   "lead": "スマホの写真を PDF にまとめたり、仕事用ツールを試したり、宇宙パズルで遊んだりできます。",
   "featured": "無料 · ブラウザツール",
@@ -618,6 +664,11 @@
   "bayLevels": "全 48 ステージ"
  },
  "ko": {
+  "phone": "Google Play에서 무료 다운로드",
+  "phone1": "비즈 퍼즐을 풀고 나만의 도안도 만들어 보세요.",
+  "phone2": "포장 단위별 가격을 비교하고 장보기 목록을 만들어요.",
+  "phone3": "휴대폰 사진 여러 장을 PDF 하나로 만들어요.",
+  "phone4": "품목 목록으로 QR 코드 라벨을 한 번에 만들어요.",
   "title": "앱과 게임",
   "lead": "휴대폰 사진을 PDF로 묶고 업무 도구를 써 보세요. 우주 퍼즐도 즐길 수 있어요.",
   "featured": "무료 · 브라우저 도구",
