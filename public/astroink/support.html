@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7eedc">
+<meta name="description" content="Turn the printing plates until the picture matches the original. Start with the position of the sun.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-fsF4gi08Q2F7cSf58qtumeEyzZXQeAC0jEbgSYO0zZQ='; style-src 'sha256-SidK1ceWeVUN3fT6pFvy4j3gDe2Wlv4qqYAsfa0PN1Y='; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<link rel="canonical" href="https://www.astrochannel.one/astroink/support.html">
+<title>How to play AstroInk · AstroInk</title>
+<style>:root{color-scheme:light;--paper:#f7eedc;--ink:#183d38;--text:#3d565d;--leaf:#17635d;--lime:#ffd066;--coral:#fc684a;--line:#dfe5dc}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);margin:0;overflow-wrap:anywhere}
+:lang(ko){word-break:keep-all}
+a{text-underline-offset:.22em;color:var(--leaf)}
+a:hover{text-decoration-thickness:2px}
+button,select{background:white;font:inherit;color:var(--ink);border-radius:12px;border:1px solid #b1c7b8;cursor:pointer;min-height:44px;padding:6px 12px}
+button{font-weight:630;font-variant-numeric:tabular-nums}
+button:hover{background:#edf3e8}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:4px}
+nav,main,footer{width:min(1000px,calc(100% - 64px));margin:auto}
+nav,.brand,footer,.cross{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{padding:20px 0}
+.brand{text-decoration:none;color:var(--ink);font-size:1.4rem;letter-spacing:-.045em}
+.brand img{border-radius:12px}
+h1,h2,h3,p{margin:0}
+p{margin-top:7px;line-height:1.65;color:var(--text)}
+h1,h2,h3,summary{line-height:1.25;font-weight:720;text-wrap:balance;letter-spacing:-.022em}
+h1{font-size:clamp(2rem,4.5vw,3.15rem);letter-spacing:-.04em;line-height:1.12;margin:12px 0}
+h2{font-size:1.35rem}
+h3,summary{font-size:1.07rem}
+:lang(zh),:lang(ja){letter-spacing:normal}
+.hero{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 27%;background:radial-gradient(circle at 82% 65%,#126f6b,transparent 36%),var(--ink);color:#fffef6;border-radius:30px;padding:clamp(26px,4vw,44px);gap:12px}
+.hero span{color:var(--lime);font-size:.9rem;font-weight:650}
+.hero p{font-size:1.07rem;line-height:1.55;max-width:37rem;color:#f5fbf0}
+.defs{display:block;position:absolute}
+.brand,.hero h1,h2{font-family:Georgia,"Songti SC",serif}
+.seal{color:#fff6df;background:#ad3e28;letter-spacing:.04em;border-radius:4px;padding:.3em .4em;border:3px double #fff6df;font-size:.77em;transform:rotate(-5deg)}
+.print{display:block;width:100%;aspect-ratio:1;background:#fff9e8;border-radius:50%;overflow:hidden;border:3px solid var(--ink);box-shadow:0 0 0 2px #cfb887,0 4px 12px #153b3b33}
+.hero .print{width:90%;justify-self:center;box-shadow:0 0 0 2px #cfb887,0 0 0 5px #f8da8c}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8%;padding:0 4%;text-align:center;margin-bottom:18px}
+.pair h3{margin-top:13px}
+.current .print{border-color:#ad3e28}
+.solved .current .print{border-color:var(--leaf)}
+.current use:first-child{transition:transform .3s ease-out}
+@media(prefers-reduced-motion:reduce){.current use:first-child{transition:none}}
+.deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,31%);align-items:start;gap:24px;margin-top:24px}
+section,aside{background:white;border:1px solid var(--line);padding:clamp(22px,3vw,32px);border-radius:24px;min-width:0}
+section+section{margin-top:20px}
+.demo h3{font-weight:610;font-size:1rem}
+.demo h2{margin-bottom:20px}
+.solved .feedback{color:var(--leaf);font-weight:650}
+.demo button{margin-top:16px;padding:10px 24px;color:#fff6d7;background:var(--ink);border:0;border-radius:99px;box-shadow:0 3px 0 #052b32}
+.demo button:hover{background:var(--leaf)}
+.demo button:active{transform:translateY(2px);box-shadow:none}
+ol{list-style:none;margin:0;padding:0;counter-reset:step}
+li{position:relative;counter-increment:step;padding-left:47px;margin-top:26px}
+li::before{display:grid;place-items:center;position:absolute;left:0;top:-4px;content:counter(step);width:32px;height:32px;border-radius:50%;background:var(--lime);font-weight:700}
+.policy+.policy{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.policy h2{font-size:1.18rem}
+aside{padding:24px;background:#dcf4ee;border-color:#bfddd6}
+aside p,aside a{font-size:.96rem}
+aside h2{font-size:1.15rem}
+aside a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:620}
+aside a{max-width:100%}
+.cross{width:100%;border-top:1px solid #abcfc6;text-decoration:none;line-height:1.3;padding-top:12px;margin-top:12px}
+.cross:hover{text-decoration:underline}
+.cross span{font-size:1.24rem}
+.faq{padding-bottom:12px}
+details:first-of-type{margin-top:7px}
+details+details{border-top:1px solid var(--line)}
+summary{position:relative;list-style:none;padding:19px 32px 19px 0;min-height:48px;cursor:pointer;font-weight:620}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:3px;top:14px;font-size:1.42rem;color:var(--leaf);font-weight:490}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 18px}
+footer{font-size:.89rem;flex-wrap:wrap;color:var(--text);padding:24px 0 42px}
+@media(max-width:880px){nav,main,footer{width:calc(100% - 40px)}.deck{gap:16px;margin-top:16px}}
+@media(max-width:770px){.deck{grid-template-columns:minmax(0,1fr)}.hero{grid-template-columns:minmax(0,1fr) 22%}}
+@media(max-width:570px){nav,main,footer{width:calc(100% - 28px)}nav{padding:14px 0;gap:6px}.brand{font-size:1.12rem;gap:7px}.hero{display:block;padding:25px 21px}.hero .print{display:none}.hero p{font-size:1rem}select{padding:8px}.hero span{font-size:.81rem}.deck{margin-top:14px;gap:14px}section,aside{padding:20px;border-radius:21px}section+section{margin-top:14px}li{padding-left:39px}.demo button{width:100%}}
+@media(max-width:350px){.brand{font-size:.97rem}select{font-size:.9rem;max-width:110px}}
+@media print{.hero{display:block;background:none;color:var(--ink);padding:10px 0}.hero .print,select,footer,.cross,.demo button{display:none}.hero p,.hero span{color:var(--text)}.deck{display:block}section,aside{border:0;padding:0;margin-top:18px}.policy,li,.demo{break-inside:avoid}details>*{display:block}}
+</style>
+</head>
+<body><svg aria-hidden="true" width="0" height="0" class="defs"><defs><g id="sky"><circle cx="211" cy="153" r="78" fill="#f45435"/><path fill="#ff9951" d="M135 169H287Q280 197 257 216H165Q143 200 135 169"/><path fill="#fff2d2" d="M61 149Q108 143 150 144L185 150 132 151 169 156H64ZM192 187Q237 182 272 184L337 189H248L282 194H214Z"/><g transform="translate(280 99) rotate(6) scale(0.64)"><path fill="#113e40" d="M-24 -7Q-12 -10 0 0Q11 -10 24 -7Q10 -6 0 6Q-10 -5 -24 -7"/></g><g transform="translate(318 75) rotate(-12) scale(0.45)"><path fill="#113e40" d="M-24 -7Q-12 -10 0 0Q11 -10 24 -7Q10 -6 0 6Q-10 -5 -24 -7"/></g><g transform="translate(310 116) rotate(12) scale(0.36)"><path fill="#113e40" d="M-24 -7Q-12 -10 0 0Q11 -10 24 -7Q10 -6 0 6Q-10 -5 -24 -7"/></g></g><g id="trees"><path fill="#c3dabb" d="M-6 145L48 158 97 131 115 160 141 173 169 248 212 209 224 216 252 177 276 172 294 136 319 130 338 64 364 52 380 87 430 136 477 87 505 85 544 24 610 38V445H-6Z"/><path fill="#72b59a" d="M-10 366V189L54 142 85 191 112 208 136 256 160 259 193 277 221 249 262 246 291 174 307 162 326 207 344 177 363 104 386 88 400 92 412 70 427 88 437 151 449 196 474 169 492 159 508 170 538 122 559 112 623 145V410L330 423Z"/><path fill="#499a84" d="M186 358L261 286 282 230 296 190 304 196 284 281 310 253 333 213 348 217 365 139 372 157 387 98 381 212 409 141 414 90 426 148 437 220 463 250 472 313 409 397ZM411 225L480 185 489 172 476 253 516 214 537 156 546 180 564 141 608 173V391H435Z"/><path fill="#c3dabb" d="M18 262L81 246 174 256 198 264 269 259 301 265 237 269 263 275 113 274 179 282H48ZM391 194L442 188 529 191 488 196 527 201 430 203 456 197Z"/><path fill="none" stroke="#c3dabb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M377 121l-17 72 -11 34M395 107l-6 35M417 101l8 66 8 24M486 183l-8 29M523 181l11 -30M271 242l12 -26M311 178l13 43"/><g transform="translate(296 181) rotate(0) scale(0.31)"><path fill="#267967" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(305 183) rotate(0) scale(0.22)"><path fill="#267967" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(374 109) rotate(0) scale(0.28)"><path fill="#267967" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(381 100) rotate(0) scale(0.24)"><path fill="#267967" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(422 90) rotate(0) scale(0.29)"><path fill="#267967" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(489 170) rotate(0) scale(0.23)"><path fill="#267967" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(537 141) rotate(0) scale(0.33)"><path fill="#267967" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><path fill="#8bcab0" d="M-10 395Q164 374 269 410L367 383 620 358V620H-10Z"/><path fill="#267967" d="M180 389L243 354 263 315 296 299 309 255 329 243 389 243 418 212 451 214 473 268 507 246 520 210 549 189 577 210 610 187V426L501 448 369 428 324 387 274 416 201 416Z"/><path fill="#1e5d55" d="M355 415L389 267 400 263 407 323 418 303 437 234 453 253 462 341 494 298 532 286 544 245 565 235 606 243 608 433 519 431 458 454ZM260 397L282 337 302 315 313 283 329 275 317 400Z"/><path fill="#ceebc7" d="M325 249Q363 236 391 245C371 313 395 338 359 409L301 412Q343 335 325 249Z"/><path fill="#fff2d2" d="M339 247L361 245Q344 307 352 329L319 419 309 414Q342 337 339 247M373 246L385 245Q376 304 371 345L357 390 365 340Z"/><path fill="none" stroke="#267967" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M331 256Q338 326 321 364M367 253L363 302 357 349M377 325l-5 27"/><path fill="#deebc9" d="M170 425L305 414 284 402 314 401 320 390 331 397 353 383 354 399 376 395 373 405 437 415 386 419 474 424 341 429 373 437 238 435Z"/><path fill="#206458" d="M-5 322L114 297 197 301 232 318 251 320 258 336 247 349 266 385 288 397 274 421 157 450 41 422Z"/><path fill="#113e40" d="M97 344L176 319 232 328 196 339 220 341 170 392 254 389 269 403 230 409 262 415 180 427 91 416Z"/><g transform="translate(105 324) rotate(0) scale(0.92)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(138 320) rotate(0) scale(0.65)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(163 325) rotate(0) scale(0.72)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(256 328) rotate(0) scale(0.44)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(308 258) rotate(0) scale(0.37)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(416 229) rotate(0) scale(0.43)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(450 228) rotate(0) scale(0.7)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(470 280) rotate(0) scale(0.48)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(507 277) rotate(0) scale(0.72)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(525 239) rotate(0) scale(0.87)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(580 231) rotate(0) scale(0.78)"><path fill="#113e40" d="M-2 0L-3 -19 -24 -15 -11 -28 -22 -25 -8 -41 -17 -37 -5 -54 -13 -50 0 -79 12 -53 5 -54 17 -36 9 -39 23 -25 10 -28 25 -14 3 -19 2 0Z"/></g><g transform="translate(207 324) rotate(0) scale(0.81)"><path fill="#113e40" d="M-49 0H49V-5H40V-10H-40V-5H-49Z"/><path fill="#de412c" d="M-32 -10V-50H32V-10H26V-40H3V-10H-3V-40H-26V-10ZM-36 -14H36V-18H-36Z"/><path fill="none" stroke="#de412c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-20 -11v-6m10 6v-6m19 6v-6m10 6v-6"/><path fill="#113e40" d="M-58 -63Q-37 -48 -6 -79L0 -92 6 -79Q37 -48 58 -63Q53 -49 31 -46H-32Q-52 -49 -58 -63"/><path fill="#fcc963" d="M-50 -57Q-27 -51 -8 -71Q-21 -51 -50 -57M-29 -53L-4 -72 -15 -57ZM-5 -58L0 -73 6 -57ZM10 -69Q24 -54 42 -55Q23 -51 10 -69"/><circle cx="0" cy="-88" r="3" fill="#de412c"/><circle cx="-15" cy="-33" r="5" fill="#fcc963"/><circle cx="15" cy="-33" r="5" fill="#fcc963"/></g><path fill="none" stroke="#fff2d2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M229 449h98m38 -2h62m-174 17h119m-78 17h95m-144 9h74m-84 24h142m-84 23h48M169 468h35"/><path fill="#113e40" d="M-8 380L77 369 126 406 143 433 180 449 242 453 259 483 239 497 273 503 298 539 341 545 294 567 272 617H-8ZM345 620L364 548 416 521 430 470 458 449 523 428 584 376 618 382V620Z"/><path fill="#267967" d="M143 449L224 459 191 464 162 490 166 464ZM226 475L243 464 252 480 224 496 235 478ZM212 529L261 510 276 533 233 554 252 533ZM410 525L440 476 509 451 461 489 484 483 450 512 483 503 418 550Z"/><path fill="#113e40" d="M21 466Q116 391 78 298L39 254 29 180 49 188 62 242 106 278 134 226 127 198 139 187 149 228 114 301Q134 353 98 439ZM96 320L141 282 197 266 227 230 235 237 206 279 154 296 102 348ZM131 235L176 209 187 174 195 184 187 222 132 251Z"/><path fill="none" stroke="#267967" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M48 226L56 247 99 295 103 342 95 387M115 313l31 -22 36 -9M115 283l24 -50"/><g transform="translate(44 184) rotate(-17) scale(1.3)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(91 216) rotate(9) scale(0.9)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(157 188) rotate(-9) scale(1.06)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(211 188) rotate(11) scale(0.69)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(182 218) rotate(1) scale(0.64)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(241 232) rotate(9) scale(0.9)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(186 242) rotate(-7) scale(0.57)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(43 289) rotate(-12) scale(1.3)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(150 293) rotate(1) scale(0.73)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(530 339) rotate(-8) scale(1.19)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(488 364) rotate(9) scale(0.89)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><g transform="translate(580 294) rotate(-4) scale(1.64)"><path fill="#113e40" d="M-62 4L-54 0 -56 -2 -48 -5 -50 -8 -42 -10 -45 -13 -38 -15 -39 -19 -28 -19 -32 -24 -21 -23 -23 -29 -14 -27 -11 -32 -4 -30 -2 -36 5 -30 11 -31 15 -25 23 -26 22 -21 34 -23 32 -18 42 -18 41 -13 48 -13 46 -9 56 -7 53 -3 65 3 51 4 42 9 29 6 15 11 -1 7 -14 9 -28 6 -44 9Z"/><path fill="#267967" d="M-53 0Q-33 -16 -14 -13L-29 -9 -22 -8ZM-23 -21L-8 -28 1 -28 -13 -23 -8 -21ZM-6 -7L6 -18 19 -20 7 -14 14 -14ZM20 0L32 -9 46 -7 30 -5 36 -3Z"/><path fill="none" stroke="#267967" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-31 0l8 -4m3 3 6 -5m29 7 4 -5m-15 0 4 -4"/></g><path fill="#113e40" d="M517 459L535 391 505 368 481 357 515 358 544 374 557 315 589 306 561 448ZM528 402L460 374 519 390 537 365Z"/><path fill="none" stroke="#267967" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M510 462l-35 45 24 -11M145 454l12 13 -30 54M236 508l-43 31M236 562l41 -19M551 358l-9 49"/></g></defs></svg>
+<header><nav>
+<a href="https://www.astrochannel.one/astroink/support.html" data-link="https://www.astrochannel.one/astroink/support.html" class="brand"><span class="seal" aria-hidden="true">月窗</span><b>AstroInk</b></a>
+<select aria-label="Language" hidden>
+<option value="en" lang="en">English</option>
+<option value="zh" lang="zh-Hans">简体中文</option>
+<option value="es" lang="es">Español</option>
+<option value="fr" lang="fr">Français</option>
+<option value="de" lang="de">Deutsch</option>
+<option value="ja" lang="ja">日本語</option>
+<option value="ko" lang="ko">한국어</option>
+</select></nav></header><main>
+<article data-key="en" lang="en" data-label="Language">
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>How to play AstroInk</h1><p>Turn the printing plates until the picture matches the original. Start with the position of the sun.</p></div><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>Try the first move</h2>
+<div class="pair"><div class="goal"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg><h3>Original print</h3></div>
+<div class="current"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(60 300 300)"/><use href="#trees"/></svg><h3>Your print</h3></div></div>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="The sun and birds are back in place. Both prints match." data-off="Turn the sky plate one step to the left. Watch the sun and the birds.">Turn the sky plate one step to the left. Watch the sun and the birds.</p>
+<button type="button" data-on="Try again" data-off="Turn left" hidden>Turn left</button></section>
+<section><h2>From the first turn to a finished print</h2><ol>
+<li><h3>Compare the pictures</h3><p>Tap the picture or its thumbnail to see the original. Look for a landmark such as a sun, roof or boat.</p></li>
+<li><h3>Choose a plate</h3><p>Select an available plate below the picture. Tap a turn button or drag in an arc on the picture. A check mark shows an aligned plate.</p></li>
+<li><h3>Find your next move</h3><p>Try Hint to see which plate and direction to use. Undo reverses a move. Reset restarts the current puzzle.</p></li>
+<li><h3>Keep a print</h3><p>After you finish, open the export option. Choose a destination in the system share sheet or dismiss it to return to the game.</p></li>
+</ol></section><section class="faq"><h2>Common questions</h2>
+<details><summary>Why did a second plate turn?</summary><p>In the last chapter, a dashed border marks the plate to the right that turns in reverse. Try aligning plates from left to right.</p></details>
+<details><summary>Can I replay yesterday’s puzzle?</summary><p>Yes. Open Gallery to choose from the last seven days, including today, based on your device’s local date.</p></details>
+<details><summary>Can I improve my score?</summary><p>Replay a puzzle to try fewer moves. Your best result is stored on this device. There is no online leaderboard.</p></details>
+<details><summary>Do I need internet access?</summary><p>The puzzles work offline. An app you choose for sharing may need a connection.</p></details>
+</section>
+</div>
+<aside><h2>Contact AstroBridge</h2><p>Tell us your app version, phone operating system, puzzle and what happened. Leave out personal information.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astroink/privacy.html?lang=en" class="cross"><b>Privacy policy</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="zh" lang="zh-Hans" data-label="语言" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>《月窗》玩法指南</h1><p>转动彩版，让画面与原画重合。第一次试试从太阳的位置入手。</p></div><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>试着转动第一层</h2>
+<div class="pair"><div class="goal"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg><h3>原画</h3></div>
+<div class="current"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(60 300 300)"/><use href="#trees"/></svg><h3>你的画作</h3></div></div>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="太阳和飞鸟都归位了，两幅画完全重合。" data-off="让天空这一层向左转一格，留意太阳和飞鸟的位置。">让天空这一层向左转一格，留意太阳和飞鸟的位置。</p>
+<button type="button" data-on="再试一次" data-off="向左转一格" hidden>向左转一格</button></section>
+<section><h2>从第一步到套印完成</h2><ol>
+<li><h3>对照原画</h3><p>轻点画面或缩略图查看原画，先找太阳、屋檐或小船等明显的细节。</p></li>
+<li><h3>选择彩版</h3><p>选中画面下方可用的一层，点左右旋转按钮，或在画面上沿弧线滑动。对齐的彩版会显示对勾。</p></li>
+<li><h3>尝试下一步</h3><p>点「提示」查看该转哪一层、往哪边转。「撤销」退回上一步，「重置」从头开始本题。</p></li>
+<li><h3>保留画作</h3><p>完成后点「分享画作」，在系统分享菜单中选择去向，也可以直接取消并返回。</p></li>
+</ol></section><section class="faq"><h2>常见问题</h2>
+<details><summary>为什么旁边一层也转了？</summary><p>最后一章会联动。右边虚线框标出的相邻彩版会反向转动，试试按从左到右的顺序对齐。</p></details>
+<details><summary>能补玩昨天的题吗？</summary><p>可以。打开「画册」，选择含今天在内最近七天的题目。「每日一印」按设备本地日期生成。</p></details>
+<details><summary>能刷新最佳步数吗？</summary><p>重玩同一题，尝试用更少的步数完成。最佳记录保存在这台设备上，没有线上排行榜。</p></details>
+<details><summary>离线可以玩吗？</summary><p>解谜无需联网。分享时，你选择的其他应用可能需要网络。</p></details>
+</section>
+</div>
+<aside><h2>联系 AstroBridge</h2><p>请说明应用版本、手机系统、关卡和遇到的问题。请勿提供个人资料。</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astroink/privacy.html?lang=zh" class="cross"><b>隐私政策</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="es" lang="es" data-label="Idioma" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>Cómo jugar a AstroInk</h1><p>Gira las planchas hasta que el grabado coincida con el modelo. Fíjate primero en el sol.</p></div><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>Prueba el primer giro</h2>
+<div class="pair"><div class="goal"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg><h3>Modelo</h3></div>
+<div class="current"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(60 300 300)"/><use href="#trees"/></svg><h3>Tu grabado</h3></div></div>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="El sol y los pájaros vuelven a su lugar. Los grabados coinciden." data-off="Gira la plancha del cielo un paso a la izquierda. Observa el sol y los pájaros.">Gira la plancha del cielo un paso a la izquierda. Observa el sol y los pájaros.</p>
+<button type="button" data-on="Repetir" data-off="Girar a la izquierda" hidden>Girar a la izquierda</button></section>
+<section><h2>Del primer giro a la estampa final</h2><ol>
+<li><h3>Compara las imágenes</h3><p>Toca la imagen o la miniatura para ver el modelo. Busca una referencia, como el sol, un tejado o una barca.</p></li>
+<li><h3>Elige una plancha</h3><p>Selecciona una plancha disponible bajo la imagen. Usa los botones de giro o traza un arco con el dedo sobre el dibujo. Una marca indica que la plancha está alineada.</p></li>
+<li><h3>Busca el siguiente paso</h3><p>Pista te indica qué plancha girar y en qué dirección. Deshacer revierte el último giro. Reiniciar devuelve el puzle al principio.</p></li>
+<li><h3>Conserva tu grabado</h3><p>Al terminar, pulsa Compartir. Elige un destino en el menú del sistema o ciérralo para volver al juego.</p></li>
+</ol></section><section class="faq"><h2>Preguntas frecuentes</h2>
+<details><summary>¿Por qué gira otra plancha a la vez?</summary><p>En el último capítulo, un borde discontinuo señala la plancha de la derecha que gira al revés. Prueba a alinearlas de izquierda a derecha.</p></details>
+<details><summary>¿Puedo repetir la estampa de ayer?</summary><p>Sí. En la galería puedes elegir entre los últimos siete días, incluido hoy, según la fecha local del dispositivo.</p></details>
+<details><summary>¿Cómo mejoro mi récord?</summary><p>Repite el puzle en menos pasos. Los récords se guardan en este dispositivo. No hay clasificación en línea.</p></details>
+<details><summary>¿Necesito internet?</summary><p>Puedes jugar sin conexión. La app que elijas para compartir puede requerir acceso a internet.</p></details>
+</section>
+</div>
+<aside><h2>Contacta con AstroBridge</h2><p>Indica la versión de la app, el sistema operativo, el puzle y qué ha ocurrido. Omite los datos personales.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astroink/privacy.html?lang=es" class="cross"><b>Política de privacidad</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="fr" lang="fr" data-label="Langue" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>Comment jouer à AstroInk</h1><p>Tournez les planches pour retrouver le paysage du modèle. Commencez par observer le soleil.</p></div><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>Essayez le premier geste</h2>
+<div class="pair"><div class="goal"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg><h3>Modèle</h3></div>
+<div class="current"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(60 300 300)"/><use href="#trees"/></svg><h3>Votre estampe</h3></div></div>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="Le soleil et les oiseaux ont retrouvé leur place. Les deux estampes sont identiques." data-off="Tournez la planche du ciel d’un cran vers la gauche. Suivez le soleil et les oiseaux.">Tournez la planche du ciel d’un cran vers la gauche. Suivez le soleil et les oiseaux.</p>
+<button type="button" data-on="Rejouer" data-off="Tourner à gauche" hidden>Tourner à gauche</button></section>
+<section><h2>Du premier geste à l’estampe finale</h2><ol>
+<li><h3>Comparer les images</h3><p>Touchez l’image ou sa miniature pour voir le modèle. Prenez un repère, par exemple le soleil, un toit ou une barque.</p></li>
+<li><h3>Choisir une planche</h3><p>Sélectionnez une planche disponible sous l’image. Utilisez les boutons de rotation ou tracez un arc sur le dessin. Une coche indique que la planche est alignée.</p></li>
+<li><h3>Trouver le prochain coup</h3><p>Indice vous montre quelle planche tourner et dans quel sens. Annuler revient un coup en arrière. Recommencer rétablit le puzzle initial.</p></li>
+<li><h3>Conserver l’estampe</h3><p>Une fois le puzzle terminé, touchez Partager. Choisissez une destination dans le menu du système ou fermez-le pour revenir au jeu.</p></li>
+</ol></section><section class="faq"><h2>Questions fréquentes</h2>
+<details><summary>Pourquoi deux planches tournent-elles ensemble ?</summary><p>Au dernier chapitre, un contour en pointillé indique la planche de droite qui tourne en sens inverse. Essayez de les aligner de gauche à droite.</p></details>
+<details><summary>Puis-je rejouer l’estampe d’hier ?</summary><p>Oui. La galerie propose les sept derniers jours, aujourd’hui compris, selon la date locale de votre appareil.</p></details>
+<details><summary>Comment battre mon record ?</summary><p>Rejouez un puzzle en moins de coups. Votre record reste sur cet appareil. Il n’y a pas de classement en ligne.</p></details>
+<details><summary>Faut-il une connexion internet ?</summary><p>Les puzzles fonctionnent hors ligne. Le service choisi pour partager une estampe peut nécessiter une connexion.</p></details>
+</section>
+</div>
+<aside><h2>Contacter AstroBridge</h2><p>Indiquez la version de l’app, le système, le puzzle et le problème rencontré. Évitez toute information personnelle.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astroink/privacy.html?lang=fr" class="cross"><b>Politique de confidentialité</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="de" lang="de" data-label="Sprache" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>So spielst du AstroInk</h1><p>Drehe die Platten, bis das Bild zur Vorlage passt. Achte zuerst auf die Sonne.</p></div><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>Probiere die erste Drehung</h2>
+<div class="pair"><div class="goal"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg><h3>Vorlage</h3></div>
+<div class="current"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(60 300 300)"/><use href="#trees"/></svg><h3>Dein Druck</h3></div></div>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="Sonne und Vögel sind wieder an ihrem Platz. Beide Drucke stimmen überein." data-off="Drehe die Platte mit dem Himmel einen Schritt nach links. Beobachte Sonne und Vögel.">Drehe die Platte mit dem Himmel einen Schritt nach links. Beobachte Sonne und Vögel.</p>
+<button type="button" data-on="Noch einmal" data-off="Nach links drehen" hidden>Nach links drehen</button></section>
+<section><h2>Von der ersten Drehung zum fertigen Bild</h2><ol>
+<li><h3>Bilder vergleichen</h3><p>Tippe auf das Bild oder die Miniatur, um die Vorlage zu sehen. Suche dir einen Anhaltspunkt wie die Sonne, ein Dach oder ein Boot.</p></li>
+<li><h3>Platte auswählen</h3><p>Wähle unter dem Bild eine verfügbare Platte. Nutze die Drehtasten oder ziehe mit dem Finger einen Bogen auf dem Bild. Ein Häkchen zeigt die richtige Ausrichtung an.</p></li>
+<li><h3>Nächsten Zug finden</h3><p>Tipp zeigt dir Platte und Drehrichtung. Mit Zurück nimmst du den letzten Zug zurück. Neustart setzt das aktuelle Rätsel zurück.</p></li>
+<li><h3>Druck behalten</h3><p>Wähle nach dem letzten Zug „Bild teilen“. Wähle ein Ziel im Teilen-Menü des Systems oder schließe es, um zum Spiel zurückzukehren.</p></li>
+</ol></section><section class="faq"><h2>Häufige Fragen</h2>
+<details><summary>Warum dreht sich eine zweite Platte mit?</summary><p>Im letzten Kapitel dreht sich die rechte Nachbarplatte in Gegenrichtung. Du erkennst sie am gestrichelten Rahmen. Probiere es von links nach rechts.</p></details>
+<details><summary>Kann ich den gestrigen Tagesdruck wiederholen?</summary><p>Ja. In der Galerie findest du die letzten sieben Tage einschließlich heute. Es gilt das lokale Datum deines Geräts.</p></details>
+<details><summary>Wie verbessere ich meinen Rekord?</summary><p>Löse ein Rätsel erneut mit weniger Zügen. Der Rekord bleibt auf diesem Gerät. Es gibt keine Online-Rangliste.</p></details>
+<details><summary>Brauche ich eine Internetverbindung?</summary><p>Die Rätsel funktionieren offline. Zum Teilen braucht die gewählte App eventuell eine Internetverbindung.</p></details>
+</section>
+</div>
+<aside><h2>Kontakt zu AstroBridge</h2><p>Nenne uns App-Version, Betriebssystem und Rätsel und beschreibe das Problem. Lass persönliche Angaben weg.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astroink/privacy.html?lang=de" class="cross"><b>Datenschutzerklärung</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="ja" lang="ja" data-label="言語" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>月の窓の遊び方</h1><p>版木を回して、お手本と同じ風景に仕上げましょう。まずは太陽の位置に注目。</p></div><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>最初の一手を試す</h2>
+<div class="pair"><div class="goal"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg><h3>お手本</h3></div>
+<div class="current"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(60 300 300)"/><use href="#trees"/></svg><h3>今の版画</h3></div></div>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="太陽も鳥も元の位置に戻り、お手本と重なりました。" data-off="空の版木を左に一目盛り。太陽と鳥がどう動くか見てみましょう。">空の版木を左に一目盛り。太陽と鳥がどう動くか見てみましょう。</p>
+<button type="button" data-on="もう一度" data-off="左に一目盛り回す" hidden>左に一目盛り回す</button></section>
+<section><h2>最初の一手から完成まで</h2><ol>
+<li><h3>お手本を見る</h3><p>絵かサムネイルをタップしてお手本を開きます。太陽や屋根、舟など、目印を一つ決めましょう。</p></li>
+<li><h3>版木を選ぶ</h3><p>絵の下で動かせる版木を選び、左右のボタンを押すか、絵の上で弧を描きます。位置が合うとチェックが付きます。</p></li>
+<li><h3>次の一手を探す</h3><p>「ヒント」で版木と回す向きを確認できます。「一手戻す」で直前の操作を取り消し、「リセット」で最初からやり直せます。</p></li>
+<li><h3>版画を手元に残す</h3><p>完成後に書き出しを選び、端末の共有メニューで送り先を選びます。何も送らずに閉じてもかまいません。</p></li>
+</ol></section><section class="faq"><h2>よくある質問</h2>
+<details><summary>隣の版木も回るのはなぜ？</summary><p>最後の章では、右隣の点線で囲まれた版木が逆向きに回ります。左から順に合わせてみましょう。</p></details>
+<details><summary>昨日の問題も遊べますか？</summary><p>はい。画集では端末の日付を基準に、今日を含む直近7日分を選べます。</p></details>
+<details><summary>記録を更新するには？</summary><p>同じ問題に再挑戦して、より少ない手数で完成させましょう。自己ベストは端末内に残ります。オンラインランキングはありません。</p></details>
+<details><summary>通信は必要ですか？</summary><p>オフラインで遊べます。共有先のアプリによってはインターネット接続が必要です。</p></details>
+</section>
+</div>
+<aside><h2>AstroBridgeへのお問い合わせ</h2><p>アプリのバージョン、OS、問題が起きたパズルと状況をお知らせください。個人情報は記載しないでください。</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astroink/privacy.html?lang=ja" class="cross"><b>プライバシーポリシー</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="ko" lang="ko" data-label="언어" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>달빛 창 이용 방법</h1><p>목판을 돌려 본보기와 같은 그림을 완성하세요. 처음에는 해가 어디에 있는지 살펴보세요.</p></div><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>첫 수를 시도해 보세요</h2>
+<div class="pair"><div class="goal"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(0 300 300)"/><use href="#trees"/></svg><h3>본보기</h3></div>
+<div class="current"><svg viewBox="0 0 600 600" aria-hidden="true" class="print"><use href="#sky" transform="rotate(60 300 300)"/><use href="#trees"/></svg><h3>내 판화</h3></div></div>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="해와 새가 제자리로 돌아왔어요. 두 그림이 같아졌습니다." data-off="하늘이 그려진 목판을 왼쪽으로 한 칸 돌려 해와 새가 어떻게 움직이는지 보세요.">하늘이 그려진 목판을 왼쪽으로 한 칸 돌려 해와 새가 어떻게 움직이는지 보세요.</p>
+<button type="button" data-on="다시 해보기" data-off="왼쪽으로 한 칸" hidden>왼쪽으로 한 칸</button></section>
+<section><h2>첫 수부터 판화 완성까지</h2><ol>
+<li><h3>본보기 확인하기</h3><p>그림이나 작은 미리보기를 눌러 본보기를 엽니다. 해, 지붕, 배처럼 눈에 잘 띄는 부분을 찾아보세요.</p></li>
+<li><h3>목판 고르기</h3><p>그림 아래의 목판 중 움직일 수 있는 것을 고르세요. 회전 버튼을 누르거나 그림 위에서 손가락으로 호를 그리세요. 제자리에 맞으면 체크 표시가 나타납니다.</p></li>
+<li><h3>다음 수 찾기</h3><p>힌트를 누르면 목판과 회전 방향을 알려 줍니다. 한 수 취소로 되돌리거나 처음부터 다시 풀 수도 있어요.</p></li>
+<li><h3>판화 간직하기</h3><p>완성한 뒤 내보내기를 선택하세요. 시스템 공유 메뉴에서 보낼 곳을 고르거나 아무것도 보내지 않고 닫을 수 있습니다.</p></li>
+</ol></section><section class="faq"><h2>자주 묻는 질문</h2>
+<details><summary>옆 목판은 왜 같이 돌아가나요?</summary><p>마지막 장에서는 점선으로 표시된 바로 오른쪽 목판이 반대로 돌아갑니다. 왼쪽부터 차례로 맞춰 보세요.</p></details>
+<details><summary>어제 문제도 다시 풀 수 있나요?</summary><p>네. 화첩에서 기기의 현지 날짜를 기준으로 오늘을 포함한 최근 7일의 문제를 고를 수 있습니다.</p></details>
+<details><summary>최고 기록을 바꾸려면 어떻게 하나요?</summary><p>같은 문제를 더 적은 횟수로 풀어 보세요. 최고 기록은 이 기기에 저장됩니다. 온라인 순위표는 없습니다.</p></details>
+<details><summary>인터넷 연결이 필요한가요?</summary><p>오프라인으로 플레이할 수 있습니다. 공유할 때 선택한 다른 앱에는 인터넷 연결이 필요할 수 있습니다.</p></details>
+</section>
+</div>
+<aside><h2>AstroBridge에 문의하기</h2><p>앱 버전, 운영체제, 퍼즐과 발생한 문제를 알려 주세요. 개인정보는 제외해 주세요.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astroink/privacy.html?lang=ko" class="cross"><b>개인정보 처리방침</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+</main><footer><span>© 2026 AstroBridge Technology Limited</span>
+<a href="https://www.astrochannel.one/astroink/privacy.html" data-link="https://www.astrochannel.one/astroink/privacy.html">Privacy policy</a></footer>
+<script>(()=>{
+  const picker=document.querySelector('select');
+  const panels=[...document.querySelectorAll('article[lang]')];
+  const supported=panels.map(p=>p.dataset.key);
+  function lang(){
+    const urlValue=new URL(location.href).searchParams.get('lang');
+    return [urlValue,...(navigator.languages || []),navigator.language]
+      .filter(Boolean).map(tag=>tag.toLowerCase().split(/[-_]/)[0])
+      .find(k=>supported.includes(k)) || 'en';
+  }
+  function render(key){
+    const selected=panels.find(p=>p.dataset.key===key);
+    if(!selected)return;
+    panels.forEach(p=>{p.hidden=p!==selected});
+    picker.value=key;
+    picker.setAttribute('aria-label',selected.dataset.label);
+    document.documentElement.lang=selected.lang;
+    document.title=selected.querySelector('h1').textContent+' · AstroInk';
+    document.querySelector('meta[name="description"]').content=selected.querySelector('.hero p').textContent;
+    document.querySelectorAll('[data-link]').forEach(a=>a.setAttribute('href',a.dataset.link+'?lang='+key));
+    document.querySelector('footer a').textContent=selected.querySelector('.cross b').textContent;
+  }
+  document.querySelectorAll('.demo').forEach(demo=>{
+    const button=demo.querySelector('button');
+    const sky=demo.querySelector('.current use');
+    const message=demo.querySelector('.feedback');
+    let solved=false;
+    button.hidden=false;
+    button.addEventListener('click',()=>{
+      sky.setAttribute('transform','rotate('+(solved?60:0)+' 300 300)');
+      solved=!solved;
+      const which=solved?'on':'off';
+      message.textContent=message.dataset[which];
+      button.textContent=button.dataset[which];
+      demo.classList.toggle('solved',solved);
+    });
+  });
+  render(lang());
+  picker.hidden=false;
+  picker.addEventListener('change',()=>{
+    render(picker.value);
+    if(location.protocol==='https:'||location.protocol==='http:'){
+      const url=new URL(location.href);url.searchParams.set('lang',picker.value);
+      try{history.replaceState(null,'',url.href)}catch{}
+    }
+  });
+})();
+</script>
+</body></html>

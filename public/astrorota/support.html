@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f6ef">
+<meta name="description" content="The next shared day off appears above the calendar. The two dots under each date show your shift first, then the other person’s.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-AFfiYu6O/OXGeX11RnfWY219Aa9MLONZ1MdqCvx3UcU='; style-src 'sha256-Qo3gphhL7uVbqpI18fMx5H4u8AMNYYzVJJRbyDoqa8E='; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMTAyNCIgaGVpZ2h0PSIxMDI0Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeDI9Ii45MiIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMjM1NzU0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGEyODJjIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIGZpbGw9InVybCgjYmcpIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU2IDI1Nikgcm90YXRlKC0zMikiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNDIiPjxjaXJjbGUgY3g9Ii02MyIgcj0iMTEyIiBzdHJva2U9IiNiYWYzYWUiLz48Y2lyY2xlIGN4PSI2MyIgcj0iMTEyIiBzdHJva2U9IiNmZmM3NjUiLz48cGF0aCBkPSJNLTYzLTExMkExMTIgMTEyIDAgMCAxIDQ5IDAiIHN0cm9rZT0iI2JhZjNhZSIvPjwvZz48cGF0aCBkPSJNMTAwIDgydjU2bS0yOC0yOGg1NiIgc3Ryb2tlPSIjZmZmOGRhIiBzdHJva2Utd2lkdGg9IjE2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI0MTYiIGN5PSI0MDAiIHI9IjE3IiBmaWxsPSIjZmZlY2M0Ii8+PC9zdmc+Cg==">
+<link rel="canonical" href="https://www.astrochannel.one/astrorota/support.html">
+<title>How to use AstroRota · AstroRota</title>
+<style>:root{color-scheme:light;--paper:#f6f6ef;--ink:#143e3d;--text:#3d565d;--leaf:#236056;--lime:#ffc765;--coral:#fc684a;--line:#dfe5dc}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);margin:0;overflow-wrap:anywhere}
+:lang(ko){word-break:keep-all}
+a{text-underline-offset:.22em;color:var(--leaf)}
+a:hover{text-decoration-thickness:2px}
+button,select{background:white;font:inherit;color:var(--ink);border-radius:12px;border:1px solid #b1c7b8;cursor:pointer;min-height:44px;padding:6px 12px}
+button{font-weight:630;font-variant-numeric:tabular-nums}
+button:hover{background:#edf3e8}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:4px}
+nav,main,footer{width:min(1000px,calc(100% - 64px));margin:auto}
+nav,.brand,footer,.cross{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{padding:20px 0}
+.brand{text-decoration:none;color:var(--ink);font-size:1.4rem;letter-spacing:-.045em}
+.brand img{border-radius:12px}
+h1,h2,h3,p{margin:0}
+p{margin-top:7px;line-height:1.65;color:var(--text)}
+h1,h2,h3,summary{line-height:1.25;font-weight:720;text-wrap:balance;letter-spacing:-.022em}
+h1{font-size:clamp(2rem,4.5vw,3.15rem);letter-spacing:-.04em;line-height:1.12;margin:12px 0}
+h2{font-size:1.35rem}
+h3,summary{font-size:1.07rem}
+:lang(zh),:lang(ja){letter-spacing:normal}
+.hero{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 27%;background:radial-gradient(circle at 82% 65%,#126f6b,transparent 36%),var(--ink);color:#fffef6;border-radius:30px;padding:clamp(26px,4vw,44px);gap:12px}
+.hero span{color:var(--lime);font-size:.9rem;font-weight:650}
+.hero p{font-size:1.07rem;line-height:1.55;max-width:37rem;color:#f5fbf0}
+.hero .sun{display:block;width:100%;height:auto;border-radius:48% 48% 24px 24px}
+.brand img{border-radius:12px}
+table{table-layout:fixed;width:100%;text-align:center;line-height:1.4;border-collapse:separate;border-spacing:4px;font-size:clamp(.88rem,2vw,1rem)}
+th,td{padding:12px 7px;border-radius:10px}
+th{font-weight:650}
+th[scope=row]{text-align:left;padding-left:0}
+tbody td{background:#f4f3ec}
+.toggle{color:#fff;background:#464168}
+.solved .toggle{background:var(--lime);color:var(--ink)}
+.rest{background:#e6f2ed}
+.solved .rest{background:#c6f5b7}
+.demo .feedback{margin-top:18px}
+@media(max-width:480px){th,td{padding:9px 3px}table{border-spacing:3px}.brand img{width:36px;height:36px}}
+.deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,31%);align-items:start;gap:24px;margin-top:24px}
+section,aside{background:white;border:1px solid var(--line);padding:clamp(22px,3vw,32px);border-radius:24px;min-width:0}
+section+section{margin-top:20px}
+.demo h3{font-weight:610;font-size:1rem}
+.demo h2{margin-bottom:20px}
+.solved .feedback{color:var(--leaf);font-weight:650}
+.demo button{margin-top:16px;padding:10px 24px;color:#fff6d7;background:var(--ink);border:0;border-radius:99px;box-shadow:0 3px 0 #052b32}
+.demo button:hover{background:var(--leaf)}
+.demo button:active{transform:translateY(2px);box-shadow:none}
+ol{list-style:none;margin:0;padding:0;counter-reset:step}
+li{position:relative;counter-increment:step;padding-left:47px;margin-top:26px}
+li::before{display:grid;place-items:center;position:absolute;left:0;top:-4px;content:counter(step);width:32px;height:32px;border-radius:50%;background:var(--lime);font-weight:700}
+.policy+.policy{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
+.policy h2{font-size:1.18rem}
+aside{padding:24px;background:#e3f4de;border-color:#bfddd6}
+aside p,aside a{font-size:.96rem}
+aside h2{font-size:1.15rem}
+aside a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:620}
+aside a{max-width:100%}
+.cross{width:100%;border-top:1px solid #abcfc6;text-decoration:none;line-height:1.3;padding-top:12px;margin-top:12px}
+.cross:hover{text-decoration:underline}
+.cross span{font-size:1.24rem}
+.faq{padding-bottom:12px}
+details:first-of-type{margin-top:7px}
+details+details{border-top:1px solid var(--line)}
+summary{position:relative;list-style:none;padding:19px 32px 19px 0;min-height:48px;cursor:pointer;font-weight:620}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:3px;top:14px;font-size:1.42rem;color:var(--leaf);font-weight:490}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 18px}
+footer{font-size:.89rem;flex-wrap:wrap;color:var(--text);padding:24px 0 42px}
+@media(max-width:880px){nav,main,footer{width:calc(100% - 40px)}.deck{gap:16px;margin-top:16px}}
+@media(max-width:770px){.deck{grid-template-columns:minmax(0,1fr)}.hero{grid-template-columns:minmax(0,1fr) 22%}}
+@media(max-width:570px){nav,main,footer{width:calc(100% - 28px)}nav{padding:14px 0;gap:6px}.brand{font-size:1.12rem;gap:7px}.hero{display:block;padding:25px 21px}.hero .sun{display:none}.hero p{font-size:1rem}select{padding:8px}.hero span{font-size:.81rem}.deck{margin-top:14px;gap:14px}section,aside{padding:20px;border-radius:21px}section+section{margin-top:14px}li{padding-left:39px}.demo button{width:100%}}
+@media(max-width:350px){.brand{font-size:.97rem}select{font-size:.9rem;max-width:110px}}
+@media print{.hero{display:block;background:none;color:var(--ink);padding:10px 0}.hero .sun,select,footer,.cross,.demo button{display:none}.hero p,.hero span{color:var(--text)}.deck{display:block}section,aside{border:0;padding:0;margin-top:18px}.policy,li,.demo{break-inside:avoid}details>*{display:block}}
+</style>
+</head>
+<body>
+<header><nav>
+<a href="https://www.astrochannel.one/astrorota/support.html" data-link="https://www.astrochannel.one/astrorota/support.html" class="brand"><img alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMTAyNCIgaGVpZ2h0PSIxMDI0Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeDI9Ii45MiIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMjM1NzU0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGEyODJjIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIGZpbGw9InVybCgjYmcpIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU2IDI1Nikgcm90YXRlKC0zMikiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNDIiPjxjaXJjbGUgY3g9Ii02MyIgcj0iMTEyIiBzdHJva2U9IiNiYWYzYWUiLz48Y2lyY2xlIGN4PSI2MyIgcj0iMTEyIiBzdHJva2U9IiNmZmM3NjUiLz48cGF0aCBkPSJNLTYzLTExMkExMTIgMTEyIDAgMCAxIDQ5IDAiIHN0cm9rZT0iI2JhZjNhZSIvPjwvZz48cGF0aCBkPSJNMTAwIDgydjU2bS0yOC0yOGg1NiIgc3Ryb2tlPSIjZmZmOGRhIiBzdHJva2Utd2lkdGg9IjE2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSI0MTYiIGN5PSI0MDAiIHI9IjE3IiBmaWxsPSIjZmZlY2M0Ii8+PC9zdmc+Cg==" width="43" height="43"><b>AstroRota</b></a>
+<select aria-label="Language" hidden>
+<option value="en" lang="en">English</option>
+<option value="zh" lang="zh-Hans">简体中文</option>
+<option value="es" lang="es">Español</option>
+<option value="fr" lang="fr">Français</option>
+<option value="de" lang="de">Deutsch</option>
+<option value="ja" lang="ja">日本語</option>
+<option value="ko" lang="ko">한국어</option>
+</select></nav></header><main>
+<article data-key="en" lang="en" data-label="Language">
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>How to use AstroRota</h1><p>The next shared day off appears above the calendar. The two dots under each date show your shift first, then the other person’s.</p></div><svg class="sun" viewBox="0 0 180 164" aria-hidden="true">
+  <path d="M2 10Q110 21 165 156M0 26Q95 38 149 162M172 4Q77 60 55 159M200 13Q94 67 72 161" stroke="#286458" stroke-width="1" fill="none"/>
+  <circle cx="100" cy="76" r="49" fill="#ffcb74"/>
+  <path d="M10 111 Q63 55 121 96 T199 66 L199 125 11 125" fill="#628e76"/>
+  <path d="M-6 121Q49 77 105 104T199 93V155H0" fill="#256a5b"/>
+  <path d="M-2 118Q40 90 98 121L192 150V169H0" fill="#103e3e"/>
+  <path d="M19 128Q64 137 112 115Q149 98 190 133V170H20" fill="#103e3e"/>
+  <path d="M86 107h32m-24 5h48m-76 6h33m18 8h31M12 62q9-3 18 5 3-9 13-10m-4-16q6-2 12 4 2-6 9-7" stroke="#ffdda0" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="111" cy="91" r="5" fill="#123d3e"/><circle cx="126" cy="93" r="5" fill="#123d3e"/><path d="M103 106v-5q2-10 14-3q11-5 15 3v5" fill="#123d3e"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>Does Saturday count?</h2>
+<table aria-label="Does Saturday count?"><thead><tr><td></td><th scope="col">Friday</th><th scope="col">Saturday</th></tr></thead>
+<tbody><tr><th scope="row">Me</th><td class="toggle" data-off="Night shift" data-on="Day shift">Night shift</td><td class="rest">Off</td></tr>
+<tr><th scope="row">Other person</th><td>Day shift</td><td class="rest">Off</td></tr></tbody></table>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="Now neither person works Friday night. Saturday counts as a shared day off." data-off="Both people are off on Saturday. Your Friday night shift keeps Saturday out of the shared count.">Both people are off on Saturday. Your Friday night shift keeps Saturday out of the shared count.</p>
+<button type="button" data-on="Restore Friday night shift" data-off="Change Friday to a day shift" hidden>Change Friday to a day shift</button></section>
+<section><h2>Set up both schedules</h2><ol>
+<li><h3>Edit shifts</h3><p>Start with the sample. Replace both cycles with your own. You can compare schedules without entering anyone’s name.</p></li>
+<li><h3>Repeating cycle</h3><p>Choose the first day for each cycle. Enter 1 to 28 days in order. Tap a numbered entry to change it, or remove the last one. The cycle repeats before and after its start.</p></li>
+<li><h3>Change this date only</h3><p>Tap a date, set the shift and save. Select Use cycle to remove the exception. A night shift can affect the next day.</p></li>
+<li><h3>Export calendar</h3><p>Preview the days for the month on screen. Save calendar file opens the system share sheet with an ICS file. Choose where it goes, or cancel.</p></li>
+</ol></section><section class="faq"><h2>Common questions</h2>
+<details><summary>Why is a rest day missing?</summary><p>A day counts only if you both have it off and neither of you worked the night shift the day before. Both schedules use the same local calendar.</p></details>
+<details><summary>Does the 90-day search follow the displayed month?</summary><p>The search always begins today. The arrows change the month below it, including the dates offered for export.</p></details>
+<details><summary>Will imported dates change if I edit a shift?</summary><p>No. AstroRota does not sync calendars. Check old events before importing again to avoid duplicates.</p></details>
+<details><summary>Can I use this as my official roster?</summary><p>Use it for personal planning only. Confirm both schedules and any changes against the official work rosters.</p></details>
+</section>
+</div>
+<aside><h2>Contact AstroBridge</h2><p>Send your app version, phone system and a made-up example. Leave out names, work schedules and calendar files.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrorota/privacy.html?lang=en" class="cross"><b>Privacy policy</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="zh" lang="zh-Hans" data-label="语言" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>AstroRota 使用指南</h1><p>日历上方显示下次一起休息的日期。每个日期下方的两个圆点从左到右分别表示「我」和「对方」的班次。</p></div><svg class="sun" viewBox="0 0 180 164" aria-hidden="true">
+  <path d="M2 10Q110 21 165 156M0 26Q95 38 149 162M172 4Q77 60 55 159M200 13Q94 67 72 161" stroke="#286458" stroke-width="1" fill="none"/>
+  <circle cx="100" cy="76" r="49" fill="#ffcb74"/>
+  <path d="M10 111 Q63 55 121 96 T199 66 L199 125 11 125" fill="#628e76"/>
+  <path d="M-6 121Q49 77 105 104T199 93V155H0" fill="#256a5b"/>
+  <path d="M-2 118Q40 90 98 121L192 150V169H0" fill="#103e3e"/>
+  <path d="M19 128Q64 137 112 115Q149 98 190 133V170H20" fill="#103e3e"/>
+  <path d="M86 107h32m-24 5h48m-76 6h33m18 8h31M12 62q9-3 18 5 3-9 13-10m-4-16q6-2 12 4 2-6 9-7" stroke="#ffdda0" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="111" cy="91" r="5" fill="#123d3e"/><circle cx="126" cy="93" r="5" fill="#123d3e"/><path d="M103 106v-5q2-10 14-3q11-5 15 3v5" fill="#123d3e"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>周六算共同休息日吗？</h2>
+<table aria-label="周六算共同休息日吗？"><thead><tr><td></td><th scope="col">周五</th><th scope="col">周六</th></tr></thead>
+<tbody><tr><th scope="row">我</th><td class="toggle" data-off="夜班" data-on="白班">夜班</td><td class="rest">休息</td></tr>
+<tr><th scope="row">对方</th><td>白班</td><td class="rest">休息</td></tr></tbody></table>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="周五两人都没有夜班了，周六现在算共同休息日。" data-off="两人周六都休息，但你周五上夜班。周六留作夜班后休息，不计入共同休息日。">两人周六都休息，但你周五上夜班。周六留作夜班后休息，不计入共同休息日。</p>
+<button type="button" data-on="恢复周五夜班" data-off="把周五改成白班" hidden>把周五改成白班</button></section>
+<section><h2>设置两份班表</h2><ol>
+<li><h3>编辑排班</h3><p>首次打开显示示例。把两份示例都替换成各自的班表，不用输入姓名。</p></li>
+<li><h3>重复周期</h3><p>分别选择周期首日，按顺序录入 1 至 28 天的班次。点编号可切换班次，也可删除末尾一项。周期会在首日前后重复。</p></li>
+<li><h3>仅调整这一天</h3><p>轻点日期，调整当天班次并保存。选择「按周期」可取消单日调整。夜班还会影响第二天的计算。</p></li>
+<li><h3>导出日历</h3><p>预览当前显示月份的共同休息日。点「保存日历文件」，在系统分享菜单中选择去向或取消。</p></li>
+</ol></section><section class="faq"><h2>常见问题</h2>
+<details><summary>为什么有些休息日没算进去？</summary><p>双方当天都休息，且前一天都没有上夜班，才算共同休息日。两份排班按同一当地日历计算。</p></details>
+<details><summary>切换月份会改变上方的日期吗？</summary><p>上方始终从今天起查找 90 天。左右箭头切换下方显示的月份，也会改变导出范围。</p></details>
+<details><summary>调班后，导入的日期会变吗？</summary><p>不会。应用不与日历同步，再次导入前请检查旧事件，以免重复。</p></details>
+<details><summary>可以作为单位的正式班表吗？</summary><p>仅供个人安排。双方班次及调班情况请以各自单位的正式通知为准。</p></details>
+</section>
+</div>
+<aside><h2>联系 AstroBridge</h2><p>请提供应用版本、手机系统和虚构的班次示例。无需提供姓名、真实班表或日历文件。</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrorota/privacy.html?lang=zh" class="cross"><b>隐私政策</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="es" lang="es" data-label="Idioma" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>Cómo usar AstroRota</h1><p>Arriba aparece el próximo día libre en común. Bajo cada fecha, el punto de la izquierda es tu turno y el de la derecha el de la otra persona.</p></div><svg class="sun" viewBox="0 0 180 164" aria-hidden="true">
+  <path d="M2 10Q110 21 165 156M0 26Q95 38 149 162M172 4Q77 60 55 159M200 13Q94 67 72 161" stroke="#286458" stroke-width="1" fill="none"/>
+  <circle cx="100" cy="76" r="49" fill="#ffcb74"/>
+  <path d="M10 111 Q63 55 121 96 T199 66 L199 125 11 125" fill="#628e76"/>
+  <path d="M-6 121Q49 77 105 104T199 93V155H0" fill="#256a5b"/>
+  <path d="M-2 118Q40 90 98 121L192 150V169H0" fill="#103e3e"/>
+  <path d="M19 128Q64 137 112 115Q149 98 190 133V170H20" fill="#103e3e"/>
+  <path d="M86 107h32m-24 5h48m-76 6h33m18 8h31M12 62q9-3 18 5 3-9 13-10m-4-16q6-2 12 4 2-6 9-7" stroke="#ffdda0" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="111" cy="91" r="5" fill="#123d3e"/><circle cx="126" cy="93" r="5" fill="#123d3e"/><path d="M103 106v-5q2-10 14-3q11-5 15 3v5" fill="#123d3e"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>¿Cuenta el sábado?</h2>
+<table aria-label="¿Cuenta el sábado?"><thead><tr><td></td><th scope="col">Viernes</th><th scope="col">Sábado</th></tr></thead>
+<tbody><tr><th scope="row">Yo</th><td class="toggle" data-off="Turno de noche" data-on="Turno de día">Turno de noche</td><td class="rest">Libre</td></tr>
+<tr><th scope="row">Otra persona</th><td>Turno de día</td><td class="rest">Libre</td></tr></tbody></table>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="Ahora ambos trabajáis de día el viernes. El sábado cuenta como día libre en común." data-off="Ambos descansáis el sábado, pero tú trabajas el viernes por la noche. El sábado queda fuera del recuento.">Ambos descansáis el sábado, pero tú trabajas el viernes por la noche. El sábado queda fuera del recuento.</p>
+<button type="button" data-on="Volver al turno de noche" data-off="Pasar el viernes a turno de día" hidden>Pasar el viernes a turno de día</button></section>
+<section><h2>Configura los dos horarios</h2><ol>
+<li><h3>Editar turnos</h3><p>Sustituye ambos horarios del ejemplo. No necesitas introducir nombres.</p></li>
+<li><h3>Ciclo de turnos</h3><p>Elige un primer día y añade de 1 a 28 días en orden. Toca un número para cambiar el turno o quita el último. El ciclo se repite antes y después del inicio.</p></li>
+<li><h3>Cambiar solo este día</h3><p>Toca la fecha, cambia el turno y guarda. «Seguir el ciclo» elimina la excepción. Un turno de noche también afecta al día siguiente.</p></li>
+<li><h3>Exportar calendario</h3><p>Revisa las fechas del mes visible. Guardar archivo de calendario abre el menú del sistema. Elige un destino o cancela.</p></li>
+</ol></section><section class="faq"><h2>Preguntas frecuentes</h2>
+<details><summary>¿Por qué falta un día libre?</summary><p>Un día cuenta si las dos personas descansan y ninguna tuvo turno de noche el día anterior. Los dos horarios usan el mismo calendario local.</p></details>
+<details><summary>¿Cambia la búsqueda al cambiar de mes?</summary><p>Arriba siempre se consultan 90 días a partir de hoy. Las flechas cambian el mes visible y el de la exportación.</p></details>
+<details><summary>¿Se actualizan los eventos importados?</summary><p>No. Revisa los anteriores antes de volver a importar para evitar duplicados.</p></details>
+<details><summary>¿Sirve de horario oficial?</summary><p>Es para uso personal. Confirma los turnos y cambios con el horario oficial de cada empresa.</p></details>
+</section>
+</div>
+<aside><h2>Contacta con AstroBridge</h2><p>Indica la versión, el sistema operativo y un ejemplo ficticio. Omite nombres, horarios reales y archivos de calendario.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrorota/privacy.html?lang=es" class="cross"><b>Política de privacidad</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="fr" lang="fr" data-label="Langue" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>Utiliser AstroRota</h1><p>Votre prochain jour de repos en commun apparaît en haut. Sous chaque date, le point de gauche correspond à votre poste et celui de droite à l’autre personne.</p></div><svg class="sun" viewBox="0 0 180 164" aria-hidden="true">
+  <path d="M2 10Q110 21 165 156M0 26Q95 38 149 162M172 4Q77 60 55 159M200 13Q94 67 72 161" stroke="#286458" stroke-width="1" fill="none"/>
+  <circle cx="100" cy="76" r="49" fill="#ffcb74"/>
+  <path d="M10 111 Q63 55 121 96 T199 66 L199 125 11 125" fill="#628e76"/>
+  <path d="M-6 121Q49 77 105 104T199 93V155H0" fill="#256a5b"/>
+  <path d="M-2 118Q40 90 98 121L192 150V169H0" fill="#103e3e"/>
+  <path d="M19 128Q64 137 112 115Q149 98 190 133V170H20" fill="#103e3e"/>
+  <path d="M86 107h32m-24 5h48m-76 6h33m18 8h31M12 62q9-3 18 5 3-9 13-10m-4-16q6-2 12 4 2-6 9-7" stroke="#ffdda0" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="111" cy="91" r="5" fill="#123d3e"/><circle cx="126" cy="93" r="5" fill="#123d3e"/><path d="M103 106v-5q2-10 14-3q11-5 15 3v5" fill="#123d3e"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>Le samedi compte-t-il ?</h2>
+<table aria-label="Le samedi compte-t-il ?"><thead><tr><td></td><th scope="col">Vendredi</th><th scope="col">Samedi</th></tr></thead>
+<tbody><tr><th scope="row">Moi</th><td class="toggle" data-off="Poste de nuit" data-on="Poste de jour">Poste de nuit</td><td class="rest">Repos</td></tr>
+<tr><th scope="row">Autre personne</th><td>Poste de jour</td><td class="rest">Repos</td></tr></tbody></table>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="Vous travaillez tous les deux de jour vendredi. Samedi compte désormais comme un jour de repos en commun." data-off="Vous êtes tous les deux en repos samedi. Votre poste de nuit du vendredi exclut ce samedi du calcul.">Vous êtes tous les deux en repos samedi. Votre poste de nuit du vendredi exclut ce samedi du calcul.</p>
+<button type="button" data-on="Rétablir le poste de nuit" data-off="Passer le vendredi en poste de jour" hidden>Passer le vendredi en poste de jour</button></section>
+<section><h2>Configurer les deux plannings</h2><ol>
+<li><h3>Modifier le planning</h3><p>Remplacez les deux plannings de l’exemple. Aucun nom n’est nécessaire.</p></li>
+<li><h3>Cycle de travail</h3><p>Choisissez le premier jour et ajoutez 1 à 28 jours dans l’ordre. Touchez un numéro pour changer le poste ou retirez le dernier. Le cycle se répète avant et après le début.</p></li>
+<li><h3>Modifier ce jour uniquement</h3><p>Touchez une date, changez le poste et enregistrez. « Suivre le cycle » annule l’exception. Un poste de nuit influe aussi sur le lendemain.</p></li>
+<li><h3>Exporter le calendrier</h3><p>Vérifiez les dates du mois affiché. Enregistrer le fichier calendrier ouvre le menu de partage du système. Choisissez une destination ou annulez.</p></li>
+</ol></section><section class="faq"><h2>Questions fréquentes</h2>
+<details><summary>Pourquoi un jour de repos manque-t-il ?</summary><p>Un jour compte si vous êtes tous les deux en repos et si ni l’un ni l’autre n’a travaillé de nuit la veille. Les deux plannings utilisent le même calendrier local.</p></details>
+<details><summary>Changer de mois modifie-t-il la recherche ?</summary><p>En haut, la recherche couvre toujours 90 jours à partir d’aujourd’hui. Les flèches changent le mois affiché et exporté.</p></details>
+<details><summary>Les événements importés sont-ils mis à jour ?</summary><p>Non. Vérifiez les anciens événements avant un nouvel import pour éviter les doublons.</p></details>
+<details><summary>Puis-je utiliser ce planning au travail ?</summary><p>Cet outil est personnel. Vérifiez vos postes et leurs modifications sur les plannings officiels.</p></details>
+</section>
+</div>
+<aside><h2>Contacter AstroBridge</h2><p>Indiquez la version, le système et un exemple fictif. Ne joignez ni noms, ni plannings réels, ni fichiers de calendrier.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrorota/privacy.html?lang=fr" class="cross"><b>Politique de confidentialité</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="de" lang="de" data-label="Sprache" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>So nutzt du AstroRota</h1><p>Oben siehst du euren nächsten gemeinsamen freien Tag. Der linke Punkt unter dem Datum zeigt deine Schicht, der rechte die der anderen Person.</p></div><svg class="sun" viewBox="0 0 180 164" aria-hidden="true">
+  <path d="M2 10Q110 21 165 156M0 26Q95 38 149 162M172 4Q77 60 55 159M200 13Q94 67 72 161" stroke="#286458" stroke-width="1" fill="none"/>
+  <circle cx="100" cy="76" r="49" fill="#ffcb74"/>
+  <path d="M10 111 Q63 55 121 96 T199 66 L199 125 11 125" fill="#628e76"/>
+  <path d="M-6 121Q49 77 105 104T199 93V155H0" fill="#256a5b"/>
+  <path d="M-2 118Q40 90 98 121L192 150V169H0" fill="#103e3e"/>
+  <path d="M19 128Q64 137 112 115Q149 98 190 133V170H20" fill="#103e3e"/>
+  <path d="M86 107h32m-24 5h48m-76 6h33m18 8h31M12 62q9-3 18 5 3-9 13-10m-4-16q6-2 12 4 2-6 9-7" stroke="#ffdda0" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="111" cy="91" r="5" fill="#123d3e"/><circle cx="126" cy="93" r="5" fill="#123d3e"/><path d="M103 106v-5q2-10 14-3q11-5 15 3v5" fill="#123d3e"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>Zählt der Samstag?</h2>
+<table aria-label="Zählt der Samstag?"><thead><tr><td></td><th scope="col">Freitag</th><th scope="col">Samstag</th></tr></thead>
+<tbody><tr><th scope="row">Ich</th><td class="toggle" data-off="Nachtschicht" data-on="Tagschicht">Nachtschicht</td><td class="rest">Frei</td></tr>
+<tr><th scope="row">Andere Person</th><td>Tagschicht</td><td class="rest">Frei</td></tr></tbody></table>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="Jetzt habt ihr beide am Freitag Tagschicht. Der Samstag zählt als gemeinsamer freier Tag." data-off="Am Samstag habt ihr beide frei. Deine Nachtschicht am Freitag schließt den Samstag von der Zählung aus.">Am Samstag habt ihr beide frei. Deine Nachtschicht am Freitag schließt den Samstag von der Zählung aus.</p>
+<button type="button" data-on="Nachtschicht wiederherstellen" data-off="Freitag auf Tagschicht setzen" hidden>Freitag auf Tagschicht setzen</button></section>
+<section><h2>Beide Pläne einrichten</h2><ol>
+<li><h3>Plan bearbeiten</h3><p>Ersetze beide Beispielpläne. Namen brauchst du dafür nicht.</p></li>
+<li><h3>Schichtfolge</h3><p>Wähle den ersten Tag und trage 1 bis 28 Tage der Reihe nach ein. Tippe auf eine Nummer zum Ändern oder entferne den letzten Eintrag. Der Zyklus wiederholt sich vor und nach dem Start.</p></li>
+<li><h3>Nur diesen Tag ändern</h3><p>Tippe auf das Datum, ändere die Schicht und speichere. „Nach Zyklus“ hebt die Ausnahme auf. Eine Nachtschicht wirkt sich auf den Folgetag aus.</p></li>
+<li><h3>Kalender exportieren</h3><p>Prüfe die Tage des angezeigten Monats. „Kalenderdatei speichern“ öffnet das Teilen-Menü. Wähle ein Ziel oder brich ab.</p></li>
+</ol></section><section class="faq"><h2>Häufige Fragen</h2>
+<details><summary>Warum fehlt ein freier Tag?</summary><p>Ein Tag zählt, wenn ihr beide frei habt und niemand von euch am Vortag Nachtschicht hatte. Beide Pläne verwenden denselben lokalen Kalender.</p></details>
+<details><summary>Ändert der Monat die Suche?</summary><p>Oben werden immer 90 Tage ab heute geprüft. Die Pfeile wechseln den angezeigten Monat und den Exportzeitraum.</p></details>
+<details><summary>Aktualisieren sich importierte Termine?</summary><p>Nein. Prüfe vor einem erneuten Import alte Termine, um Doppeleinträge zu vermeiden.</p></details>
+<details><summary>Kann dies den Dienstplan ersetzen?</summary><p>Die App dient der privaten Planung. Prüfe Schichten und Änderungen immer im offiziellen Dienstplan.</p></details>
+</section>
+</div>
+<aside><h2>Kontakt zu AstroBridge</h2><p>Nenne Version, Betriebssystem und ein erfundenes Beispiel. Lass Namen, echte Dienstpläne und Kalenderdateien weg.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrorota/privacy.html?lang=de" class="cross"><b>Datenschutzerklärung</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="ja" lang="ja" data-label="言語" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>AstroRotaの使い方</h1><p>カレンダーの上に次に一緒に休める日が表示されます。日付の下の点は左が自分、右が相手です。</p></div><svg class="sun" viewBox="0 0 180 164" aria-hidden="true">
+  <path d="M2 10Q110 21 165 156M0 26Q95 38 149 162M172 4Q77 60 55 159M200 13Q94 67 72 161" stroke="#286458" stroke-width="1" fill="none"/>
+  <circle cx="100" cy="76" r="49" fill="#ffcb74"/>
+  <path d="M10 111 Q63 55 121 96 T199 66 L199 125 11 125" fill="#628e76"/>
+  <path d="M-6 121Q49 77 105 104T199 93V155H0" fill="#256a5b"/>
+  <path d="M-2 118Q40 90 98 121L192 150V169H0" fill="#103e3e"/>
+  <path d="M19 128Q64 137 112 115Q149 98 190 133V170H20" fill="#103e3e"/>
+  <path d="M86 107h32m-24 5h48m-76 6h33m18 8h31M12 62q9-3 18 5 3-9 13-10m-4-16q6-2 12 4 2-6 9-7" stroke="#ffdda0" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="111" cy="91" r="5" fill="#123d3e"/><circle cx="126" cy="93" r="5" fill="#123d3e"/><path d="M103 106v-5q2-10 14-3q11-5 15 3v5" fill="#123d3e"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>土曜日はふたりの休日？</h2>
+<table aria-label="土曜日はふたりの休日？"><thead><tr><td></td><th scope="col">金曜日</th><th scope="col">土曜日</th></tr></thead>
+<tbody><tr><th scope="row">自分</th><td class="toggle" data-off="夜勤" data-on="日勤">夜勤</td><td class="rest">休み</td></tr>
+<tr><th scope="row">相手</th><td>日勤</td><td class="rest">休み</td></tr></tbody></table>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="金曜日はふたりとも日勤になりました。土曜日がふたりの休日に加わります。" data-off="土曜日はふたりとも休みですが、自分が夜勤明けなので数えません。">土曜日はふたりとも休みですが、自分が夜勤明けなので数えません。</p>
+<button type="button" data-on="金曜日を夜勤に戻す" data-off="金曜日を日勤に変更" hidden>金曜日を日勤に変更</button></section>
+<section><h2>ふたりのシフトを設定する</h2><ol>
+<li><h3>シフトを編集</h3><p>最初に表示される例をふたりのシフトに置き換えます。氏名は不要です。</p></li>
+<li><h3>繰り返し周期</h3><p>周期の初日を選び、1〜28日分を順に追加します。番号をタップして勤務の種類を変えたり、末尾を削除したりできます。周期は初日の前後に繰り返されます。</p></li>
+<li><h3>この日だけ変更</h3><p>日付をタップし、勤務を選んで保存します。「周期どおり」で変更を解除できます。夜勤は翌日の判定にも影響します。</p></li>
+<li><h3>カレンダーを書き出す</h3><p>表示月の休日を確認します。「カレンダーファイルを保存」で端末の共有メニューが開きます。送り先を選ぶかキャンセルできます。</p></li>
+</ol></section><section class="faq"><h2>よくある質問</h2>
+<details><summary>休みなのに数えられないのはなぜ？</summary><p>ふたりとも当日が休みで、前日にどちらも夜勤がなかった日を数えます。両方のシフトに同じ現地のカレンダーを使います。</p></details>
+<details><summary>月を変えると検索期間も変わりますか？</summary><p>上部は常に今日から90日間を検索します。矢印で表示と書き出しの対象月が変わります。</p></details>
+<details><summary>読み込んだ予定は自動更新されますか？</summary><p>いいえ。再度読み込む前に、重複しないよう以前の予定を確認してください。</p></details>
+<details><summary>職場の正式なシフト表として使えますか？</summary><p>個人の予定調整用です。勤務日や変更は職場の正式な勤務表で確認してください。</p></details>
+</section>
+</div>
+<aside><h2>AstroBridgeへのお問い合わせ</h2><p>アプリのバージョン、OS、架空の例をお知らせください。氏名や実際の勤務表、カレンダーファイルは送らないでください。</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrorota/privacy.html?lang=ja" class="cross"><b>プライバシーポリシー</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+<article data-key="ko" lang="ko" data-label="언어" hidden>
+<div class="hero"><div><span>iPhone &amp; Android</span><h1>AstroRota 사용 방법</h1><p>달력 위에 다음에 함께 쉬는 날이 표시됩니다. 날짜 아래 점은 왼쪽이 나, 오른쪽이 상대방의 근무 상태입니다.</p></div><svg class="sun" viewBox="0 0 180 164" aria-hidden="true">
+  <path d="M2 10Q110 21 165 156M0 26Q95 38 149 162M172 4Q77 60 55 159M200 13Q94 67 72 161" stroke="#286458" stroke-width="1" fill="none"/>
+  <circle cx="100" cy="76" r="49" fill="#ffcb74"/>
+  <path d="M10 111 Q63 55 121 96 T199 66 L199 125 11 125" fill="#628e76"/>
+  <path d="M-6 121Q49 77 105 104T199 93V155H0" fill="#256a5b"/>
+  <path d="M-2 118Q40 90 98 121L192 150V169H0" fill="#103e3e"/>
+  <path d="M19 128Q64 137 112 115Q149 98 190 133V170H20" fill="#103e3e"/>
+  <path d="M86 107h32m-24 5h48m-76 6h33m18 8h31M12 62q9-3 18 5 3-9 13-10m-4-16q6-2 12 4 2-6 9-7" stroke="#ffdda0" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="111" cy="91" r="5" fill="#123d3e"/><circle cx="126" cy="93" r="5" fill="#123d3e"/><path d="M103 106v-5q2-10 14-3q11-5 15 3v5" fill="#123d3e"/></svg></div>
+<div class="deck"><div>
+<section class="demo"><h2>토요일은 함께 쉬는 날인가요?</h2>
+<table aria-label="토요일은 함께 쉬는 날인가요?"><thead><tr><td></td><th scope="col">금요일</th><th scope="col">토요일</th></tr></thead>
+<tbody><tr><th scope="row">나</th><td class="toggle" data-off="야간" data-on="주간">야간</td><td class="rest">휴무</td></tr>
+<tr><th scope="row">상대방</th><td>주간</td><td class="rest">휴무</td></tr></tbody></table>
+<p class="feedback" role="status" aria-live="polite" aria-atomic="true" data-on="금요일에 둘 다 주간 근무를 하므로 토요일은 함께 쉬는 날로 계산해요." data-off="두 사람 모두 토요일에 쉬지만 내가 금요일에 야간 근무를 해서 토요일은 제외돼요.">두 사람 모두 토요일에 쉬지만 내가 금요일에 야간 근무를 해서 토요일은 제외돼요.</p>
+<button type="button" data-on="금요일을 야간으로 복원" data-off="금요일을 주간으로 변경" hidden>금요일을 주간으로 변경</button></section>
+<section><h2>두 사람의 근무표 설정</h2><ol>
+<li><h3>근무표 편집</h3><p>첫 화면의 예시를 두 사람의 근무표로 바꾸세요. 이름을 입력할 필요가 없습니다.</p></li>
+<li><h3>반복 주기</h3><p>주기 시작일을 고르고 1~28일의 근무를 순서대로 넣으세요. 번호를 눌러 근무를 바꾸거나 마지막 항목을 지울 수 있습니다. 주기는 시작일 전후로 반복됩니다.</p></li>
+<li><h3>이날만 변경</h3><p>날짜를 눌러 해당 근무를 바꾸고 저장하세요. ‘주기대로’를 선택하면 개별 변경을 취소합니다. 야간 근무는 다음 날 계산에도 반영됩니다.</p></li>
+<li><h3>캘린더 내보내기</h3><p>화면에 표시된 달의 날짜를 확인하세요. ‘캘린더 파일 저장’을 누르면 시스템 공유 메뉴에서 보낼 곳을 선택하거나 취소할 수 있습니다.</p></li>
+</ol></section><section class="faq"><h2>자주 묻는 질문</h2>
+<details><summary>휴무인데 왜 제외됐나요?</summary><p>두 사람 모두 쉬고 전날 둘 다 야간 근무가 없었던 날만 함께 쉬는 날로 계산해요. 두 근무표에는 같은 현지 달력을 사용해요.</p></details>
+<details><summary>달을 넘기면 검색 기간도 바뀌나요?</summary><p>위쪽은 항상 오늘부터 90일을 확인합니다. 화살표를 누르면 아래 달력과 내보낼 달이 바뀝니다.</p></details>
+<details><summary>근무가 바뀌면 가져온 일정도 바뀌나요?</summary><p>자동으로 업데이트되지 않습니다. 다시 가져오기 전에 기존 일정과 겹치지 않는지 확인하세요.</p></details>
+<details><summary>직장의 공식 근무표로 쓸 수 있나요?</summary><p>개인 일정 조율용입니다. 근무일과 변경 사항은 직장의 공식 근무표에서 확인하세요.</p></details>
+</section>
+</div>
+<aside><h2>AstroBridge에 문의하기</h2><p>앱 버전과 운영체제, 가상의 예시를 알려 주세요. 이름이나 실제 근무표, 캘린더 파일은 보내지 마세요.</p>
+<a href="mailto:baow59671@gmail.com">baow59671@gmail.com</a>
+<a href="https://www.astrochannel.one/astrorota/privacy.html?lang=ko" class="cross"><b>개인정보 처리방침</b><span aria-hidden="true">→</span></a>
+</aside></div></article>
+</main><footer><span>© 2026 AstroBridge Technology Limited</span>
+<a href="https://www.astrochannel.one/astrorota/privacy.html" data-link="https://www.astrochannel.one/astrorota/privacy.html">Privacy policy</a></footer>
+<script>(()=>{
+  const picker=document.querySelector('select');
+  const panels=[...document.querySelectorAll('article[lang]')];
+  const supported=panels.map(p=>p.dataset.key);
+  function lang(){
+    const urlValue=new URL(location.href).searchParams.get('lang');
+    return [urlValue,...(navigator.languages || []),navigator.language]
+      .filter(Boolean).map(tag=>tag.toLowerCase().split(/[-_]/)[0])
+      .find(k=>supported.includes(k)) || 'en';
+  }
+  function render(key){
+    const selected=panels.find(p=>p.dataset.key===key);
+    if(!selected)return;
+    panels.forEach(p=>{p.hidden=p!==selected});
+    picker.value=key;
+    picker.setAttribute('aria-label',selected.dataset.label);
+    document.documentElement.lang=selected.lang;
+    document.title=selected.querySelector('h1').textContent+' · AstroRota';
+    document.querySelector('meta[name="description"]').content=selected.querySelector('.hero p').textContent;
+    document.querySelectorAll('[data-link]').forEach(a=>a.setAttribute('href',a.dataset.link+'?lang='+key));
+    document.querySelector('footer a').textContent=selected.querySelector('.cross b').textContent;
+  }
+  document.querySelectorAll('.demo').forEach(demo=>{
+    const button=demo.querySelector('button');
+    const shift=demo.querySelector('.toggle');
+    const message=demo.querySelector('.feedback');
+    let solved=false;
+    button.hidden=false;
+    button.addEventListener('click',()=>{
+      shift.textContent=shift.dataset[solved?'off':'on'];
+      solved=!solved;
+      const which=solved?'on':'off';
+      message.textContent=message.dataset[which];
+      button.textContent=button.dataset[which];
+      demo.classList.toggle('solved',solved);
+    });
+  });
+  render(lang());
+  picker.hidden=false;
+  picker.addEventListener('change',()=>{
+    render(picker.value);
+    if(location.protocol==='https:'||location.protocol==='http:'){
+      const url=new URL(location.href);url.searchParams.set('lang',picker.value);
+      try{history.replaceState(null,'',url.href)}catch{}
+    }
+  });
+})();
+</script>
+</body></html>
